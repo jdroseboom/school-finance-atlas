@@ -11,3 +11,19 @@ export const fmtDate = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
 export const href = (path: string) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${path.replace(/^\//, '')}`;
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+/** Minimal inline Markdown for front-matter text: paragraphs, [links](url), **bold**, *italics*. */
+export const inlineMd = (src: string) =>
+  src
+    .trim()
+    .split(/\n\s*\n/)
+    .map((para) =>
+      '<p>' +
+      esc(para.trim())
+        .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>')
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>') +
+      '</p>',
+    )
+    .join('');

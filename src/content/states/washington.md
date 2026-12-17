@@ -47,6 +47,3 @@ _Not yet drafted._
 
 _Not yet drafted._
 
-## Sources
-
-See the source list below.

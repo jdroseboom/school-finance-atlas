@@ -1,0 +1,37 @@
+---
+// Reform timeline. Events with pop-up text are buttons that open a native popover
+// (no script). A case year opens that case's pop-up from the courthouse graphic.
+import { inlineMd } from '../lib';
+interface Event { year: number | string; event: string; detail: string; source_url: string }
+interface Props { events: Event[]; caseIdByYear: Map<number, string> }
+const { events, caseIdByYear } = Astro.props;
+---
+<ol class="tl">
+  {events.map((e, i) => {
+    const id = `tl-${i}`;
+    const caseId = typeof e.year === 'number' ? caseIdByYear.get(e.year) : undefined;
+    const target = e.detail ? id : caseId;
+    return (
+      <li class:list={['tl__item', { 'tl__item--open': !!target }]}>
+        <span class="tl__year">{e.year}</span>
+        {target ? (
+          <button type="button" class="tl__btn" popovertarget={target}>
+            {e.event}<span class="tl__more" aria-hidden="true">{caseId && !e.detail ? 'See case' : 'Read more'}</span>
+          </button>
+        ) : (
+          <p class="tl__event">{e.event} {e.source_url && <a href={e.source_url} class="src-link">Source<span class="visually-hidden"> for {e.year}</span></a>}</p>
+        )}
+        {e.detail && (
+          <div id={id} popover class="pop" aria-labelledby={`${id}-h`}>
+            <div class="pop__head">
+              <h3 id={`${id}-h`}><span class="pop__kicker">{e.year}</span>{e.event}</h3>
+              <button type="button" class="pop__close" popovertarget={id} popovertargetaction="hide">Close<span class="visually-hidden"> {e.year}</span></button>
+            </div>
+            <div class="pop__body" set:html={inlineMd(e.detail)} />
+            {e.source_url && <p class="pop__src"><a href={e.source_url}>Source</a></p>}
+          </div>
+        )}
+      </li>
+    );
+  })}
+</ol>

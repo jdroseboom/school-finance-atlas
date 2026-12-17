@@ -4,7 +4,8 @@ import { readdirSync, readFileSync } from 'node:fs';
 const DIR = 'src/content/states';
 const SECTIONS = [
   'At a glance', 'How the formula works', 'Where the money comes from',
-  'Reform history', 'Key cases', 'What to watch', 'Sources',
+  'Reform history', 'Key cases', 'What to watch',
+  // "Sources" is generated from front matter by the page template.
 ];
 let errors = 0;
 const fail = (f, msg) => { console.error(`✗ ${f}: ${msg}`); errors++; };

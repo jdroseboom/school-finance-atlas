@@ -26,15 +26,24 @@ const states = defineCollection({
           z.object({
             name: z.string(),
             court: z.string(),
+            short_name: z.string().default(''), // how the page refers to the case, e.g. "Edgar"
             year: z.number().int(),
             holding_summary: z.string(),
+            detail: z.string().default(''), // pop-up text; inline Markdown (links, bold, italics)
             funding_effect: z.string(),
             url: url,
           }),
         )
         .default([]),
       timeline: z
-        .array(z.object({ year: z.number().int(), event: z.string(), source_url: url }))
+        .array(
+          z.object({
+            year: z.union([z.number().int(), z.string()]), // a year, or a label such as "Before 2017"
+            event: z.string(),
+            detail: z.string().default(''), // pop-up text; inline Markdown
+            source_url: url,
+          }),
+        )
         .default([]),
       sources: z
         .array(z.object({ title: z.string(), url: z.string().url(), accessed: z.coerce.date() }))

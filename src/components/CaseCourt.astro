@@ -1,0 +1,39 @@
+---
+// Key cases as the bays of a stylized courthouse. Each bay opens a native popover.
+import { inlineMd } from '../lib';
+interface Case { name: string; short_name: string; court: string; year: number; holding_summary: string; detail: string; funding_effect: string; url: string }
+interface Props { cases: Case[]; idOf: (c: Case) => string }
+const { cases, idOf } = Astro.props;
+const courts = [...new Set(cases.map((c) => c.court))];
+const sorted = [...cases].sort((a, b) => a.year - b.year);
+---
+<figure class="court">
+  <div class="court__roof" aria-hidden="true"><span>{courts.join(' · ')}</span></div>
+  <div class="court__beam" aria-hidden="true"></div>
+  <ul class="court__bays" style={`--bays:${sorted.length}`}>
+    {sorted.map((c) => (
+      <li>
+        <button type="button" class="court__bay" popovertarget={idOf(c)}>
+          <span class="court__year">{c.year}</span>
+          <span class="court__name">{c.short_name || c.name}</span>
+          <span class="visually-hidden">: read what the court held</span>
+        </button>
+      </li>
+    ))}
+  </ul>
+  <div class="court__steps" aria-hidden="true"></div>
+  <figcaption>Select a case. Stylized building; {courts.length === 1 ? 'all cases were decided by the ' + courts[0] : 'courts are named in each case'}.</figcaption>
+</figure>
+{sorted.map((c) => {
+  const id = idOf(c);
+  return (
+    <div id={id} popover class="pop" aria-labelledby={`${id}-h`}>
+      <div class="pop__head">
+        <h3 id={`${id}-h`}><span class="pop__kicker">{c.court}, {c.year}</span>{c.url ? <a href={c.url}>{c.name}</a> : c.name}</h3>
+        <button type="button" class="pop__close" popovertarget={id} popovertargetaction="hide">Close<span class="visually-hidden"> {c.short_name}</span></button>
+      </div>
+      <div class="pop__body" set:html={inlineMd(c.detail || c.holding_summary)} />
+      <p class="pop__effect"><strong>Effect on funding.</strong> {c.funding_effect}</p>
+    </div>
+  );
+})}
