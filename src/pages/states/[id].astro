@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { visibleStates, fmtDate } from '../../lib';
+import { visibleStates, fmtDate, href } from '../../lib';
 
 export async function getStaticPaths() {
   const states = await visibleStates();
@@ -9,68 +9,112 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const d = entry.data;
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
 const stale = Date.now() - d.as_of.getTime() > 365 * 24 * 3600 * 1000;
+const iso = d.as_of.toISOString().slice(0, 10);
+
+// "On this page": the body's h2 sections, plus the generated sections below the body.
+const toc = [
+  ...headings.filter((h) => h.depth === 2),
+  ...(d.key_cases.length ? [{ slug: 'case-table', text: 'Case table' }] : []),
+  ...(d.timeline.length ? [{ slug: 'timeline', text: 'Timeline' }] : []),
+  { slug: "source-list", text: "Source list" },
+];
+const isSecondary = (t: string) => /secondary/i.test(t);
 ---
-<Base title={d.state}>
-  <article class="state">
-    {d.status !== 'published' && (
-      <p class="notice draft" role="note">Status: {d.status}. Not reviewed for publication.</p>
-    )}
-    <h1>{d.state}</h1>
-    <p class="meta">Content as of <time datetime={d.as_of.toISOString().slice(0, 10)}>{fmtDate(d.as_of)}</time>
-      {d.reviewed_by && <> · Reviewed by {d.reviewed_by}</>}</p>
-    {stale && <p class="notice" role="note">This page was last verified more than 12 months ago.</p>}
+<Base title={d.state} description={`How ${d.state} funds its public schools by law.`}>
+  <header class="state-hero">
+    <div class="wrap">
+      <p class="crumb"><a href={href('/#states')}>States</a></p>
+      <h1>{d.state}</h1>
+      <p class="state-hero__meta">
+        Content as of <time datetime={iso}>{fmtDate(d.as_of)}</time>
+        {d.reviewed_by && <> · Reviewed by {d.reviewed_by}</>}
+      </p>
+    </div>
+  </header>
 
-    <dl class="facts">
-      {d.formula_type && <><dt>Formula type</dt><dd>{d.formula_type}</dd></>}
-      {d.enacting_statute.name && (
-        <><dt>Enacting statute</dt><dd>
-          {d.enacting_statute.url ? <a href={d.enacting_statute.url}>{d.enacting_statute.name}</a> : d.enacting_statute.name}
-          {d.enacting_statute.citation && <> ({d.enacting_statute.citation})</>}
-        </dd></>
+  <div class="wrap state-layout">
+    <nav class="toc" aria-labelledby="toc-h">
+      <h2 id="toc-h" class="toc__h">On this page</h2>
+      <ol>{toc.map((t) => <li><a href={`#${t.slug}`}>{t.text}</a></li>)}</ol>
+    </nav>
+
+    <article class="state">
+      {d.status !== 'published' && (
+        <div class="notice notice--warning" role="note">
+          <p><strong>Draft for review.</strong> Status: {d.status}. This page has not been reviewed for publication.</p>
+        </div>
       )}
-      {d.current_code_citation && <><dt>Current code</dt><dd>{d.current_code_citation}</dd></>}
-      {d.shanker_profile_url && <><dt>Finance indicators</dt><dd><a href={d.shanker_profile_url}>Shanker Institute state profile</a> (secondary source)</dd></>}
-    </dl>
+      {stale && (
+        <div class="notice notice--warning" role="note">
+          <p><strong>This page may be out of date.</strong> It was last verified more than 12 months ago. Check the primary sources.</p>
+        </div>
+      )}
 
-    <Content />
+      <dl class="facts">
+        {d.formula_type && <div><dt>Formula type</dt><dd>{d.formula_type}</dd></div>}
+        {d.enacting_statute.name && (
+          <div><dt>Enacting statute</dt><dd>
+            {d.enacting_statute.url ? <a href={d.enacting_statute.url}>{d.enacting_statute.name}</a> : d.enacting_statute.name}
+            {d.enacting_statute.citation && <span class="facts__sub">{d.enacting_statute.citation}</span>}
+          </dd></div>
+        )}
+        {d.current_code_citation && <div><dt>Current code</dt><dd>{d.current_code_citation}</dd></div>}
+        {d.shanker_profile_url && <div><dt>Finance indicators</dt><dd><a href={d.shanker_profile_url}>Shanker Institute state profile</a> <span class="tag tag--muted">secondary</span></dd></div>}
+      </dl>
 
-    {d.key_cases.length > 0 && (
-      <section aria-labelledby="cases-h">
-        <h2 id="cases-h">Case table</h2>
-        <table>
-          <thead><tr><th scope="col">Case</th><th scope="col">Court</th><th scope="col">Year</th><th scope="col">Holding</th><th scope="col">Effect on funding</th></tr></thead>
-          <tbody>
-            {d.key_cases.map((c) => (
-              <tr><td>{c.url ? <a href={c.url}>{c.name}</a> : c.name}</td><td>{c.court}</td><td>{c.year}</td><td>{c.holding_summary}</td><td>{c.funding_effect}</td></tr>
+      <div class="prose"><Content /></div>
+
+      {d.key_cases.length > 0 && (
+        <section aria-labelledby="case-table">
+          <h2 id="case-table">Case table</h2>
+          <table class="case-table">
+            <caption class="visually-hidden">Key court cases in {d.state}, with holdings and effects on funding</caption>
+            <thead><tr><th scope="col">Case</th><th scope="col">Court</th><th scope="col">Year</th><th scope="col">Holding</th><th scope="col">Effect on funding</th></tr></thead>
+            <tbody>
+              {d.key_cases.map((c) => (
+                <tr>
+                  <th scope="row" data-label="Case">{c.url ? <a href={c.url}>{c.name}</a> : c.name}</th>
+                  <td data-label="Court">{c.court}</td>
+                  <td data-label="Year">{c.year}</td>
+                  <td data-label="Holding">{c.holding_summary}</td>
+                  <td data-label="Effect on funding">{c.funding_effect}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
+
+      {d.timeline.length > 0 && (
+        <section aria-labelledby="timeline">
+          <h2 id="timeline">Timeline</h2>
+          <ol class="timeline">
+            {d.timeline.map((t) => (
+              <li><span class="timeline__year">{t.year}</span><p>{t.event} {t.source_url && <a href={t.source_url} class="src-link">Source<span class="visually-hidden"> for {t.year}</span></a>}</p></li>
             ))}
-          </tbody>
-        </table>
-      </section>
-    )}
-
-    {d.timeline.length > 0 && (
-      <section aria-labelledby="tl-h">
-        <h2 id="tl-h">Timeline</h2>
-        <ol class="timeline">
-          {d.timeline.map((t) => <li><strong>{t.year}</strong> {t.event} {t.source_url && <a href={t.source_url}>[source]</a>}</li>)}
-        </ol>
-      </section>
-    )}
-
-    <section aria-labelledby="src-h">
-      <h2 id="src-h">Source list</h2>
-      {d.sources.length === 0 ? <p>No sources recorded yet.</p> : (
-        <ul>{d.sources.map((s) => <li><a href={s.url}>{s.title}</a>, accessed {fmtDate(s.accessed)}</li>)}</ul>
+          </ol>
+        </section>
       )}
-    </section>
 
-    {import.meta.env.DEV && d.open_questions.length > 0 && (
-      <section class="review" aria-labelledby="oq-h">
-        <h2 id="oq-h">Open questions (shown only in local review)</h2>
-        <ul>{d.open_questions.map((q) => <li>{q}</li>)}</ul>
+      <section aria-labelledby="source-list">
+        <h2 id="source-list">Source list</h2>
+        {d.sources.length === 0 ? <p>No sources recorded yet.</p> : (
+          <ol class="sources">
+            {d.sources.map((s) => (
+              <li><a href={s.url}>{s.title}</a> {isSecondary(s.title) && <span class="tag tag--muted">secondary</span>}<span class="sources__date">Accessed {fmtDate(s.accessed)}</span></li>
+            ))}
+          </ol>
+        )}
       </section>
-    )}
-  </article>
+
+      {import.meta.env.DEV && d.open_questions.length > 0 && (
+        <section class="notice notice--review" aria-labelledby="oq-h">
+          <h2 id="oq-h">Open questions <span class="tag">local review only</span></h2>
+          <ul>{d.open_questions.map((q) => <li>{q}</li>)}</ul>
+        </section>
+      )}
+    </article>
+  </div>
 </Base>

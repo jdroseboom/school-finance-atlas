@@ -1,23 +1,36 @@
 ---
 import '../styles/site.css';
 import { href } from '../lib';
-const { title } = Astro.props;
+interface Props { title?: string; description?: string }
+const { title, description = 'How each state funds its public schools by law: the formula, the statute, the reform history and the court cases.' } = Astro.props;
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
     <title>{title ? `${title} · School Finance Atlas` : 'School Finance Atlas'}</title>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href={href('/')}>School Finance Atlas</a>
+      <div class="wrap site-header__inner">
+        <a class="brand" href={href('/')}><span class="brand__mark" aria-hidden="true"></span>School Finance Atlas</a>
+        <nav aria-label="Site">
+          <ul>
+            <li><a href={href('/#states')}>States</a></li>
+            <li><a href={href('/#how')}>How to read this site</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-    <main id="main"><slot /></main>
+    <main id="main" tabindex="-1"><slot /></main>
     <footer class="site-footer">
-      <p class="disclaimer">For general information. Not legal advice. Laws and appropriations change; check the primary sources linked on each page.</p>
+      <div class="wrap">
+        <p class="disclaimer"><strong>For general information. Not legal advice.</strong> Laws and appropriations change; check the primary sources linked on each page.</p>
+        <p class="license">Content license: to be announced. School Finance Atlas covers the law behind school funding; for finance indicators, see the <a href="https://www.schoolfinancedata.org/">School Finance Indicators Database</a>.</p>
+      </div>
     </footer>
   </body>
 </html>

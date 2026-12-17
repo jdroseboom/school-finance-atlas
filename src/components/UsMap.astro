@@ -1,0 +1,22 @@
+---
+import { mapStates, borders, VIEWBOX } from '../usmap';
+import { href } from '../lib';
+interface Props { pages: { id: string; abbr: string; status: string }[] }
+const byId = new Map(Astro.props.pages.map((p) => [p.id, p]));
+---
+<figure class="usmap">
+  <svg viewBox={VIEWBOX} role="group" aria-labelledby="usmap-title">
+    <title id="usmap-title">Map of the United States. States with a page are highlighted and link to it.</title>
+    {mapStates.map((s) => {
+      const p = byId.get(s.slug);
+      return p ? (
+        <a href={href(`states/${s.slug}/`)} class="st on" aria-label={`${p.abbr}: ${s.name}${p.status !== "published" ? `, ${p.status}` : ""}`}>
+          <path d={s.d} />
+          <text x={s.centroid[0]} y={s.centroid[1]} aria-hidden="true">{p.abbr}</text>
+        </a>
+      ) : <path class="st" d={s.d} aria-hidden="true" />;
+    })}
+    <path class="borders" d={borders} aria-hidden="true" />
+  </svg>
+  <figcaption>Highlighted states have a page. More states are added as each is researched and reviewed.</figcaption>
+</figure>

@@ -156,6 +156,11 @@ This is an expected contribution. The formula assumes a district can raise this 
 
 The formula adds three things: the district's Local Capacity; its Base Funding Minimum, which is the EBF money it received the year before (explained in Step 4); and a smaller item, its revenue from the Corporate Personal Property Replacement Tax (CPPRT), measured with Illinois Department of Revenue data ([EBF Basics, slide 18](https://www.isbe.net/Documents/EBF-Basics.pdf)). It then divides that sum by the Adequacy Target. The result is the district's Percent of Adequacy ([18-8.15(f)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
 
+<figure class="diagram" aria-labelledby="ebf-eq-cap">
+<p class="eq"><span class="eq__op" aria-hidden="true">(</span><span class="eq__box">Local Capacity</span><span class="eq__op">+</span><span class="eq__box">Base Funding Minimum</span><span class="eq__op">+</span><span class="eq__box">CPPRT revenue</span><span class="eq__op" aria-hidden="true">)</span><span class="eq__op">÷</span><span class="eq__box eq__box--target">Adequacy Target</span><span class="eq__op">=</span><span class="eq__box eq__box--result">Percent of Adequacy</span></p>
+<figcaption id="ebf-eq-cap">What a district already has, divided by what the formula says it needs (18-8.15(f)).</figcaption>
+</figure>
+
 A district at 100% has the resources the formula says it needs. A district at 70% has about 70 cents for every dollar of its target. ISBE describes a lower Percent of Adequacy as meaning the district "is distant from meeting its Adequacy Target and needs greater state assistance" ([EBF Basics, slide 20](https://www.isbe.net/Documents/EBF-Basics.pdf)).
 
 ### Step 4: Distributing new money through tiers
@@ -172,6 +177,22 @@ Districts are sorted into four tiers by Percent of Adequacy ([18-8.15(g)(3)](htt
 | Tier 4 | At or above 100% | 0.1% |
 
 The tier shares are fixed in [18-8.15(g)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15). The Tier 2 pool is shared by Tier 1 and Tier 2 districts, so Tier 1 districts receive money from both the Tier 1 pool and the Tier 2 pool. The 90% line between Tier 2 and Tier 3 comes from the statute, which sets Tier 2's target at 90% of adequacy. The Tier 1 cutoff moves each year: ISBE sets it at the level where the Tier 1 pool, paid out as 30% of each Tier 1 district's gap, is used up ([18-8.15(g)(4)(A), (g)(5)(A)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15); [ISBE Technical Guide, slide 59](https://www.isbe.net/Documents/EBF_Presentation_Detailed.pdf)).
+
+<figure class="diagram" aria-labelledby="ebf-tier-cap">
+<div class="tiers">
+<p class="visually-hidden">Districts lined up from lowest to highest Percent of Adequacy:</p>
+<p class="tiers__scale"><span>Tier 1</span><span>Tier 2</span><span>Tier 3</span><span>Tier 4</span></p>
+<p class="tiers__axis"><span>below 90% of adequacy</span><span>90% to 100%</span><span>100% and up</span></p>
+<p class="visually-hidden">Where each share of New State Funds goes:</p>
+<ul class="tiers__pools">
+<li><b>50%</b><span class="tiers__bar">Tier 1 pool: Tier 1 districts only</span></li>
+<li><b>49%</b><span class="tiers__bar">Tier 2 pool: Tier 1 and Tier 2 districts</span></li>
+<li><b>0.9%</b><span class="tiers__bar">Tier 3 pool: Tier 3 districts</span></li>
+<li><b>0.1%</b><span class="tiers__bar">Tier 4 pool: Tier 4 districts</span></li>
+</ul>
+</div>
+<figcaption id="ebf-tier-cap">How New State Funds are split among the four tiers (18-8.15(g)). Tier 1 districts draw from both the Tier 1 and Tier 2 pools. The line between Tier 1 and Tier 2 moves each year.</figcaption>
+</figure>
 
 Whatever a district receives in a year becomes part of its Base Funding Minimum the next year ([18-8.15(e)(2)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The statute states that the distribution method "allocates new State funding to those Organizational Units that are least well-funded" ([18-8.15(a)(2)(D)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). ("Organizational Unit" is the statute's term for a school district or other unit that receives EBF.)
 

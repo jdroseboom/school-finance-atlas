@@ -1,24 +1,33 @@
 ---
 import Base from '../layouts/Base.astro';
+import UsMap from '../components/UsMap.astro';
 import { visibleStates, href } from '../lib';
 const states = await visibleStates();
+const pages = states.map((s) => ({ id: s.id, abbr: s.data.abbreviation, status: s.data.status }));
 ---
 <Base>
-  <h1>School Finance Atlas</h1>
-  <p class="lede">How each state funds its public schools by law: the formula, the statute that enacts it, the reform history, and the court cases that shaped it.</p>
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1 id="hero-h">The law behind school funding, state by state.</h1>
+        <p class="lede">Plain-language guides to how each state pays for its public schools: the funding formula, the statute that enacts it, the reform history, and the court cases that shaped it.</p>
+      </div>
+      <UsMap pages={pages} />
+    </div>
+  </section>
 
-  <section aria-labelledby="states-h">
+  <section id="states" class="wrap section" aria-labelledby="states-h">
     <h2 id="states-h">States</h2>
     {states.length === 0 ? (
-      <p>No state pages are published yet.</p>
+      <p>No state pages are published yet. The first five are in research and review.</p>
     ) : (
-      <ul class="state-grid">
+      <ul class="state-list">
         {states.map((s) => (
           <li>
             <a href={href(`states/${s.id}/`)}>
-              <span class="abbr">{s.data.abbreviation}</span>
-              <span>{s.data.state}</span>
-              {s.data.status !== 'published' && <span class="badge">{s.data.status}</span>}
+              <span class="state-list__name">{s.data.state}</span>
+              {s.data.formula_type && <span class="state-list__type">{s.data.formula_type}</span>}
+              {s.data.status !== 'published' && <span class="tag">{s.data.status}</span>}
             </a>
           </li>
         ))}
@@ -26,13 +35,13 @@ const states = await visibleStates();
     )}
   </section>
 
-  <section aria-labelledby="how-h">
+  <section id="how" class="wrap section" aria-labelledby="how-h">
     <h2 id="how-h">How to read this site</h2>
-    <ul>
-      <li>Each state page explains the funding formula, where the money comes from, the reform history, and key court cases.</li>
-      <li>Every claim links to a source. Primary sources (statutes, bills, court opinions, agency documents) come first; secondary sources are labeled.</li>
-      <li>Each page shows the date its content was last verified.</li>
-      <li>For finance indicators (adequacy, fairness, effort), each page links to the state's profile from the Albert Shanker Institute's School Finance Indicators Database. The Atlas does not rate or grade states.</li>
+    <ul class="cards">
+      <li><h3>Read the formula</h3><p>Each state page explains how the funding formula works, step by step, before it cites any figure. Diagrams show the mechanism.</p></li>
+      <li><h3>Check the source</h3><p>Every claim links to its source. Primary sources (statutes, bills, court opinions, agency documents) come first; secondary sources are labeled.</p></li>
+      <li><h3>Mind the date</h3><p>Each page shows the date its content was last verified, and warns you when that date is more than a year old.</p></li>
+      <li><h3>Numbers live elsewhere</h3><p>For adequacy, fairness and effort indicators, each page links to the state's profile in the Albert Shanker Institute's School Finance Indicators Database. The Atlas does not rate or grade states.</p></li>
     </ul>
   </section>
 </Base>

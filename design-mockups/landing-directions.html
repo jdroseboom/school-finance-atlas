@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Landing page directions</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#ddd}
+.label{background:#222;color:#fff;padding:.6rem 1.2rem;font-size:14px;position:sticky;top:0;z-index:5}
+.mock{margin:0 0 2rem}
+.tiles{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;max-width:640px}
+.tiles span{aspect-ratio:1;display:grid;place-items:center;font-size:12px;font-weight:600}
+/* A Almanac */
+.A{background:#f7f3ea;color:#1f2430;font-family:"Iowan Old Style",Charter,Georgia,serif;padding:0 0 2rem}
+.A header{display:flex;justify-content:space-between;align-items:baseline;padding:1.2rem 3rem;border-bottom:2px solid #1f2430}
+.A .brand{font-size:1.4rem;font-weight:700;letter-spacing:.02em}.A nav{font-family:system-ui;font-size:.9rem;color:#5a4a3a}
+.A .hero{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;padding:3rem}
+.A h1{font-size:3rem;line-height:1.05;margin:0 0 1rem;font-weight:600}.A h1 em{color:#9c3d24}
+.A p{font-size:1.15rem;line-height:1.55;max-width:32rem}
+.A .tiles span{background:#e8e0cf;color:#8a7c66}.A .tiles span.on{background:#1f2430;color:#f7f3ea}
+.A .how{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;padding:0 3rem}
+.A .how div{border-top:1px solid #1f2430;padding-top:.6rem}.A .how b{font-family:system-ui;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:#9c3d24}
+/* B Field guide */
+.B{background:#fff;color:#14221c;padding:0 0 2rem}
+.B header{background:#0f3b2e;color:#fff;padding:1rem 3rem;display:flex;justify-content:space-between}
+.B .brand{font-weight:800;font-size:1.2rem}.B .hero{background:#0f3b2e;color:#eaf3ee;padding:1rem 3rem 3rem;display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+.B h1{font-size:2.8rem;line-height:1.05;margin:0 0 1rem;font-weight:800;letter-spacing:-.02em}.B p{font-size:1.1rem;line-height:1.5}
+.B .tiles span{background:#1d5443;color:#8fb8a7;border-radius:4px}.B .tiles span.on{background:#f2c14e;color:#0f3b2e}
+.B .how{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding:2rem 3rem}
+.B .how div{background:#eef5f1;border-radius:8px;padding:1rem}.B .how b{display:block;font-size:1.05rem;margin-bottom:.3rem}
+/* C Ledger */
+.C{background:#fff;color:#111;padding:0 0 2rem;font-family:"Helvetica Neue",Arial,sans-serif}
+.C header{padding:1.2rem 3rem;display:flex;justify-content:space-between;border-bottom:1px solid #111}
+.C .brand{font-weight:700;letter-spacing:.15em;text-transform:uppercase;font-size:.9rem}
+.C .hero{padding:3rem 3rem 1rem;max-width:56rem}.C h1{font-family:Georgia,serif;font-weight:400;font-size:3.2rem;line-height:1.05;margin:0 0 1rem}
+.C p{font-size:1.1rem;line-height:1.55;color:#333}
+.C .row{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;padding:1rem 3rem}
+.C .tiles span{background:#f0f0f0;color:#999}.C .tiles span.on{background:#007a78;color:#fff}
+.C ol{list-style:none;padding:0;margin:0;font-size:.95rem}.C li{display:flex;justify-content:space-between;border-bottom:1px solid #ddd;padding:.55rem 0}
+.C li span{color:#007a78;font-size:.8rem}
+</style></head><body>
+<div class="label">A · Almanac: warm paper, serif, ink and brick. Reads like a reference book.</div>
+<section class="mock A"><header><span class="brand">School Finance Atlas</span><nav>States · Glossary · About</nav></header>
+<div class="hero"><div><h1>How each state pays for its schools, <em>by law</em>.</h1><p>The formula, the statute that enacts it, the reform history, and the court cases that shaped it. One page per state, every claim sourced.</p></div><div class="tiles" id="tA"></div></div>
+<div class="how"><div><b>The mechanism</b><p>How the formula turns enrollment and need into dollars.</p></div><div><b>The law</b><p>The enacting statute and current code, linked.</p></div><div><b>The cases</b><p>What courts held, and what changed in funding.</p></div></div></section>
+
+<div class="label">B · Field guide: deep green, bold sans, gold highlights. Confident and modern.</div>
+<section class="mock B"><header><span class="brand">School Finance Atlas</span><span>States · Glossary · About</span></header>
+<div class="hero"><div><h1>The law behind school funding, state by state.</h1><p>Plain-language guides to each state's formula, statute, reform history and court cases.</p></div><div class="tiles" id="tB"></div></div>
+<div class="how"><div><b>Read the formula</b>Step by step, with diagrams.</div><div><b>Check the source</b>Every claim links to a statute, bill or opinion.</div><div><b>Mind the date</b>Each page shows when it was last verified.</div></div></section>
+
+<div class="label">C · Ledger: white, black rules, one teal accent, newspaper serif headline. Quiet and precise.</div>
+<section class="mock C"><header><span class="brand">School Finance Atlas</span><span>States &nbsp; Glossary &nbsp; About</span></header>
+<div class="hero"><h1>School funding law, explained state by state.</h1><p>Formula, statute, reform history, court cases. Sourced and dated.</p></div>
+<div class="row"><div class="tiles" id="tC"></div><ol><li>California <span>LCFF · weighted</span></li><li>Illinois <span>EBF · adequacy</span></li><li>New Jersey <span>SFRA · Abbott</span></li><li>Texas <span>Recapture</span></li><li>Washington <span>McCleary</span></li></ol></div></section>
+<script>
+const g=[["","","","","","","","","","","","ME"],["AK","","","","","","","","","","VT","NH"],["","WA","ID","MT","ND","MN","IL","WI","MI","NY","RI","MA"],["","OR","NV","WY","SD","IA","IN","OH","PA","NJ","CT",""],["","CA","UT","CO","NE","MO","KY","WV","VA","MD","DE",""],["","","AZ","NM","KS","AR","TN","NC","SC","DC","",""],["","","","","OK","LA","MS","AL","GA","","",""],["HI","","","","TX","","","","","FL","",""]];
+const on=["CA","IL","NJ","TX","WA"];
+for(const id of["tA","tB","tC"]){const el=document.getElementById(id);g.flat().forEach(a=>{const s=document.createElement("span");s.textContent=a;if(!a)s.style.visibility="hidden";if(on.includes(a))s.className="on";el.append(s)})}
+</script></body></html>
