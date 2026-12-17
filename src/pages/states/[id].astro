@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import UsMap from '../../components/UsMap.astro';
 import { visibleStates, fmtDate, href } from '../../lib';
 
 export async function getStaticPaths() {
@@ -8,6 +9,7 @@ export async function getStaticPaths() {
   return states.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
 }
 const { entry } = Astro.props;
+const pages = (await visibleStates()).map((s) => ({ id: s.id, abbr: s.data.abbreviation, status: s.data.status }));
 const d = entry.data;
 const { Content, headings } = await render(entry);
 const stale = Date.now() - d.as_of.getTime() > 365 * 24 * 3600 * 1000;
@@ -24,13 +26,16 @@ const isSecondary = (t: string) => /secondary/i.test(t);
 ---
 <Base title={d.state} description={`How ${d.state} funds its public schools by law.`}>
   <header class="state-hero">
-    <div class="wrap">
+    <div class="wrap state-hero__grid">
+      <div>
       <p class="crumb"><a href={href('/#states')}>States</a></p>
       <h1>{d.state}</h1>
       <p class="state-hero__meta">
         Content as of <time datetime={iso}>{fmtDate(d.as_of)}</time>
         {d.reviewed_by && <> · Reviewed by {d.reviewed_by}</>}
       </p>
+      </div>
+      <nav aria-label="States"><UsMap pages={pages} current={entry.id} compact /></nav>
     </div>
   </header>
 

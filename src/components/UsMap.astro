@@ -1,16 +1,17 @@
 ---
 import { mapStates, borders, VIEWBOX } from '../usmap';
 import { href } from '../lib';
-interface Props { pages: { id: string; abbr: string; status: string }[] }
+interface Props { pages: { id: string; abbr: string; status: string }[]; current?: string; compact?: boolean }
+const { current, compact = false } = Astro.props;
 const byId = new Map(Astro.props.pages.map((p) => [p.id, p]));
 ---
-<figure class="usmap">
+<figure class:list={["usmap", { "usmap--compact": compact }]}>
   <svg viewBox={VIEWBOX} role="group" aria-labelledby="usmap-title">
-    <title id="usmap-title">Map of the United States. States with a page are highlighted and link to it.</title>
+    <title id="usmap-title">{compact ? "Jump to another state. States with a page are highlighted and link to it." : "Map of the United States. States with a page are highlighted and link to it."}</title>
     {mapStates.map((s) => {
       const p = byId.get(s.slug);
       return p ? (
-        <a href={href(`states/${s.slug}/`)} class="st on" aria-label={`${p.abbr}: ${s.name}${p.status !== "published" ? `, ${p.status}` : ""}`}>
+        <a href={href(`states/${s.slug}/`)} class:list={["st on", { current: s.slug === current }]} aria-current={s.slug === current ? "page" : undefined} aria-label={`${p.abbr}: ${s.name}${p.status !== "published" ? `, ${p.status}` : ""}`}>
           <path d={s.d} />
           <text x={s.centroid[0]} y={s.centroid[1]} aria-hidden="true">{p.abbr}</text>
         </a>
@@ -18,5 +19,5 @@ const byId = new Map(Astro.props.pages.map((p) => [p.id, p]));
     })}
     <path class="borders" d={borders} aria-hidden="true" />
   </svg>
-  <figcaption>Highlighted states have a page. More states are added as each is researched and reviewed.</figcaption>
+  {!compact && <figcaption>Highlighted states have a page. More states are added as each is researched and reviewed.</figcaption>}
 </figure>
