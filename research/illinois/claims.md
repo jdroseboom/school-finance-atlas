@@ -72,3 +72,6 @@ Not on the page because unverified: state and local revenue shares; FY 2027 Tier
 | T2 | Invest in Kids is the name of a tax-credit scholarship program the same bill created | Conflicts §1 | Q |
 
 Moved, not changed: the reform-history and key-case paragraphs now live in `timeline[].detail` and `key_cases[].detail`. The Edgar "legislative forum" quote moved into the Edgar case pop-up. Existing rows above still apply to them.
+| L1 | Ranking turns each district's ratio into a percentile, the Local Capacity Percentage | 2.4 (c)(2)(A); A.2 | Q |
+| L2 | Statute text: Local Capacity Target = Adequacy Target × Local Capacity Ratio | A.2 (c)(2) | Q |
+| L3 | ISBE: Local Capacity Target = LCP × Adequacy Target; page follows ISBE | 3.2 slide 45; Conflicts §3 | Q. Corroborated by owner's dissertation, Ch. 2 eq. (13) (secondary; unpublished; not cited on page) |
