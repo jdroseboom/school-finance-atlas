@@ -16,7 +16,7 @@ const { events, caseIdByYear } = Astro.props;
         <span class="tl__year">{e.year}</span>
         {target ? (
           <button type="button" class="tl__btn" popovertarget={target}>
-            {e.event}<span class="tl__more" aria-hidden="true">{caseId && !e.detail ? 'See case' : 'Read more'}</span>
+            {e.event}<span class="tl__more" aria-hidden="true">Read more</span>
           </button>
         ) : (
           <p class="tl__event">{e.event} {e.source_url && <a href={e.source_url} class="src-link">Source<span class="visually-hidden"> for {e.year}</span></a>}</p>

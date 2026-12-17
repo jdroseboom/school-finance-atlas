@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import UsMap from '../../components/UsMap.astro';
 import Timeline from '../../components/Timeline.astro';
-import CaseCourt from '../../components/CaseCourt.astro';
+import CaseList from '../../components/CaseList.astro';
 import { visibleStates, fmtDate, href } from '../../lib';
 
 export async function getStaticPaths() {
@@ -84,7 +84,7 @@ const isSecondary = (t: string) => /secondary/i.test(t);
           <>
             <Fragment set:html={s.html} />
             {s.id === 'reform-history' && d.timeline.length > 0 && <Timeline events={d.timeline} caseIdByYear={caseIdByYear} />}
-            {s.id === 'key-cases' && d.key_cases.length > 0 && <CaseCourt cases={d.key_cases} idOf={caseId} />}
+            {s.id === 'key-cases' && d.key_cases.length > 0 && <CaseList cases={d.key_cases} idOf={caseId} />}
           </>
         ))}
       </div>

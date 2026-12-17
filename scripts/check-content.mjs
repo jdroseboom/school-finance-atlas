@@ -20,6 +20,11 @@ for (const f of readdirSync(DIR).filter((n) => n.endsWith('.md'))) {
   if (headings.join('|') !== SECTIONS.join('|')) {
     fail(f, `body sections must be exactly, in order: ${SECTIONS.join(' / ')}. Found: ${headings.join(' / ')}`);
   }
+  // Every key case must also appear on the timeline (same year): the timeline opens its pop-up.
+  const block = (name) => fm.match(new RegExp(`^${name}:\\n([\\s\\S]*?)(?=^\\S)`, 'm'))?.[1] ?? '';
+  const caseYears = [...block('key_cases').matchAll(/^    year: (\d{4})$/gm)].map((y) => y[1]);
+  const tlYears = new Set([...block('timeline').matchAll(/^  - year: (\d{4})$/gm)].map((y) => y[1]));
+  for (const y of caseYears) if (!tlYears.has(y)) fail(f, `key case from ${y} has no timeline entry for ${y}`);
   if (!/^as_of: \d{4}-\d{2}-\d{2}$/m.test(fm)) fail(f, 'as_of must be a YYYY-MM-DD date');
 
   const status = fm.match(/^status: (\S+)/m)?.[1];

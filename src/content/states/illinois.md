@@ -63,7 +63,7 @@ timeline:
     source_url: "https://www.illinoiscourts.gov/Resources/105fb5fb-a366-4234-8127-95240cdbb95a/113414.pdf"
   - year: 2017
     event: "Public Act 100-0465 (SB1947) enacted Evidence-Based Funding, effective Aug. 31, 2017, for the 2017-2018 school year onward. It replaced General State Aid and folded in several special education and English learner grants."
-    detail: "The General Assembly passed SB1947 on August 29, 2017, and the Governor approved it on August 31, 2017, effective immediately ([SB1947 bill status](https://www.ilga.gov/legislation/BillStatus.asp?DocNum=1947&GAID=14&DocTypeID=SB&SessionID=91&GA=100)). The act calls the formula the \"Evidence-Based Funding for Student Success Act.\" It notes that the formula \"is based on the formula outlined in Senate Bill 1 of the 100th General Assembly\" ([18-8.15(a)(2)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). SB1947 was a larger bill; it also created a separate tax-credit scholarship program under a different short title ([P.A. 100-0465](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465)).\n\nEBF replaced General State Aid starting with the 2017-2018 school year. According to ISBE, it combined \"five grant programs into a single need-based funding formula\": General State Aid, three special education grants, and English Learner Education ([ISBE, EBF Distribution](https://www.isbe.net/ebfdist)). Each district's 2016-2017 total from those programs became its starting Base Funding Minimum ([18-8.15(e)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15))."
+    detail: "The General Assembly passed SB1947 on August 29, 2017, and the Governor approved it on August 31, 2017, effective immediately ([SB1947 bill status](https://www.ilga.gov/legislation/BillStatus.asp?DocNum=1947&GAID=14&DocTypeID=SB&SessionID=91&GA=100)). The bill goes by two names. Its Section 1 states, \"This Act may be cited as the Invest in Kids Act,\" and its preamble states that it \"may be referred to as the Evidence-Based Funding for Student Success Act\" ([P.A. 100-0465](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465)). ISBE uses the second name. The statute notes that the formula \"is based on the formula outlined in Senate Bill 1 of the 100th General Assembly\" ([18-8.15(a)(2)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The Invest in Kids name refers to a tax-credit scholarship program that the same bill created ([P.A. 100-0465](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465)).\n\nEBF replaced General State Aid starting with the 2017-2018 school year. According to ISBE, it combined \"five grant programs into a single need-based funding formula\": General State Aid, three special education grants, and English Learner Education ([ISBE, EBF Distribution](https://www.isbe.net/ebfdist)). Each district's 2016-2017 total from those programs became its starting Base Funding Minimum ([18-8.15(e)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15))."
     source_url: "https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465"
   - year: 2021
     event: "Cahokia Unit School District No. 187 v. Pritzker: the court dismissed a suit seeking full funding by the statute's 2027 goal date."
@@ -103,6 +103,9 @@ sources:
   - title: "ISBE, FY 2027 EBF At a Glance (agency; primary)"
     url: "https://www.isbe.net/Documents/FY27-EBF-At-a-Glance.pdf"
     accessed: 2026-12-17
+  - title: "Illinois Department of Revenue, PIO-62, An Overview of the Property Tax Extension Limitation Law by Referendum (agency; primary; revised 02/2012)"
+    url: "https://tax.illinois.gov/research/publications/pio-62.html"
+    accessed: 2026-12-17
   - title: "Committee for Educational Rights v. Edgar, 174 Ill. 2d 1 (1996) (court opinion; primary; via Harvard Caselaw Access Project)"
     url: "https://static.case.law/ill-2d/174/html/0001-01.html"
     accessed: 2026-12-17
@@ -119,17 +122,15 @@ sources:
     url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_il.pdf"
     accessed: 2026-12-17
 open_questions:
-  - "PTELL (Property Tax Extension Limitation Law): 18-8.15(c)(2)(B) uses the lesser of Adjusted EAV or PTELL EAV for Local Capacity. Owner asked whether to add an explainer box. Needs a source packet on PTELL itself (statute and which districts it covers) before any text is written."
-  - "Local Capacity Target: the statute's (c)(2) says Adequacy Target x Local Capacity Ratio; ISBE's Technical Guide (slide 45) says Local Capacity Percentage x Adequacy Target. The page describes it generally. Owner to confirm which governs in practice and whether to explain the difference."
+  - "PTELL box: written from IDOR PIO-62 (revised 02/2012) and 105 ILCS 5/18-8.15(a)(4), (c)(2)(B), (d)(4), read on ilga.gov 2026-12-17. PIO-62 is from 2012: confirm the county list against IDOR's current Counties under the PTELL list before publishing. The box does not define 'non-home rule'; no source in hand defines it."
+  - "Local Capacity Target: the current statute on ilga.gov (read 2026-12-17) confirms (c)(2): Adequacy Target multiplied by Local Capacity Ratio. ISBE's Technical Guide (slide 45) uses Local Capacity Percentage instead. Owner will supply a dissertation excerpt to settle which governs in practice."
   - "FY 2027 appropriation: P.A. 104-0464 prints $9,286,239,000 for EBF, but the Governor issued item/reduction vetoes on the act. Confirm the EBF line was not reduced before citing the total."
-  - "Short title: P.A. 100-0465 Section 1 says 'Invest in Kids Act'; the WHEREAS clause and ISBE say 'Evidence-Based Funding for Student Success Act'. The page uses the ISBE name and notes the bill was an omnibus. Owner to confirm framing."
   - "State and local shares of school revenue in Illinois: no primary source in the packet. Need an ISBE or Census source before stating any share."
-  - "FY 2027 Tier 1 Target Ratio: not verified (spreadsheets not opened)."
+  - "Tier 1 Target Ratio by year: owner has the figures in the dissertation; waiting on the excerpt."
   - "Chicago Urban League v. State of Illinois (Cook County, 2009) and the 2017 Chicago Public Schools suit: not verified; decide whether to include."
   - "Repeal of 18-8.05 by P.A. 100-582 (eff. 3-23-18): not opened."
-  - "ilga.gov reader-facing URLs were not opened by the researcher (site blocks automation); text came from ILGA's ftp mirror. Link-check and spot-check by hand."
+  - "ilga.gov: the 18-8.15 page was opened in a browser on 2026-12-17; its source note lists amendments through P.A. 104-852, eff. 8-21-26. The other ilga.gov URLs (P.A. 100-0465, SB1947 bill status, 2-3.170, P.A. 104-0464) have not been opened in a browser yet."
   - "Constitution art. X, § 1 text is quoted from the Edgar opinion and an ILGA resolution, not from the ilga.gov constitution page itself."
-  - "Statute copy was synced on or before Nov. 1, 2026. Recheck 18-8.15 for later amendments before publishing."
   - "Link to the Illinois EBF District Explorer once it exists."
 ---
 
@@ -210,6 +211,18 @@ EBF counts two kinds of resources toward each district's target: local resources
 
 **Local property taxes.** Districts levy their own property taxes. Because property wealth varies widely between districts, the same tax rate raises very different amounts in different places. In Edgar (1996), the Illinois Supreme Court described the plaintiffs' allegation that in 1989-90, "the average tax base in the wealthiest 10% of elementary schools was over 13 times the average tax base in the poorest 10%" ([Edgar](https://static.case.law/ill-2d/174/html/0001-01.html)). EBF does not change how local taxes are levied. It accounts for local wealth through Local Capacity, so that districts with less property wealth receive more state aid.
 
+<aside class="callout" aria-labelledby="ptell-h">
+<h3 id="ptell-h">Tax caps: the Property Tax Extension Limitation Law (PTELL)</h3>
+
+<p>PTELL limits how fast a local taxing district's total property tax bill can grow from one year to the next. That total is called its <em>extension</em>. The law applies to non-home rule taxing districts. It does not cap individual tax bills or individual assessments (<a href="https://tax.illinois.gov/research/publications/pio-62.html">Illinois Department of Revenue, PIO-62</a>).</p>
+
+<p><strong>The limit.</strong> Each year's increase in a district's extension is limited to the lesser of 5% or the rise in the national Consumer Price Index for the year before. A district may also add amounts for new construction and annexed land, and voters can approve a higher limit or a higher tax rate (<a href="https://tax.illinois.gov/research/publications/pio-62.html">PIO-62</a>).</p>
+
+<p><strong>Where it applies.</strong> DuPage, Kane, Lake, McHenry, and Will counties came under PTELL for the 1991 levy year, and Cook County for the 1994 levy year. Voters in other counties can adopt it, or later repeal it, by county referendum (<a href="https://tax.illinois.gov/research/publications/pio-62.html">PIO-62</a>).</p>
+
+<p><strong>How EBF accounts for it.</strong> When EBF measures a district's Local Capacity, it divides the district's property wealth by its Adequacy Target. For a district subject to PTELL, the statute uses its Adjusted EAV or its "PTELL EAV," "whichever is less" (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15">18-8.15(c)(2)(B)</a>). PTELL EAV is the district's equalized assessed valuation multiplied by its "Extension Limitation Ratio," a ratio of two years' tax extensions defined in the statute (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15">18-8.15(a)(4), (d)(4)</a>). Because the formula takes the lower figure, a district under PTELL can have its expected local contribution measured from less than its full Adjusted EAV.</p>
+</aside>
+
 **Property tax relief grants.** The 2017 law also created a separate grant program, [105 ILCS 5/2-3.170](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K2-3.170). It pays state money to eligible districts that lower their local property tax levy. Districts with the highest tax rates relative to similar districts receive grants first, until the funds run out ([2-3.170(b-5)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K2-3.170)). As described above, the EBF statute directs new money above $300 million in most years to this program, up to $50 million.
 
 **State appropriation.** The FY 2027 budget act appropriates $9,286,239,000 to ISBE for Evidence-Based Funding, drawn from four state funds. Most of that total continues each district's Base Funding Minimum; ISBE describes $300 million of it as new funding for the tiers ([P.A. 104-0464, Art. 93, § 10](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=104-0464)).
@@ -220,7 +233,7 @@ The timeline below shows the main changes to Illinois school funding law. Select
 
 ## Key cases
 
-School districts, students, and taxpayers challenged the funding system three times in the Illinois Supreme Court. Each challenge was dismissed. A fourth suit, filed after EBF was enacted, was dismissed in 2021. Select a case to read what the court held and what changed in funding.
+School districts, students, and taxpayers challenged the funding system three times in the Illinois Supreme Court. Each challenge was dismissed. A fourth suit, filed after EBF was enacted, was dismissed in 2021. Select a case, here or on the timeline above, to read what the court held and what changed in funding.
 
 ## What to watch
 

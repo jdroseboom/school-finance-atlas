@@ -841,3 +841,33 @@ The index page says:
 6. Archived notice. The fetch of https://www.isbe.net/ebf returned the notice "This page has been archived. The content on this page may no longer be in effect." The fetch of https://www.isbe.net/ebfdist (the current-year page) did not show this notice in the page text parsed. Use ebfdist for current-year facts.
 7. Two different dollar figures (not a conflict). The statute fixes "$350,000,000". ISBE's FY 2027 statement says P.A. 104-0464 "provides $300 million in new funding" for tiers. These are separate figures (a statutory floor versus the year's appropriation); the packet did not find a source that states how they interact beyond the statute's (g)(9) mechanism.
 8. Governor's veto status on HB0111 (see Not found 5).
+
+---
+
+## Addendum, 2026-12-17 (gathered by the main session in a browser, at the owner's request)
+
+### A.1 Illinois Department of Revenue, PIO-62, An Overview of the Property Tax Extension Limitation Law by Referendum (R-02/12)
+URL: https://tax.illinois.gov/research/publications/pio-62.html · Accessed 2026-12-17 · Agency; primary. Reached from https://tax.illinois.gov/localgovernments/property/ptell.html (owner-supplied).
+
+> The PTELL is designed to limit the increases in property tax extensions (total taxes billed) for non-home rule taxing districts.
+
+> The PTELL does not "cap" either individual property tax bills or individual property assessments. Instead, the PTELL allows a taxing district to receive a limited inflationary increase in tax extensions on existing property, plus an additional amount for new construction.
+
+> Increases in property tax extensions are limited to the lesser of 5% or the increase in the national Consumer Price Index (CPI) for the year preceding the levy year. The limitation can be increased for a taxing body with voter approval.
+
+> Taxing districts are allowed additional increases for new construction, annexations to the district, voter-approved increases in the extension limit or limitation for one or more levy years, voter-approved increases in tax rates and voter-approved new tax rates for one or more levy years, and the Tax Increment Financing district (TIF) increment when the TIF expires.
+
+> The collar counties (DuPage, Kane, Lake, McHenry, and Will) became subject to the PTELL for the 1991 levy year for taxes paid in 1992; Cook County was added for the 1994 levy year for taxes paid in 1995. Public Act 89-510 allows county boards to give voters in all other counties the opportunity to decide if the PTELL should apply to their counties. In addition, Public Act 89-718 allows county boards of counties that are subject to the PTELL by referendum to give voters the opportunity to rescind the PTELL using the same referendum process.
+
+### A.2 105 ILCS 5/18-8.15, current text on ilga.gov
+URL: https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K18-8.15.htm (redirect target of the fulltext.asp URL) · Accessed 2026-12-17 in a browser.
+
+> (a)(4) As used in this Section, the following terms shall have the meanings ascribed in this paragraph (4): … "Extension Limitation Ratio" means a numerical ratio in which the numerator is the Base Tax Year's Extension and the denominator is the Preceding Tax Year's Extension. … "PTELL" means the Property Tax Extension Limitation Law.
+
+> (c)(2) "Local Capacity Target" means, for an Organizational Unit, that dollar amount that is obtained by multiplying its Adequacy Target by its Local Capacity Ratio.
+
+> (c)(2)(B) An Organizational Unit's Local Capacity Ratio in a given year is the percentage obtained by dividing its Adjusted EAV or PTELL EAV, whichever is less, by its Adequacy Target, …
+
+> (d)(4) "PTELL EAV" means a figure calculated by the State Board for Organizational Units subject to PTELL as described in this paragraph (4) for the purposes of calculating an Organizational Unit's Local Capacity Ratio. Except as otherwise provided in this paragraph (4), the PTELL EAV of an Organizational Unit shall be equal to the product of the equalized assessed valuation last used in the calculation of general State aid under Section 18-8.05 of this Code (now repealed) or Evidence-Based Funding under this Section and the Organizational Unit's Extension Limitation Ratio.
+
+> (Source: P.A. 103-8, eff. 6-7-23; 103-154, eff. 6-30-23; 103-175, eff. 6-30-23; 103-605, eff. 7-1-24; 103-780, eff. 8-2-24; 103-802, eff. 1-1-25; 104-2, eff. 6-16-25; 104-417, eff. 8-15-25; 104-435, eff. 11-21-25; 104-803, eff. 8-7-26; 104-852, eff. 8-21-26.)

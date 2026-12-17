@@ -57,3 +57,18 @@ Status key: **Q** = supported by a verbatim quote in the packet · **D** = defin
 | 49 | Cahokia relief sought, holding, quote; adequacy not decided | 5.4 ¶¶ 1, 2, 22, 47 | Q |
 
 Not on the page because unverified: state and local revenue shares; FY 2027 Tier 1 target ratio; Chicago Urban League (2009); 2017 CPS suit. These are listed under `open_questions` in the state file.
+
+## Added 2026-12-17 (design review round 2)
+
+| # | Claim on the page | Packet § | Status |
+|---|---|---|---|
+| P1 | PTELL limits growth in a district's total property tax bill (extension); applies to non-home rule taxing districts; does not cap individual bills or assessments | A.1 | Q |
+| P2 | Increase limited to lesser of 5% or prior-year CPI; added amounts for new construction and annexation; voters can raise the limit or rates | A.1 | Q |
+| P3 | Collar counties under PTELL from 1991 levy year, Cook from 1994; other counties by referendum, which can be rescinded | A.1 | Q (source dated 02/2012; county list OWNER) |
+| P4 | Local Capacity Ratio uses Adjusted EAV or PTELL EAV, "whichever is less" | A.2 (c)(2)(B) | Q |
+| P5 | PTELL EAV = EAV × Extension Limitation Ratio, a ratio of two years' extensions | A.2 (a)(4), (d)(4) | Q |
+| P6 | Under PTELL, expected local contribution can be measured from less than full Adjusted EAV | A.2 (c)(2)(B) | D (follows from "whichever is less") |
+| T1 | The bill goes by two names: Section 1 "Invest in Kids Act"; preamble "Evidence-Based Funding for Student Success Act"; ISBE uses the second | 1.1; 3 | Q (owner confirmed framing 2026-12-17) |
+| T2 | Invest in Kids is the name of a tax-credit scholarship program the same bill created | Conflicts §1 | Q |
+
+Moved, not changed: the reform-history and key-case paragraphs now live in `timeline[].detail` and `key_cases[].detail`. The Edgar "legislative forum" quote moved into the Edgar case pop-up. Existing rows above still apply to them.

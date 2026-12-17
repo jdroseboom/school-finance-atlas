@@ -244,24 +244,15 @@ tbody th { font-weight: 700; }
 .tl__btn:focus-visible { outline: 3px solid var(--focus); box-shadow: 0 0 0 5px var(--green-900); }
 .tl__more { display: inline-block; margin-left: var(--space-2xs); font-weight: 700; color: var(--link); text-decoration: underline; text-underline-offset: .18em; white-space: nowrap; }
 
-/* Courthouse graphic */
-.court { margin-top: var(--space-m); --stone: #e9e3d6; --stone-dark: #cfc6b2; }
-.court__roof { clip-path: polygon(50% 0, 100% 100%, 0 100%); background: var(--green-800); aspect-ratio: 7 / 1; display: grid; place-items: end center; padding-bottom: 0.6em; }
-.court__roof span { color: var(--gold-400); font-weight: 800; font-size: var(--step--2); letter-spacing: .12em; text-transform: uppercase; text-align: center; padding-inline: 22%; line-height: 1.2; }
-.court__beam { height: 0.9rem; background: var(--green-700); margin-inline: 1%; }
-.court__bays { list-style: none; padding: 0 3%; margin: 0; display: grid; grid-template-columns: repeat(var(--bays), 1fr); background: var(--stone); }
-.court__bays li { margin: 0 !important; display: flex; }
-.court__bay { all: unset; box-sizing: border-box; cursor: pointer; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-3xs); min-height: 11rem; padding: var(--space-s) var(--space-3xs); text-align: center; color: var(--green-900);
-  border-inline: clamp(8px, 2.2vw, 16px) solid transparent;
-  background:
-    linear-gradient(var(--paper), var(--paper)) padding-box,
-    repeating-linear-gradient(90deg, var(--stone-dark) 0 2px, var(--stone) 2px 5px) border-box; }
-.court__bay:hover, .court__bay:focus-visible { background: linear-gradient(var(--gold-100), var(--gold-100)) padding-box, repeating-linear-gradient(90deg, var(--stone-dark) 0 2px, var(--stone) 2px 5px) border-box; }
-.court__bay:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; box-shadow: inset 0 0 0 6px var(--green-900); }
-.court__year { font-weight: 800; font-size: var(--step-2); line-height: 1; color: var(--green-800); }
-.court__name { font-weight: 700; font-size: var(--step--1); line-height: 1.2; text-decoration: underline; text-underline-offset: .18em; color: var(--link); }
-.court__steps { height: 1.6rem; background: linear-gradient(var(--stone-dark) 0 33%, var(--stone) 33% 66%, var(--stone-dark) 66%); }
-.court figcaption { margin-top: var(--space-2xs); font-size: var(--step--1); color: var(--ink-muted); }
+/* Key cases list (opens the same pop-ups as the timeline) */
+.case-list { list-style: none; padding: 0 !important; display: grid; gap: var(--space-2xs); margin-top: var(--space-s); }
+.case-list li { margin: 0 !important; }
+.case-list__btn { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 4.5rem 1fr; column-gap: var(--space-s); padding: var(--space-xs) var(--space-s); border: 2px solid var(--rule); border-radius: var(--radius); }
+.case-list__btn:hover { border-color: var(--green-600); background: var(--green-50); }
+.case-list__btn:focus-visible { outline: 3px solid var(--focus); box-shadow: 0 0 0 5px var(--green-900); }
+.case-list__year { grid-row: span 2; font-weight: 800; font-size: var(--step-1); color: var(--green-800); }
+.case-list__name { font-weight: 700; color: var(--link); text-decoration: underline; text-underline-offset: .18em; }
+.case-list__court { font-size: var(--step--1); color: var(--ink-muted); }
 
 /* Pop-ups (native popover) */
 .pop { width: min(40rem, calc(100vw - 2rem)); max-height: min(80vh, 44rem); overflow: auto; margin: auto; padding: 0; border: 0; border-radius: var(--radius); border-top: 6px solid var(--gold-400); box-shadow: 0 24px 60px rgb(11 46 36 / .35); color: var(--ink); background: var(--paper); font-size: var(--step--1); }
@@ -277,3 +268,8 @@ tbody th { font-weight: 700; }
 .pop > :last-child { margin-bottom: var(--space-m); }
 .sources__intro { font-size: var(--step--1); color: var(--ink-muted); margin-bottom: var(--space-s); }
 .flow li + li, .tl li + li { margin-top: 0; }
+
+/* Insert box ("callout") for a side topic inside a section */
+.callout { margin-block: var(--space-m); padding: var(--space-m); background: var(--gold-100); border-radius: var(--radius); border-top: 6px solid var(--gold-400); font-size: var(--step--1); }
+.callout > * + * { margin-top: var(--space-xs); }
+.prose .callout h3 { margin-top: 0; font-size: var(--step-1); }
