@@ -1,0 +1,59 @@
+# Illinois claim table
+
+Page: `src/content/states/illinois.md` · Drafted 2026-12-17 · Source packet: `research/illinois/sources.md` (§ numbers below refer to it)
+
+Status key: **Q** = supported by a verbatim quote in the packet · **D** = definitional or arithmetic restatement of a quoted passage · **OWNER** = needs owner judgment (see open questions)
+
+| # | Claim on the page | Packet § | Status |
+|---|---|---|---|
+| 1 | EBF enacted 2017 by P.A. 100-0465, codified at 105 ILCS 5/18-8.15 | 1.1, 1.2, 2 | Q |
+| 2 | Formula estimates cost per district, subtracts expected local contribution and existing state aid; new money to furthest below | 2.1 (a)(2)(A)–(D) | Q |
+| 3 | Goal of full funding by June 30, 2027 | 2.1 (a)(1) | Q |
+| 4 | Statute: four steps; ISBE: three stages | 2.1; 3.1 slide 4 | Q |
+| 5 | Essential Elements "identified through academic research…" | 2.2 | Q |
+| 6 | K-3 class size 15 low-income / 20 other; 4-12 20 / 25 | 2.3 (b)(2)(A) | Q |
+| 7 | One nurse per 750 students | 2.3 (b)(2)(G) | Q |
+| 8 | Per-student amounts for materials, technology, maintenance | 2.3 (b)(2)(M)–(T) | Q |
+| 9 | Added staff for low-income students and English learners; special education by enrollment | 2.3 (b)(2)(V)–(X) | Q |
+| 10 | Salaries use statewide averages and a regionalization factor | 2.3 (b)(1), (b)(3) | Q |
+| 11 | Target recalculated yearly | 3.1 slide 8 | Q |
+| 12 | Local Capacity = assumed local contribution, based on EAV relative to Adequacy Target, ranked statewide | 2.4 (c)(1), (c)(2)(B)–(C) | Q, but see OWNER: LCR vs. LCP |
+| 13 | Formula does not set the district's tax rate | 2.4 "assumed"; 5.3 Carr ("not a taxing statute") | D |
+| 14 | Percent of Adequacy = (Local Capacity + CPPRT + BFM) ÷ Adequacy Target | 2.6 (f)(2)–(4) | Q (page simplifies Preliminary vs. Final) |
+| 15 | CPPRT data from Illinois Department of Revenue | 3.1 slide 18 | Q |
+| 16 | "70 cents per dollar" illustration | — | D (illustration of a ratio) |
+| 17 | ISBE quote on low Percent of Adequacy | 3.1 slide 20 | Q |
+| 18 | BFM = prior year's funding; hold-harmless | 2.5 (e)(2); 3.1 slide 18 | Q |
+| 19 | Only New State Funds pass through tiers | 2.2 definition; 2.7 (g)(1) | Q |
+| 20 | Tier boundaries and shares (50 / 49 / 0.9 / 0.1) | 2.7 (g)(1), (g)(3) | Q |
+| 21 | Tier 1 districts also share in Tier 2 money | 2.7 (g)(3)(B); 3.1 slide 22 | Q |
+| 22 | Tier 1 cutoff set yearly to distribute at 30% rate | 2.7 (g)(4)(A), (g)(5)(A); 3.2 slide 59 | Q |
+| 23 | New money joins next year's base | 2.5 (e)(2) | Q |
+| 24 | Structure designed to move lowest-funded districts faster | 2.1 (a)(2)(D) | D |
+| 25 | Minimum Funding Level $350M; up to $50M property tax relief counts | 2.7 (g)(9) | Q |
+| 26 | MFL is a target, not an appropriation | 2.7 (g)(9) "intended to establish a target" | Q |
+| 27 | Shortfall reduces Tier 4, 3, 2, 1 in order | 2.7 (g)(9)(A)–(D) | Q |
+| 28 | FY 2027: $300M new funding | 3.3 | Q |
+| 29 | $4B needed to reach 90% | 3.4 | Q |
+| 30 | Constitution: State has primary responsibility | 4 (via Edgar and HC0040) | Q, see OWNER: constitution page not opened |
+| 31 | Statute purpose (a)(1)(D) quote | 2.1 | Q |
+| 32 | Edgar: 13-to-1 tax base allegation, 1989-90 | 5.1 Background | Q (presented as plaintiffs' allegation) |
+| 33 | Property tax relief grant mechanics and priority order | 2.9 (b), (b-5) | Q |
+| 34 | Over $300M up to $50M to relief grants | 2.7 (g)(9.5) | Q (page omits FY 2026 exception; minor) |
+| 35 | FY 2027 appropriation $9,286,239,000 from four funds | 3.5 | Q, **OWNER: veto status unconfirmed** |
+| 36 | General State Aid foundation formula description and quote | 6.1 | Q |
+| 37 | Separate special ed and EL grants before EBF | 1.3 | Q |
+| 38 | Edgar quote "reform must be undertaken in a legislative forum" | 5.1 Closing | Q |
+| 39 | SB1947 passed 8/29/2017, approved 8/31/2017, effective immediately | 1.2 | Q |
+| 40 | "Evidence-Based Funding for Student Success Act" name; based on SB1 | 1.1, 2.1 (a)(2) | Q, **OWNER: short-title framing** |
+| 41 | SB1947 also created a tax-credit scholarship program under another short title | 1.1; Conflicts 1 | Q |
+| 42 | Replaced GSA from 2017-18; five programs combined | 1.1 synopsis; 1.3 | Q |
+| 43 | 2016-17 totals became starting BFM | 2.5 (e)(1) | Q |
+| 44 | Amended many times; acts through 2026 | 2 source line | Q |
+| 45 | Share of districts ≥90%: 22.7% (FY18) → 36.85% (FY27) | 3.4 | Q |
+| 46 | Edgar facts, holdings, and quotes | 5.1 | Q |
+| 47 | Lewis E. holding and quote | 5.2 | Q |
+| 48 | Carr standing holding and quote | 5.3 | Q |
+| 49 | Cahokia relief sought, holding, quote; adequacy not decided | 5.4 ¶¶ 1, 2, 22, 47 | Q |
+
+Not on the page because unverified: state and local revenue shares; FY 2027 Tier 1 target ratio; Chicago Urban League (2009); 2017 CPS suit. These are listed under `open_questions` in the state file.

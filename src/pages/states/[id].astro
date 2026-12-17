@@ -1,0 +1,76 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { visibleStates, fmtDate } from '../../lib';
+
+export async function getStaticPaths() {
+  const states = await visibleStates();
+  return states.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const stale = Date.now() - d.as_of.getTime() > 365 * 24 * 3600 * 1000;
+---
+<Base title={d.state}>
+  <article class="state">
+    {d.status !== 'published' && (
+      <p class="notice draft" role="note">Status: {d.status}. Not reviewed for publication.</p>
+    )}
+    <h1>{d.state}</h1>
+    <p class="meta">Content as of <time datetime={d.as_of.toISOString().slice(0, 10)}>{fmtDate(d.as_of)}</time>
+      {d.reviewed_by && <> · Reviewed by {d.reviewed_by}</>}</p>
+    {stale && <p class="notice" role="note">This page was last verified more than 12 months ago.</p>}
+
+    <dl class="facts">
+      {d.formula_type && <><dt>Formula type</dt><dd>{d.formula_type}</dd></>}
+      {d.enacting_statute.name && (
+        <><dt>Enacting statute</dt><dd>
+          {d.enacting_statute.url ? <a href={d.enacting_statute.url}>{d.enacting_statute.name}</a> : d.enacting_statute.name}
+          {d.enacting_statute.citation && <> ({d.enacting_statute.citation})</>}
+        </dd></>
+      )}
+      {d.current_code_citation && <><dt>Current code</dt><dd>{d.current_code_citation}</dd></>}
+      {d.shanker_profile_url && <><dt>Finance indicators</dt><dd><a href={d.shanker_profile_url}>Shanker Institute state profile</a> (secondary source)</dd></>}
+    </dl>
+
+    <Content />
+
+    {d.key_cases.length > 0 && (
+      <section aria-labelledby="cases-h">
+        <h2 id="cases-h">Case table</h2>
+        <table>
+          <thead><tr><th scope="col">Case</th><th scope="col">Court</th><th scope="col">Year</th><th scope="col">Holding</th><th scope="col">Effect on funding</th></tr></thead>
+          <tbody>
+            {d.key_cases.map((c) => (
+              <tr><td>{c.url ? <a href={c.url}>{c.name}</a> : c.name}</td><td>{c.court}</td><td>{c.year}</td><td>{c.holding_summary}</td><td>{c.funding_effect}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+    )}
+
+    {d.timeline.length > 0 && (
+      <section aria-labelledby="tl-h">
+        <h2 id="tl-h">Timeline</h2>
+        <ol class="timeline">
+          {d.timeline.map((t) => <li><strong>{t.year}</strong> {t.event} {t.source_url && <a href={t.source_url}>[source]</a>}</li>)}
+        </ol>
+      </section>
+    )}
+
+    <section aria-labelledby="src-h">
+      <h2 id="src-h">Source list</h2>
+      {d.sources.length === 0 ? <p>No sources recorded yet.</p> : (
+        <ul>{d.sources.map((s) => <li><a href={s.url}>{s.title}</a>, accessed {fmtDate(s.accessed)}</li>)}</ul>
+      )}
+    </section>
+
+    {import.meta.env.DEV && d.open_questions.length > 0 && (
+      <section class="review" aria-labelledby="oq-h">
+        <h2 id="oq-h">Open questions (shown only in local review)</h2>
+        <ul>{d.open_questions.map((q) => <li>{q}</li>)}</ul>
+      </section>
+    )}
+  </article>
+</Base>

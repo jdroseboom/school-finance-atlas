@@ -1,0 +1,23 @@
+---
+import '../styles/site.css';
+import { href } from '../lib';
+const { title } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? `${title} · School Finance Atlas` : 'School Finance Atlas'}</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href={href('/')}>School Finance Atlas</a>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <p class="disclaimer">For general information. Not legal advice. Laws and appropriations change; check the primary sources linked on each page.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,224 @@
+---
+state: Illinois
+abbreviation: IL
+status: in-review
+as_of: 2026-12-17
+reviewed_by: ""
+formula_type: "Evidence-based adequacy"
+enacting_statute:
+  name: "Public Act 100-0465 (Senate Bill 1947, 100th General Assembly)"
+  citation: "P.A. 100-0465, approved and effective Aug. 31, 2017"
+  url: "https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465"
+current_code_citation: "105 ILCS 5/18-8.15"
+shanker_profile_url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_il.pdf"
+key_cases:
+  - name: "Committee for Educational Rights v. Edgar, 174 Ill. 2d 1"
+    court: "Supreme Court of Illinois"
+    year: 1996
+    holding_summary: "The court held that funding disparities caused by differences in local property wealth did not violate the education article's efficiency requirement, and that whether education is \"high quality\" is a question for the legislature, not the courts. It also held that education is not a fundamental right for equal protection purposes."
+    funding_effect: "None directly. The complaint was dismissed, and the court said reform had to come through the General Assembly."
+    url: "https://static.case.law/ill-2d/174/html/0001-01.html"
+  - name: "Lewis E. v. Spagnolo, 186 Ill. 2d 198"
+    court: "Supreme Court of Illinois"
+    year: 1999
+    holding_summary: "The court reaffirmed Edgar and held that the student plaintiffs could not state a claim under the education article."
+    funding_effect: "None directly. The ruling confirmed that education-article funding claims could not proceed in Illinois courts."
+    url: "https://www.illinoiscourts.gov/Resources/cd9a127c-083a-4730-b85c-cbd642ecf23f/83382.htm"
+  - name: "Carr v. Koch, 2012 IL 113414"
+    court: "Supreme Court of Illinois"
+    year: 2012
+    holding_summary: "The court held that taxpayers lacked standing to challenge the General State Aid statute under equal protection, because the statute was a funding statute, not a taxing statute, and local districts set their own tax rates."
+    funding_effect: "None directly. The challenge to the pre-2017 formula was dismissed."
+    url: "https://www.illinoiscourts.gov/Resources/105fb5fb-a366-4234-8127-95240cdbb95a/113414.pdf"
+  - name: "Cahokia Unit School District No. 187 v. Pritzker, 2021 IL 126212"
+    court: "Supreme Court of Illinois"
+    year: 2021
+    holding_summary: "School districts sought an order requiring the Governor to fund the state's learning standards by the June 30, 2027 date in the Evidence-Based Funding law. The court held that the Governor was not a proper defendant and that the case presented no actual controversy. It did not decide whether funding levels were adequate."
+    funding_effect: "None directly. The complaint was dismissed."
+    url: "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/396d4c84-0e27-408c-bda1-d6a6fb71e352/Cahokia%20Unit%20School%20District%20No.%20187%20v.%20Pritzker,%202021%20IL%20126212.pdf"
+timeline:
+  - year: 1970
+    event: "The Illinois Constitution of 1970 states that the State \"has the primary responsibility for financing the system of public education\" (art. X, § 1)."
+    source_url: "https://static.case.law/ill-2d/174/html/0001-01.html"
+  - year: 1996
+    event: "Committee for Educational Rights v. Edgar: the Illinois Supreme Court affirmed dismissal of a challenge to the school funding system."
+    source_url: "https://static.case.law/ill-2d/174/html/0001-01.html"
+  - year: 1999
+    event: "Lewis E. v. Spagnolo: the court reaffirmed Edgar."
+    source_url: "https://www.illinoiscourts.gov/Resources/cd9a127c-083a-4730-b85c-cbd642ecf23f/83382.htm"
+  - year: 2012
+    event: "Carr v. Koch: the court dismissed a taxpayer challenge to the General State Aid statute for lack of standing."
+    source_url: "https://www.illinoiscourts.gov/Resources/105fb5fb-a366-4234-8127-95240cdbb95a/113414.pdf"
+  - year: 2017
+    event: "Public Act 100-0465 (SB1947) enacted Evidence-Based Funding, effective Aug. 31, 2017, for the 2017-2018 school year onward. It replaced General State Aid and folded in several special education and English learner grants."
+    source_url: "https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465"
+  - year: 2021
+    event: "Cahokia Unit School District No. 187 v. Pritzker: the court dismissed a suit seeking full funding by the statute's 2027 goal date."
+    source_url: "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/396d4c84-0e27-408c-bda1-d6a6fb71e352/Cahokia%20Unit%20School%20District%20No.%20187%20v.%20Pritzker,%202021%20IL%20126212.pdf"
+  - year: 2027
+    event: "June 30, 2027 is the date by which the statute states its purpose of a fully funded system (105 ILCS 5/18-8.15(a)(1))."
+    source_url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15"
+sources:
+  - title: "105 ILCS 5/18-8.15, Evidence-Based Funding for student success (statute; primary)"
+    url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15"
+    accessed: 2026-12-17
+  - title: "Public Act 100-0465 (SB1947), full text (public act; primary)"
+    url: "https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465"
+    accessed: 2026-12-17
+  - title: "SB1947, 100th General Assembly, bill status (legislature record; primary)"
+    url: "https://www.ilga.gov/legislation/BillStatus.asp?DocNum=1947&GAID=14&DocTypeID=SB&SessionID=91&GA=100"
+    accessed: 2026-12-17
+  - title: "105 ILCS 5/2-3.170, Property tax relief pool grants (statute; primary)"
+    url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K2-3.170"
+    accessed: 2026-12-17
+  - title: "Public Act 104-0464 (HB0111), FY 2027 budget, Art. 93 § 10 (public act; primary)"
+    url: "https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=104-0464"
+    accessed: 2026-12-17
+  - title: "ISBE, Evidence-Based Funding Distribution Calculation (agency; primary)"
+    url: "https://www.isbe.net/ebfdist"
+    accessed: 2026-12-17
+  - title: "ISBE, The Basics of Evidence-Based Funding (agency slide deck; primary)"
+    url: "https://www.isbe.net/Documents/EBF-Basics.pdf"
+    accessed: 2026-12-17
+  - title: "ISBE, Understanding Evidence-Based Funding: A Technical Guide (agency slide deck; primary)"
+    url: "https://www.isbe.net/Documents/EBF_Presentation_Detailed.pdf"
+    accessed: 2026-12-17
+  - title: "ISBE, FY 2027 EBF At a Glance (agency; primary)"
+    url: "https://www.isbe.net/Documents/FY27-EBF-At-a-Glance.pdf"
+    accessed: 2026-12-17
+  - title: "Committee for Educational Rights v. Edgar, 174 Ill. 2d 1 (1996) (court opinion; primary; via Harvard Caselaw Access Project)"
+    url: "https://static.case.law/ill-2d/174/html/0001-01.html"
+    accessed: 2026-12-17
+  - title: "Lewis E. v. Spagnolo, 186 Ill. 2d 198 (1999) (court opinion; primary)"
+    url: "https://www.illinoiscourts.gov/Resources/cd9a127c-083a-4730-b85c-cbd642ecf23f/83382.htm"
+    accessed: 2026-12-17
+  - title: "Carr v. Koch, 2012 IL 113414 (court opinion; primary)"
+    url: "https://www.illinoiscourts.gov/Resources/105fb5fb-a366-4234-8127-95240cdbb95a/113414.pdf"
+    accessed: 2026-12-17
+  - title: "Cahokia Unit School District No. 187 v. Pritzker, 2021 IL 126212 (court opinion; primary)"
+    url: "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/396d4c84-0e27-408c-bda1-d6a6fb71e352/Cahokia%20Unit%20School%20District%20No.%20187%20v.%20Pritzker,%202021%20IL%20126212.pdf"
+    accessed: 2026-12-17
+  - title: "School Finance Indicators Database, Illinois profile, 2022-23 data (secondary)"
+    url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_il.pdf"
+    accessed: 2026-12-17
+open_questions:
+  - "Local Capacity Target: the statute's (c)(2) says Adequacy Target x Local Capacity Ratio; ISBE's Technical Guide (slide 45) says Local Capacity Percentage x Adequacy Target. The page describes it generally. Owner to confirm which governs in practice and whether to explain the difference."
+  - "FY 2027 appropriation: P.A. 104-0464 prints $9,286,239,000 for EBF, but the Governor issued item/reduction vetoes on the act. Confirm the EBF line was not reduced before citing the total."
+  - "Short title: P.A. 100-0465 Section 1 says 'Invest in Kids Act'; the WHEREAS clause and ISBE say 'Evidence-Based Funding for Student Success Act'. The page uses the ISBE name and notes the bill was an omnibus. Owner to confirm framing."
+  - "State and local shares of school revenue in Illinois: no primary source in the packet. Need an ISBE or Census source before stating any share."
+  - "FY 2027 Tier 1 Target Ratio: not verified (spreadsheets not opened)."
+  - "Chicago Urban League v. State of Illinois (Cook County, 2009) and the 2017 Chicago Public Schools suit: not verified; decide whether to include."
+  - "Repeal of 18-8.05 by P.A. 100-582 (eff. 3-23-18): not opened."
+  - "ilga.gov reader-facing URLs were not opened by the researcher (site blocks automation); text came from ILGA's ftp mirror. Link-check and spot-check by hand."
+  - "Constitution art. X, § 1 text is quoted from the Edgar opinion and an ILGA resolution, not from the ilga.gov constitution page itself."
+  - "Statute copy was synced on or before Nov. 1, 2026. Recheck 18-8.15 for later amendments before publishing."
+  - "Link to the Illinois EBF District Explorer once it exists."
+---
+
+## At a glance
+
+Illinois funds its public schools mainly through Evidence-Based Funding (EBF), enacted in 2017 by Public Act 100-0465 and codified at 105 ILCS 5/18-8.15. It is called "evidence-based" because the law builds each district's cost estimate from staff and programs it identifies "through academic research as necessary to improve student success." EBF first estimates what it should cost each district to educate its own students. It then subtracts what the district is expected to raise locally and what the state already provides. New state money goes first to the districts furthest below their target. The law states a goal of a system with the resources it describes by June 30, 2027.
+
+## How the formula works
+
+The statute describes four steps ([105 ILCS 5/18-8.15(a)(2)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The Illinois State Board of Education (ISBE) runs the calculation each year.
+
+<figure class="diagram" aria-labelledby="ebf-steps-cap">
+<ol class="steps">
+<li><strong>1. Set a target.</strong> What should it cost to educate this district's students? This is the <em>Adequacy Target</em>.</li>
+<li><strong>2. Count local resources.</strong> How much is the district expected to contribute from local property taxes? This is its <em>Local Capacity</em>.</li>
+<li><strong>3. Measure the gap.</strong> Add up the district's local capacity and the state money it already gets, and divide by the target. This is its <em>Percent of Adequacy</em>.</li>
+<li><strong>4. Distribute new money.</strong> Each year's new state money goes mostly to the districts with the lowest Percent of Adequacy.</li>
+</ol>
+<figcaption id="ebf-steps-cap">The four steps of Evidence-Based Funding, as set out in 105 ILCS 5/18-8.15(a)(2).</figcaption>
+</figure>
+
+### Step 1: The Adequacy Target
+
+The Adequacy Target is the law's estimate of what it would cost a district to provide a set list of "Essential Elements": staff, programs, and per-student spending that the statute identifies "through academic research as necessary to improve student success" ([18-8.15(a)(4), (b)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+
+The statute builds the target from staffing ratios rather than a single per-student dollar amount. For example:
+
+- **Class size.** The law funds one core teacher for every 15 low-income students and every 20 other students in kindergarten through grade 3. In grades 4 through 12 the ratios are 20 and 25 ([18-8.15(b)(2)(A)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+- **Support staff.** It funds counselors, nurses, librarians, principals, and other positions by ratio. One nurse is funded for every 750 students, for example ([18-8.15(b)(2)(F)–(L)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+- **Per-student amounts.** It sets dollar amounts per student for items such as instructional materials, technology, and maintenance ([18-8.15(b)(2)(M)–(T)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+- **Added staff for low-income students, English learners, and special education.** It adds tutors, pupil support staff, and extended-day and summer school teachers for each group of low-income students and English learners. It also adds special education staff in proportion to enrollment ([18-8.15(b)(2)(V)–(X)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+
+Salaries in the target are based on statewide average salaries and adjusted for regional wage differences ([18-8.15(b)(1), (b)(3)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). Because each district's enrollment and student needs differ, each district has its own target. ISBE recalculates it every year ([EBF Basics, slide 8](https://www.isbe.net/Documents/EBF-Basics.pdf)).
+
+### Step 2: Local Capacity
+
+Local Capacity is the amount a district "is assumed to contribute toward its Adequacy Target" from local resources ([18-8.15(c)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). It is based mainly on the district's property wealth: the taxable value of property in the district, called equalized assessed valuation (EAV), compared with its Adequacy Target ([18-8.15(c)(2)(B)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The calculation ranks every district's property wealth against all other districts in the state ([18-8.15(c)(2)(C)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+
+This is an expected contribution. The formula assumes a district can raise this amount locally. It does not set the district's tax rate.
+
+### Step 3: Percent of Adequacy
+
+The formula adds three things: the district's Local Capacity; its Base Funding Minimum, which is the EBF money it received the year before (explained in Step 4); and a smaller item, its revenue from the Corporate Personal Property Replacement Tax (CPPRT), measured with Illinois Department of Revenue data ([EBF Basics, slide 18](https://www.isbe.net/Documents/EBF-Basics.pdf)). It then divides that sum by the Adequacy Target. The result is the district's Percent of Adequacy ([18-8.15(f)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+
+A district at 100% has the resources the formula says it needs. A district at 70% has about 70 cents for every dollar of its target. ISBE describes a lower Percent of Adequacy as meaning the district "is distant from meeting its Adequacy Target and needs greater state assistance" ([EBF Basics, slide 20](https://www.isbe.net/Documents/EBF-Basics.pdf)).
+
+### Step 4: Distributing new money through tiers
+
+Each district first keeps the EBF money it received the year before. This is the **Base Funding Minimum**. ISBE calls it a "hold harmless" provision, meaning a district's EBF money does not fall from one year to the next as long as the total appropriation does not fall ([18-8.15(e)(2), (g)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15); [EBF Basics, slide 18](https://www.isbe.net/Documents/EBF-Basics.pdf)). Only money above that level, called "New State Funds," passes through the tiers.
+
+Districts are sorted into four tiers by Percent of Adequacy ([18-8.15(g)(3)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)):
+
+| Tier | Which districts | Share of new money |
+|---|---|---|
+| Tier 1 | Furthest below adequacy (below a cutoff recalculated each year) | 50% |
+| Tier 2 | All Tier 1 districts plus others below 90% | 49% |
+| Tier 3 | From 90% up to 100% | 0.9% |
+| Tier 4 | At or above 100% | 0.1% |
+
+The tier shares are fixed in [18-8.15(g)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15). The Tier 2 pool is shared by Tier 1 and Tier 2 districts, so Tier 1 districts receive money from both the Tier 1 pool and the Tier 2 pool. The 90% line between Tier 2 and Tier 3 comes from the statute, which sets Tier 2's target at 90% of adequacy. The Tier 1 cutoff moves each year: ISBE sets it at the level where the Tier 1 pool, paid out as 30% of each Tier 1 district's gap, is used up ([18-8.15(g)(4)(A), (g)(5)(A)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15); [ISBE Technical Guide, slide 59](https://www.isbe.net/Documents/EBF_Presentation_Detailed.pdf)).
+
+Whatever a district receives in a year becomes part of its Base Funding Minimum the next year ([18-8.15(e)(2)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The statute states that the distribution method "allocates new State funding to those Organizational Units that are least well-funded" ([18-8.15(a)(2)(D)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). ("Organizational Unit" is the statute's term for a school district or other unit that receives EBF.)
+
+### How much new money the law calls for
+
+The statute sets a "Minimum Funding Level" of $350,000,000 in new money each year ([18-8.15(g)(9)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). Up to $50 million of money for property tax relief grants (see below) counts toward that level. In most years, new money above $300 million goes to those grants until they reach $50 million ([18-8.15(g)(9.5)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The Minimum Funding Level is a target, not an appropriation; the General Assembly sets the actual amount each year in the budget. If new money falls short of the target, the amounts set aside for each tier are cut in order: Tier 4 first, then Tier 3, then Tier 2, then Tier 1, so the districts furthest from adequacy are cut last ([18-8.15(g)(9)(A)–(D)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+
+For fiscal year 2027, ISBE states that the budget act "provides $300 million in new funding" for tier distribution ([ISBE, EBF Distribution](https://www.isbe.net/ebfdist)). ISBE also reports that "$4 billion is required to move all Organizational Units to 90% of adequacy," the Tier 2 target ([ISBE, FY 2027 EBF At a Glance](https://www.isbe.net/Documents/FY27-EBF-At-a-Glance.pdf)).
+
+## Where the money comes from
+
+EBF counts two kinds of resources toward each district's target: local resources, measured mainly through property wealth, and state aid. The Illinois Constitution states that "the State has the primary responsibility for financing the system of public education" (Ill. Const. 1970, art. X, § 1, as quoted in [Edgar](https://static.case.law/ill-2d/174/html/0001-01.html)). The EBF statute repeats this. It states a purpose of ensuring that "this State satisfies its obligation to assume the primary responsibility to fund public education and simultaneously relieve the disproportionate burden placed on local property taxes to fund schools" ([18-8.15(a)(1)(D)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+
+**Local property taxes.** Districts levy their own property taxes. Because property wealth varies widely between districts, the same tax rate raises very different amounts in different places. In Edgar (1996), the Illinois Supreme Court described the plaintiffs' allegation that in 1989-90, "the average tax base in the wealthiest 10% of elementary schools was over 13 times the average tax base in the poorest 10%" ([Edgar](https://static.case.law/ill-2d/174/html/0001-01.html)). EBF does not change how local taxes are levied. It accounts for local wealth through Local Capacity, so that districts with less property wealth receive more state aid.
+
+**Property tax relief grants.** The 2017 law also created a separate grant program, [105 ILCS 5/2-3.170](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K2-3.170). It pays state money to eligible districts that lower their local property tax levy. Districts with the highest tax rates relative to similar districts receive grants first, until the funds run out ([2-3.170(b-5)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K2-3.170)). As described above, the EBF statute directs new money above $300 million in most years to this program, up to $50 million.
+
+**State appropriation.** The FY 2027 budget act appropriates $9,286,239,000 to ISBE for Evidence-Based Funding, drawn from four state funds. Most of that total continues each district's Base Funding Minimum; ISBE describes $300 million of it as new funding for the tiers ([P.A. 104-0464, Art. 93, § 10](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=104-0464)).
+
+## Reform history
+
+**Before 2017: General State Aid.** Illinois previously used a foundation formula called General State Aid ([105 ILCS 5/18-8.05](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465), now repealed). The state set a per-pupil "Foundation Level" representing "the minimum level of per pupil financial support that should be available to provide for the basic education of each pupil." It then paid each district the difference between that level and what the district was assumed to raise locally ([18-8.05(A)(1), (B)(1)](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465)). Special education and English learner aid were paid through separate grants.
+
+**1996–2012: Challenges in court.** School districts, students, and taxpayers challenged the funding system three times in the Illinois Supreme Court. Each challenge was dismissed (see Key cases). A fourth suit, filed after EBF was enacted, was dismissed in 2021. In Edgar, the court wrote that "the process of reform must be undertaken in a legislative forum rather than in the courts" ([Edgar](https://static.case.law/ill-2d/174/html/0001-01.html)).
+
+**2017: Evidence-Based Funding.** The General Assembly passed SB1947 on August 29, 2017, and the Governor approved it on August 31, 2017, effective immediately ([SB1947 bill status](https://www.ilga.gov/legislation/BillStatus.asp?DocNum=1947&GAID=14&DocTypeID=SB&SessionID=91&GA=100)). The act calls the formula the "Evidence-Based Funding for Student Success Act." It notes that the formula "is based on the formula outlined in Senate Bill 1 of the 100th General Assembly" ([18-8.15(a)(2)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). SB1947 was a larger bill; it also created a separate tax-credit scholarship program under a different short title ([P.A. 100-0465](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465)).
+
+EBF replaced General State Aid starting with the 2017-2018 school year. According to ISBE, it combined "five grant programs into a single need-based funding formula": General State Aid, three special education grants, and English Learner Education ([ISBE, EBF Distribution](https://www.isbe.net/ebfdist)). Each district's 2016-2017 total from those programs became its starting Base Funding Minimum ([18-8.15(e)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+
+**Since 2017.** The statute has been amended many times since enactment. The current text lists amending acts through 2026 ([105 ILCS 5/18-8.15](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). ISBE reports that the share of districts with at least 90% of adequate funding rose from 22.7% in FY 2018 to 36.85% in FY 2027 ([ISBE, FY 2027 EBF At a Glance](https://www.isbe.net/Documents/FY27-EBF-At-a-Glance.pdf)).
+
+## Key cases
+
+**Committee for Educational Rights v. Edgar (1996).** More than 60 school districts, 37 school boards, and a group of students and parents sued the Governor and the State Board of Education. They argued that funding disparities based on local property wealth violated the education article's requirement of an "efficient" system of "high quality" schools. The Illinois Supreme Court affirmed dismissal. It held that disparities from local property wealth "do not offend section 1's efficiency requirement." It also held that "questions relating to the quality of education are solely for the legislative branch to answer." On equal protection (the constitutional guarantee that the state treat people equally under the law), the court held that education "is not a fundamental individual right for equal protection purposes." It therefore applied the "rational basis" test, under which a law is upheld if it is reasonably related to a legitimate government goal ([Edgar, 174 Ill. 2d 1](https://static.case.law/ill-2d/174/html/0001-01.html)).
+
+**Lewis E. v. Spagnolo (1999).** Students brought a claim under the education article. The court reaffirmed Edgar, writing that "questions relating to the quality of a public school education are for the legislature, not the courts, to decide." It held that the plaintiffs could not state a claim under the education article ([Lewis E., 186 Ill. 2d 198](https://www.illinoiscourts.gov/Resources/cd9a127c-083a-4730-b85c-cbd642ecf23f/83382.htm)).
+
+**Carr v. Koch (2012).** Taxpayers argued that the General State Aid statute violated equal protection because they paid higher property tax rates than residents of property-wealthy districts. The court held that they lacked standing, meaning they had not shown that the state's funding statute caused their injury, which a plaintiff must show to bring a suit. It reasoned that "the education funding statute is simply that: a funding statute. It is not a taxing statute," and that local districts set their own tax rates ([Carr, 2012 IL 113414](https://www.illinoiscourts.gov/Resources/105fb5fb-a366-4234-8127-95240cdbb95a/113414.pdf)).
+
+**Cahokia Unit School District No. 187 v. Pritzker (2021).** Filed in 2017, the year EBF was enacted, this suit asked the courts to order the Governor to submit budgets that would fully fund the state's learning standards by June 30, 2027, the goal date in the EBF statute. The court held that "the Governor is not a proper defendant because he does not have authority to grant the relief requested," and that the case did not present an actual controversy. The court did not decide whether EBF funding levels were adequate ([Cahokia, 2021 IL 126212](https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/396d4c84-0e27-408c-bda1-d6a6fb71e352/Cahokia%20Unit%20School%20District%20No.%20187%20v.%20Pritzker,%202021%20IL%20126212.pdf)).
+
+## What to watch
+
+- **The 2027 goal date.** The statute states the purpose of a fully funded system "by June 30, 2027 and beyond" ([18-8.15(a)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). ISBE reports that $4 billion would be needed to bring all districts to 90% of adequacy ([FY 2027 At a Glance](https://www.isbe.net/Documents/FY27-EBF-At-a-Glance.pdf)).
+- **Annual appropriations.** The statute's $350 million Minimum Funding Level is a target, not an appropriation. The amount of new money is set in each year's budget.
+- **Statutory amendments.** The General Assembly has amended 18-8.15 often since 2017. Check the current text before relying on any detail.
+
+## Sources
+
+The full source list, with access dates, is below. Primary sources (statutes, public acts, court opinions, ISBE documents) are listed first; secondary sources are labeled.
