@@ -123,7 +123,8 @@ sources:
     accessed: 2026-12-17
 open_questions:
   - "PTELL box: written from IDOR PIO-62 (revised 02/2012) and 105 ILCS 5/18-8.15(a)(4), (c)(2)(B), (d)(4), read on ilga.gov 2026-12-17. PIO-62 is from 2012: confirm the county list against IDOR's current Counties under the PTELL list before publishing. The box does not define 'non-home rule'; no source in hand defines it."
-  - "Local Capacity Target: page now states the statute's wording (Ratio) and ISBE's method (Percentage), and follows ISBE. Owner's dissertation (Ch. 2, eq. 13) also uses AT x LCP and says the percentile is capped at 90%. The 90% cap is not on the page: confirm it in a primary source (ISBE or statute) first."\n  - "FY 2027 appropriation: P.A. 104-0464 prints $9,286,239,000 for EBF, but the Governor issued item/reduction vetoes on the act. Confirm the EBF line was not reduced before citing the total."
+  - "Local Capacity Target: page now states the statute's wording (Ratio) and ISBE's method (Percentage), and follows ISBE. Owner's dissertation (Ch. 2, eq. 13) also uses AT x LCP and says the percentile is capped at 90%. The 90% cap is not on the page: confirm it in a primary source (ISBE or statute) first."
+  - "FY 2027 appropriation: P.A. 104-0464 prints $9,286,239,000 for EBF, but the Governor issued item/reduction vetoes on the act. Confirm the EBF line was not reduced before citing the total."
   - "State and local shares of school revenue in Illinois: no primary source in the packet. Need an ISBE or Census source before stating any share."
   - "Tier 1 Target Ratio by year: not in dissertation Chs. 1-3. Table 2.12 gives a Tier 1 cutoff of 67.4% (ISBE 2019, n.d.) and the research questions use 64%, neither tied to a fiscal year. Need ISBE's yearly calculation files (isbe.net/ebfdist, FY 2020-2027) or a later chapter."
   - "Chicago Urban League v. State of Illinois (Cook County, 2009) and the 2017 Chicago Public Schools suit: not verified; decide whether to include."
