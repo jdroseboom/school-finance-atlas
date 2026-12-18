@@ -49,6 +49,8 @@ Build five states first, all on the same template. The template is proven before
 | California | Weighted student funding (LCFF) |
 | Washington | A recent adequacy lawsuit that forced new legislation (McCleary). Confirmed as the fifth pilot state 2026-12-18 (Kansas dropped as the alternate) |
 
+**Florida added outside the pilot (owner, 2026-12-18).** Florida is a sixth state, done before Texas and California, on the same template and production workflow. It does not replace a pilot state; Texas and California are still to do. Florida decisions (2026-12-18): the page covers the FEFP core mechanism and each main allocation, with a diagram; the source packet proposes which cases get pop-ups; a court opinion missing from HCAP (post-2018) is cited to the Florida courts' official opinion copy, labeled primary.
+
 Illinois will later link to the Illinois EBF District Explorer, a separate district-level data tool built in another session.
 
 ## Data model
@@ -117,6 +119,7 @@ Decided 2026-12-17 (design pass, direction B "Field guide"):
 
 State of play:
 - **Illinois**, **Washington** and **New Jersey** are `in-review`, content as of 2026-12-18. All three are rendered in design draft J (`design-mockups/j-scholarly-swiss/`: `illinois.html`, `washington.html`, `new-jersey.html`). Only the owner sets `published` and `reviewed_by`.
+- **Florida** (sixth state, outside the pilot) is `in-review`, content as of 2026-12-18, and rendered in draft J (`florida.html`). Five open questions remain (1973 intent language; 2026-27 base student allocation, cost factors, discretionary millage and the 2026-27 scholarship funding change, the last four waiting on the FEFP 2026-27 Second Calculation PDF). The owner ruled on the enacting-law citation, the comparable wage factor, the 2026 property tax amendment and HB 5003E on 2026-12-18 (see `research/florida/claims.md`). fldoe.org blocks automated requests, so current FEFP figures come from Senate staff documents and an FDOE slide deck.
 - New Jersey decisions (2026-12-18): six case pop-ups (Robinson I; Abbott II, IV, V, XX, XXI), other rulings on the timeline only; revenue split uses Shanker's state share (FY 2023, Census basis), which reports no local or federal share; SFRA is cited to the session law.
 - **Design:** J · Scholarly Swiss leads (H close behind). J is still a static draft built by `design-mockups/build4.mjs` from dev-server snapshots (`design-mockups/src/*.raw.html`); the live Astro templates are unchanged. The J Percent of Adequacy bullet-chart graphic is to be revisited.
 - **Court opinions:** cite the Harvard Caselaw Access Project (HCAP) copy as an authoritative source ("via Harvard Caselaw Access Project" in the source title). Do not flag HCAP quotes for recheck against official reporters (owner, 2026-12-18).
