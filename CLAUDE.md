@@ -100,7 +100,24 @@ Body sections, in this order:
 Decided 2026-12-17:
 
 - **Diagrams are allowed** in "How the formula works" and elsewhere. The site is a broad public resource, not only for school finance researchers, so use a diagram wherever it helps a non-specialist follow the mechanism.
-- **Each key case gets a short paragraph** in the "Key cases" body section, and also a row in the case table generated from `key_cases`.
+- ~~Each key case gets a short paragraph and a case-table row.~~ Superseded below.
+
+Decided 2026-12-17 (design pass, direction B "Field guide"):
+
+- **Landing page:** a real clickable US map (us-atlas + d3-geo, rendered at build time) plus an accessible state list. Every state page carries a compact clickable map in its header.
+- **Reform history lives in the timeline.** Each `timeline[]` entry may carry `detail` (Markdown); events with detail open a pop-up. The body "Reform history" section is a short intro only.
+- **Key cases are pop-ups, not a table.** `key_cases[]` gains `short_name` and `detail`; the body "Key cases" section is a short intro plus a generated list of case buttons.
+- **Every key case must appear on the timeline** (same year). `scripts/check-content.mjs` enforces this.
+- **"On this page" is a sticky dropdown**, not a sidebar.
+- **Sources are generated** from front matter. State files have no "## Sources" body section; secondary sources are tagged.
+- **Callout boxes** (`<aside class="callout">`) are allowed for side explanations such as Illinois's PTELL box.
+- **To revisit** with the design repos: the formula equation graphic.
+
+## Next session (from 2026-12-17)
+
+1. Install the design repos, then continue the design pass on the Illinois page.
+2. Fill in the remaining four states (NJ, TX, CA, WA) on that design, following the production workflow.
+3. Illinois open items: Tier 1 target ratios by year (ISBE yearly EBF files at isbe.net/ebfdist, or a later dissertation chapter); a primary source for the 90% Local Capacity Percentage cap; whether to cite JD's dissertation publicly; the rest of `open_questions` in `illinois.md`.
 
 ## Editorial standards
 
