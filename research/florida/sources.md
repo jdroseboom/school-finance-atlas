@@ -1702,3 +1702,196 @@ Bill History rows for the approval and chapter number:
 - 4.4 Note (does not establish that HB 5003E is ch. 2026-233): resolved by 8.12 to 8.14.
 - Not in the questions asked: the "Discretionary Local Effort"/"leeway millage" name in C10 versus "nonvoted current operating discretionary millage" remains unresolved.
 
+
+## 9. Added 2026-12-18: enacted 2026-27 figures and the 1973 intent section (main session)
+
+Quotes below were copied by script from the downloaded files (PDFKit text layer, line breaks as extracted). These sources replace the as-introduced workpapers (4.1) for every figure on the page.
+
+### 9.1 Ch. 2026-232, Laws of Florida (HB 5001-E), General Appropriations Act for 2026-27
+
+- Type: public act (session law; primary)
+- Date: Approved by the Governor June 29, 2026
+- URL: https://laws.flrules.org/2026/232 (accessed 2026-12-18)
+- Pinpoint: Specific Appropriations 5, 88 and 89; PDF pp. 3, 25-26
+- Note: vetoed language is printed struck through. The rendered images of PDF pp. 25-26 were viewed, and no FEFP line is struck. The act has no "Scholarship Funding Allocation".
+
+> Funds in Specific Appropriations 5 and 88 shall be allocated using a
+> base student allocation of $5,457.60 for the FEFP.
+> From the funds in Specific Appropriations 5 and 88, $201,388,752 is
+> provided for school districts and charter schools to provide salary
+> increases to full-time classroom teachers and certified prekindergarten
+> teachers funded in the Florida Education Finance Program with at least
+> ten years of full-time teaching experience in a Florida public school.
+> The amount of such an increase may not exceed $3,000. If a school
+> district has any funds remaining after providing the salary increases,
+> the school district must use these funds to provide salary increases to
+> instructional personnel or for increased costs related to personnel
+> compensation and provide a report to the department by January 1, 2027,
+> on the expenditure of such funds. Each school district and charter
+> school shall use 1.06 percent of its base FEFP funding amount as
+> provided in HB 5001E.
+> From the funds in Specific Appropriations 5 and 88, 7.14 percent, or
+> $1,356,524,235, of the base Florida Education Finance Program funding is
+> provided to maintain prior year salary increases provided to classroom
+> teachers and other instructional personnel through the Classroom Teacher
+> and Other Instructional Personnel Salary Increase pursuant to section
+> 1011.62, Florida Statutes.
+> Funds in Specific Appropriations 5 and 88 are provided for the
+> supplemental allocation for juvenile justice education programs
+> allocated pursuant to section 1011.62, Florida Statutes. The allocation
+> factor shall be $919.69.
+> The comparable wage factor (CWF) for each school district shall be
+> calculated and applied to the Florida Education Finance Program pursuant
+> to section 1011.62, Florida Statutes.
+> The additional value of the full-time equivalent (FTE) student
+> membership for the small district factor pursuant to section 1011.62,
+> Florida Statutes, is 1.0373.
+> Total Required Local Effort for Fiscal Year 2026-2027 shall be
+> $11,127,838,800. The total amount shall include adjustments made for the
+> calculation pursuant to section 1011.62, Florida Statutes.
+> The maximum nonvoted discretionary millage which may be levied pursuant
+> to the provisions of section 1011.71(1), Florida Statutes, by district
+> school boards in Fiscal Year 2026-2027 shall be 0.748 mills. This
+> millage shall be used to calculate the discretionary millage compression
+> supplement pursuant to section 1011.62, Florida Statutes. To be eligible
+> for the supplement, a district must levy the maximum.
+> Funds in Specific Appropriations 5 and 88 are provided for the
+> State-Funded Discretionary Contribution pursuant to section 1011.62,
+> Florida Statutes.
+> Funds in Specific Appropriations 5 and 88 are based upon program
+> cost factors for Fiscal Year 2026-2027 as follows:
+> 1. Basic Programs
+> A. K-3 Basic................................................1.107
+> B. 4-8 Basic................................................1.000
+> C. 9-12 Basic...............................................0.965
+> 2. Programs for Exceptional Students
+> 24
+> CODING: Language stricken has been vetoed by the Governor
+> [[PAGE 26]]
+> Ch. 2026-232 LAWS OF FLORIDA Ch. 2026-232
+> SECTION 2 - EDUCATION (ALL OTHER FUNDS)
+> A. Support Level 4..........................................3.515
+> B. Support Level 5..........................................5.906
+> 3. English for Speakers of Other Languages ....................1.161
+> 4. Programs for Grades 9-12 Career Education...................1.090
+> Funds in Specific Appropriations 5 and 88 are provided for the
+> Exceptional Student Education (ESE) Guaranteed Allocation pursuant to
+> section 1011.62, Florida Statutes. The ESE Guaranteed Allocation funds
+> are provided in addition to the funds for each eligible exceptional
+> student in the per full-time equivalent (FTE) student calculation.
+> School districts that provided educational services in Fiscal Year
+> 2025-2026 for exceptional students who are residents of other school
+> districts shall not discontinue providing such services without the
+> prior approval of the Department of Education. The ESE Guaranteed
+> Allocation factor is $2,164.20.
+> The additional value of the full-time equivalent (FTE) student
+> membership for small school district exceptional student education
+> pursuant to section 1011.62, Florida Statutes, is 43.35 per weighted
+> FTE.
+> Funds in Specific Appropriations 5 and 88, $290,000,000 is provided
+> for Safe Schools activities and shall be allocated as follows: $250,000
+> shall be distributed to each district, and the remaining balance shall
+> be allocated pursuant to section 1011.62, Florida Statutes.
+> Funds in Specific Appropriations 5 and 88 are provided for the
+> Educational Enrichment Allocation pursuant to section 1011.62, Florida
+> Statutes.
+> From the funds in Specific Appropriations 5 and 88, $570,872,976 is
+> provided for Student Transportation pursuant to section 1011.68, Florida
+> Statutes.
+
+### 9.2 Florida Legislature, "Public School Funding: The Florida Education Finance Program (FEFP), Fiscal Year 2026-2027, Conference Report for House Bill 5001E," May 26, 2026
+
+- Type: legislative document (primary); incorporated by reference by ch. 2026-233, s. 2, which names the document and its May 26, 2026 date
+- URL: https://flsenate.gov/PublishedContent/Session/2026E/Conference/11/RelatedDocument/Florida%20Education%20Finance%20Program%20(FEFP)%205-26-26_1749.pdf (accessed 2026-12-18)
+- Pinpoint: document pp. 1 and 15 (PDF pp. 4 and 18)
+- Note: the eleven "FEFP DETAIL" lines, excluding the salary line that is "Included in Base FEFP Funding", sum to the printed total of 23,526,279,601.
+
+> FLORIDA EDUCATION FINANCE PROGRAM
+> 2026-27 FEFP HB 5001E CALCULATION
+> STATEWIDE SUMMARY
+> COMPARISON TO 2025-26 THIRD CALCULATION
+> 2025-26 2026-27
+> FEFP FEFP
+> Third HB 5001E Percentage
+> Calculation Calculation Difference Difference
+> MAJOR FEFP FORMULA COMPONENTS
+> Unweighted FTE 3,188,446.61 3,215,929.85 27,483.24 0.86%
+> District Unweighted FTE 2,755,865.61 2,722,530.60 (33,335.01) -1.21%
+> Family Empowerment Scholarship Unweighted FTE 432,581.00 493,399.25 60,818.25 14.06%
+> Weighted FTE 3,415,442.46 3,437,143.92 21,701.46 0.64%
+> District Weighted FTE 2,946,925.25 2,902,052.59 (44,872.66) -1.52%
+> Family Empowerment Scholarship Weighted FTE 468,517.21 535,091.33 66,574.12 14.21%
+> School Taxable Value 3,827,738,074,700 3,971,866,011,512 144,127,936,812 3.77%
+> Required Local Effort Millage 3.092 3.057 (0.035) -1.13%
+> Discretionary Millage 0.748 0.748 0.000 0.00%
+> Total Millage 3.840 3.805 (0.035) -0.91%
+> Base Student Allocation 5,372.60 5,457.60 85.00 1.58%
+> FEFP DETAIL
+> WFTE x BSA x CWF x Small District Factor (Base FEFP Funding) 18,585,125,437 18,998,938,797 413,813,360 2.23%
+> Classroom Teacher and Other Instructional Personnel Salary Increase
+> (Included in Base FEFP Funding) 1,356,579,107 1,557,912,987 201,333,880 14.84%
+> 0.748 Mills Discretionary Compression 468,729,396 478,852,598 10,123,202 2.16%
+> Academic Acceleration Options Supplement 596,771,896 596,771,896 0 0.00%
+> DJJ Supplemental Allocation 2,590,153 2,510,360 (79,793) -3.08%
+> Educational Enrichment Allocation 837,369,104 844,407,663 7,038,559 0.84%
+> ESE Guaranteed Allocation 1,399,805,712 1,494,121,811 94,316,099 6.74%
+> Federally Connected Student Supplement 17,173,097 17,277,641 104,544 0.61%
+> Mental Health Assistance Allocation 180,000,000 180,000,000 0 0.00%
+> Safe Schools Allocation 290,000,000 290,000,000 0 0.00%
+> State-Funded Discretionary Contribution 49,430,597 52,525,859 3,095,262 6.26%
+> Student Transportation 565,994,313 570,872,976 4,878,663 0.86%
+> TOTAL FEFP 22,992,989,705 23,526,279,601 533,289,896 2.32%
+> Less: Required Local Effort 10,909,379,489 11,127,838,800 218,459,311 2.00%
+> GROSS STATE FEFP 12,083,610,216 12,398,440,801 314,830,585 2.61%
+> Proration to Appropriation 0 0 0 0.00%
+> Educational Enrollment Stabilization Program 6,809,059 0 (6,809,059) -100.00%
+> NET STATE FEFP 12,090,419,275 12,398,440,801 308,021,526 2.55%
+> STATE CATEGORICAL PROGRAMS
+> Class Size Reduction Allocation 2,685,156,882 2,650,121,971 (35,034,911) -1.30%
+> State-Funded Discretionary Supplement 859,833,303 1,000,785,453 140,952,150 16.39%
+> TOTAL STATE CATEGORICAL FUNDING 3,544,990,185 3,650,907,424 105,917,239 2.99%
+> TOTAL STATE FUNDING 15,635,409,460 16,049,348,225 413,938,765 2.65%
+> LOCAL FUNDING
+> Total Required Local Effort 10,909,379,489 11,127,838,800 218,459,311 2.00%
+> Total Discretionary Taxes from 0.748 Mills 2,748,622,155 2,852,117,542 103,495,387 3.77%
+> TOTAL LOCAL FUNDING 13,658,001,644 13,979,956,342 321,954,698 2.36%
+> TOTAL FUNDING 29,293,411,104 30,029,304,567 735,893,463 2.51%
+> State Funds per UFTE 4,903.77 4,990.58 86.81 1.77%
+> Local Funds per UFTE 4,283.59 4,347.10 63.51 1.48%
+> Total Funds per UFTE 9,187.36 9,337.67 150.31 1.64%
+> State Funds as a Percent of Total 53.38% 53.45% 0.07% 0.13%
+> Local Funds as a Percent of Total 46.62% 46.55% -0.07% -0.15%
+
+Program cost factors (document p. 15):
+
+> 1 Basic Programs
+> Basic Education Grades K-3 101 1.107
+> Basic Education Grades 4-8 102 1.000
+> Basic Education Grades 9-12 103 0.965
+> 2 Special Programs for At-Risk Students
+> ESOL/Intensive English Grades K-12 130 1.161
+> 3 Special Programs for Exceptional Students
+> ESE Support Level IV 254 3.515
+> ESE Support Level V 255 5.906
+> 4 Special Programs for Career Education (9-12)
+> Career Education Grades 9-12 300 1.090
+
+### 9.3 Ch. 2002-387, Laws of Florida, s. 1058: repeal of former chapter 236
+
+- Type: public act (primary)
+- URL: https://laws.flrules.org/2002/387 (accessed 2026-12-18)
+
+> Section 1058. Part I of chapter 243 and chapters 228, 229, 230, 231, 232,
+> 233, 234, 235, 236, 237, 239, 240, 241, 242, 244, and 246, Florida Statutes
+> (2001), are repealed, except that any exemption from public records or public
+> meetings laws contained in such part or chapters that has been continued
+> in effect by this act shall be considered to have been transferred effective
+> January 7, 2003, rather than repealed.
+
+- Note: s. 236.012 was in the repealed chapter. The flsenate.gov copies for 1999, 2000 and 2001 contain the "substantially equal" wording. A text search of the 2026 Online Sunshine chapters 1000 to 1013 (all fourteen, markup removed) finds no "substantially equal", "varying local economic" or "geographic differences".
+
+### 9.4 What this resolves
+
+- C3 (enacted base student allocation): $5,457.60 (9.1, 9.2). C5 (discretionary millage): 0.748 mill enacted (9.1, 9.2).
+- "Scholarship Funding Allocation": in the as-introduced Senate workpapers only. The final calculation (9.2) has no such line; scholarship students stay in the base FEFP count (535,091.33 weighted FTE) and the State-Funded Discretionary Supplement is funded at 1,000,785,453.
+- fldoe.org: not used. A search result showed an extract of the Department's Second Calculation (July 16, 2026) from a host that the project treats as blocked; it was not fetched, and nothing on the page relies on it.
