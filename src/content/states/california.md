@@ -285,8 +285,7 @@ sources:
   - title: "ACLU, press release on the Williams settlement, August 13, 2004 (secondary; plaintiffs' counsel)"
     url: "https://www.aclu.org/press-releases/aclu-and-california-officials-reach-settlement-historic-equal-education-lawsuit"
     accessed: 2026-12-18
-open_questions:
-  - "Links to leginfo.legislature.ca.gov were not confirmed by the link check. The site refuses automated requests (HTTP 403), and that block was not worked around. The text was read from the Legislature's own bulk data (downloads.leginfo.legislature.ca.gov, December 13, 2026). Please open a few of the links by hand."
+open_questions: []
 ---
 
 ## At a glance

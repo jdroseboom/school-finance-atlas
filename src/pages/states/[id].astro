@@ -21,7 +21,8 @@ const html = entry.rendered?.html ?? '';
 const sections = html.split(/(?=<h2 id=")/).filter((s) => s.trim()).map((s) => ({
   id: s.match(/^<h2 id="([^"]+)"/)?.[1] ?? '',
   text: (s.match(/^<h2[^>]*>([\s\S]*?)<\/h2>/)?.[1] ?? '').replace(/<[^>]+>/g, ''),
-  html: s,
+  // Wide tables scroll inside their own box on narrow screens.
+  html: s.replace(/<table>/g, '<div class="table-scroll" role="region" aria-label="Table" tabindex="0"><table>').replace(/<\/table>/g, '</table></div>'),
 }));
 const caseId = (c: { year: number; name: string }) => `case-${c.year}-${c.name.toLowerCase().replace(/[^a-z]+/g, '-').slice(0, 24)}`;
 const caseIdByYear = new Map(d.key_cases.map((c) => [c.year, caseId(c)]));

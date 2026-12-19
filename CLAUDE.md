@@ -49,7 +49,7 @@ Build five states first, all on the same template. The template is proven before
 | California | Weighted student funding (LCFF) |
 | Washington | A recent adequacy lawsuit that forced new legislation (McCleary). Confirmed as the fifth pilot state 2026-12-18 (Kansas dropped as the alternate) |
 
-**Florida added outside the pilot (owner, 2026-12-18).** Florida is a sixth state, done before Texas and California, on the same template and production workflow. It does not replace a pilot state; California is still to do. Florida decisions (2026-12-18): the page covers the FEFP core mechanism and each main allocation, with a diagram; the source packet proposes which cases get pop-ups; a court opinion missing from HCAP (post-2018) is cited to the Florida courts' official opinion copy, labeled primary.
+**Florida added outside the pilot (owner, 2026-12-18).** Florida is a sixth state, done before Texas and California, on the same template and production workflow. It does not replace a pilot state; California was completed after it. Florida decisions (2026-12-18): the page covers the FEFP core mechanism and each main allocation, with a diagram; the source packet proposes which cases get pop-ups; a court opinion missing from HCAP (post-2018) is cited to the Florida courts' official opinion copy, labeled primary.
 
 Illinois will later link to the Illinois EBF District Explorer, a separate district-level data tool built in another session.
 
@@ -121,16 +121,19 @@ State of play:
 - **Illinois**, **Washington** and **New Jersey** are `in-review`, content as of 2026-12-18. All three are rendered in design draft J (`design-mockups/j-scholarly-swiss/`: `illinois.html`, `washington.html`, `new-jersey.html`). Only the owner sets `published` and `reviewed_by`.
 - **Florida** (sixth state, outside the pilot) is `in-review`, content as of 2026-12-18, and rendered in draft J (`florida.html`). No open questions remain. 2026-27 figures are the enacted ones, from the budget act (ch. 2026-232) and the Legislature's final FEFP calculation (May 26, 2026); fldoe.org blocks automated requests and is not used.
 - **Texas** is `in-review`, content as of 2026-12-18, and rendered in draft J (`texas.html`). Two open questions: the Midland ISD v. Morath docket after September 1, 2026, and the 2026-27 special education weights. Owner rulings are in `research/texas/claims.md`.
+- **California** is `in-review`, content as of 2026-12-18, merged to `main` and rendered in draft J (`california.html`). No open questions remain; the owner opened the leginfo and CDE links by hand. Owner rulings are in `research/california/claims.md`.
+- California decisions (2026-12-18): four case pop-ups (Serrano I, Serrano II, Butt, Campaign for Quality Education), with Williams and the 1986 Serrano ruling on the timeline only; full LCFF treatment with a short LCAP subsection; Propositions 98 and 13 in boxes under "Where the money comes from"; basic aid districts ("community-funded") under state aid.
+- **California sites that block automated requests:** leginfo.legislature.ca.gov, www.cde.ca.gov and www.sco.ca.gov. Do not work around them. Read statutes and bills from the Legislature's bulk data, https://downloads.leginfo.legislature.ca.gov/, and link to the leginfo section pages.
 - New Jersey decisions (2026-12-18): six case pop-ups (Robinson I; Abbott II, IV, V, XX, XXI), other rulings on the timeline only; revenue split uses Shanker's state share (FY 2023, Census basis), which reports no local or federal share; SFRA is cited to the session law.
 - **Design:** J · Scholarly Swiss leads (H close behind). J is still a static draft built by `design-mockups/build4.mjs` from dev-server snapshots (`design-mockups/src/*.raw.html`); the live Astro templates are unchanged. The J Percent of Adequacy bullet-chart graphic is to be revisited.
 - **Court opinions:** cite the Harvard Caselaw Access Project (HCAP) copy as an authoritative source ("via Harvard Caselaw Access Project" in the source title). Do not flag HCAP quotes for recheck against official reporters (owner, 2026-12-18).
 - Start Claude Code in this folder (not the parent `Desktop/Claude`) so the project agents `source-researcher`, `lay-reader` and `link-checker` load by name.
 
 To do, in order:
-1. Fill in California with the production workflow (source packet, draft, claim table, lay-reader, link check, `in-review`), then add it to draft J (re-snapshot from the dev server, add a `more:` entry in `build4.mjs`).
+1. ~~Fill in California and add it to draft J.~~ Done 2026-12-18. All five pilot states and Florida are now `in-review`.
 2. Decide whether to port J into the real Astro templates (fonts stored with the site, not Google Fonts) and revisit the Percent of Adequacy graphic.
 3. Next week: the Illinois EBF District Explorer link.
-4. Remaining open questions: Illinois 4 (2017 CPS suit; PTELL county count 38 vs 39 and "non-home rule"; Chicago Urban League board approval and dismissal order; District Explorer link). Washington none. New Jersey: none (all resolved by the owner 2026-12-18; revenue split uses Shanker's state share). See `open_questions` in each state file and `research/<state>/claims.md`.
+4. Remaining open questions: Illinois 4 (2017 CPS suit; PTELL county count 38 vs 39 and "non-home rule"; Chicago Urban League board approval and dismissal order; District Explorer link). California none. Washington none. New Jersey: none (all resolved by the owner 2026-12-18; revenue split uses Shanker's state share). See `open_questions` in each state file and `research/<state>/claims.md`.
 
 ## Parallel sessions and worktrees (decided 2026-12-18)
 
@@ -201,7 +204,7 @@ Confirm these with the owner at the first session before scaffolding.
 
 ## Maintenance design (build after the pilot)
 
-- **Nightly or weekly check job.** Fetch each state's source URLs, flag dead links and changed pages, and open a GitHub issue per flagged state. It never edits content by itself.
+- **Nightly or weekly check job.** Fetch each state's source URLs, flag dead links and changed pages, and open a GitHub issue per flagged state. It never edits content by itself. Report hosts that refuse automated requests (for example leginfo.legislature.ca.gov and www.cde.ca.gov) as "blocked, check by hand," not as dead links.
 - **Annual review.** Each state gets a review after its legislative session ends. The as-of date drives an "older than 12 months" warning on the page.
 - **Change log page.** Generated from Git history.
 

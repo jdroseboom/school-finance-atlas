@@ -6,7 +6,7 @@ Status key: **Q** = supported by a verbatim quote in the packet · **D** = defin
 
 Packet caveats that apply to many rows:
 
-- **leginfo.legislature.ca.gov refuses automated requests.** Statutes, constitution and bills were read from the Legislature's own bulk data (downloads.leginfo.legislature.ca.gov, December 13, 2026). The page links to leginfo section pages that no one has opened in this session.
+- **leginfo.legislature.ca.gov refuses automated requests.** Statutes, constitution and bills were read from the Legislature's own bulk data (downloads.leginfo.legislature.ca.gov, December 13, 2026). The page links to the leginfo section pages, which the owner opened by hand (2026-12-18).
 - **Legislative Analyst's Office (LAO) work** is labeled "legislative staff analysis" wherever it is cited. Estimates and forecasts are labeled.
 - **Court opinions** are cited from the Harvard Caselaw Access Project.
 - **PDF quotes** carry the source's line-break hyphens and page headers. One page quotation differs from the packet only for that reason (T19).
@@ -131,7 +131,7 @@ A script compared all 595 packet quotations with their downloaded sources: none 
 
 ## Link check (2026-12-18)
 
-57 unique URLs: 22 OK, 0 redirects, 0 broken, 0 timeouts. The other 35 are on sites that block automated requests and were not confirmed: 34 on leginfo.legislature.ca.gov (one tried, HTTP 403) and the CDE rates page (redirected to a bot check; it loaded by plain request earlier the same day).
+57 unique URLs: 22 OK, 0 redirects, 0 broken, 0 timeouts. The other 35 are on sites that block automated requests and were checked by the owner by hand, all good: 34 on leginfo.legislature.ca.gov (one tried, HTTP 403) and the CDE rates page (redirected to a bot check; it loaded by plain request earlier the same day).
 
 ## Browser check (2026-12-18)
 
@@ -147,7 +147,7 @@ Checked on port 4322: both diagrams, the tables, two case pop-ups, one timeline 
 | "Community-funded" | Add it | Added, citing the Assembly Education Committee analysis (D8) |
 | Facilities suit | July 7, 2026 is the latest the owner found too | Question closed; no text change |
 
-One open question remains: the leginfo links have not been opened by hand.
+The owner also opened the 34 leginfo links and the CDE rates link by hand and reported them all good (2026-12-18). No open questions remain.
 
 ## Shared changes to make in the main folder
 
