@@ -49,7 +49,7 @@ Build five states first, all on the same template. The template is proven before
 | California | Weighted student funding (LCFF) |
 | Washington | A recent adequacy lawsuit that forced new legislation (McCleary). Confirmed as the fifth pilot state 2026-12-18 (Kansas dropped as the alternate) |
 
-**Florida added outside the pilot (owner, 2026-12-18).** Florida is a sixth state, done before Texas and California, on the same template and production workflow. It does not replace a pilot state; Texas and California are still to do. Florida decisions (2026-12-18): the page covers the FEFP core mechanism and each main allocation, with a diagram; the source packet proposes which cases get pop-ups; a court opinion missing from HCAP (post-2018) is cited to the Florida courts' official opinion copy, labeled primary.
+**Florida added outside the pilot (owner, 2026-12-18).** Florida is a sixth state, done before Texas and California, on the same template and production workflow. It does not replace a pilot state; California is still to do. Florida decisions (2026-12-18): the page covers the FEFP core mechanism and each main allocation, with a diagram; the source packet proposes which cases get pop-ups; a court opinion missing from HCAP (post-2018) is cited to the Florida courts' official opinion copy, labeled primary.
 
 Illinois will later link to the Illinois EBF District Explorer, a separate district-level data tool built in another session.
 
@@ -120,16 +120,33 @@ Decided 2026-12-17 (design pass, direction B "Field guide"):
 State of play:
 - **Illinois**, **Washington** and **New Jersey** are `in-review`, content as of 2026-12-18. All three are rendered in design draft J (`design-mockups/j-scholarly-swiss/`: `illinois.html`, `washington.html`, `new-jersey.html`). Only the owner sets `published` and `reviewed_by`.
 - **Florida** (sixth state, outside the pilot) is `in-review`, content as of 2026-12-18, and rendered in draft J (`florida.html`). No open questions remain. 2026-27 figures are the enacted ones, from the budget act (ch. 2026-232) and the Legislature's final FEFP calculation (May 26, 2026); fldoe.org blocks automated requests and is not used.
+- **Texas** is `in-review`, content as of 2026-12-18, and rendered in draft J (`texas.html`). Two open questions: the Midland ISD v. Morath docket after September 1, 2026, and the 2026-27 special education weights. Owner rulings are in `research/texas/claims.md`.
 - New Jersey decisions (2026-12-18): six case pop-ups (Robinson I; Abbott II, IV, V, XX, XXI), other rulings on the timeline only; revenue split uses Shanker's state share (FY 2023, Census basis), which reports no local or federal share; SFRA is cited to the session law.
 - **Design:** J · Scholarly Swiss leads (H close behind). J is still a static draft built by `design-mockups/build4.mjs` from dev-server snapshots (`design-mockups/src/*.raw.html`); the live Astro templates are unchanged. The J Percent of Adequacy bullet-chart graphic is to be revisited.
 - **Court opinions:** cite the Harvard Caselaw Access Project (HCAP) copy as an authoritative source ("via Harvard Caselaw Access Project" in the source title). Do not flag HCAP quotes for recheck against official reporters (owner, 2026-12-18).
 - Start Claude Code in this folder (not the parent `Desktop/Claude`) so the project agents `source-researcher`, `lay-reader` and `link-checker` load by name.
 
 To do, in order:
-1. Fill in Texas and California with the production workflow (source packet, draft, claim table, lay-reader, link check, `in-review`), then add each to draft J (re-snapshot from the dev server, add a `more:` entry in `build4.mjs`).
+1. Fill in California with the production workflow (source packet, draft, claim table, lay-reader, link check, `in-review`), then add it to draft J (re-snapshot from the dev server, add a `more:` entry in `build4.mjs`).
 2. Decide whether to port J into the real Astro templates (fonts stored with the site, not Google Fonts) and revisit the Percent of Adequacy graphic.
 3. Next week: the Illinois EBF District Explorer link.
 4. Remaining open questions: Illinois 4 (2017 CPS suit; PTELL county count 38 vs 39 and "non-home rule"; Chicago Urban League board approval and dismissal order; District Explorer link). Washington none. New Jersey: none (all resolved by the owner 2026-12-18; revenue split uses Shanker's state share). See `open_questions` in each state file and `research/<state>/claims.md`.
+
+## Parallel sessions and worktrees (decided 2026-12-18)
+
+Each new state gets its own worktree and branch, so sessions do not share files. The main folder stays on `main`.
+
+| Folder (under `00-inbox/`) | Branch | Dev server (`.claude/launch.json`) |
+|---|---|---|
+| `school-finance-atlas` | `main` | `atlas`, port 4321 |
+| `school-finance-atlas-california` | `california` | `atlas-california`, port 4322 |
+
+- **A state session edits only its own files:** `src/content/states/<state>.md` and `research/<state>/`.
+- **Shared files are edited only in the main folder, after the state is merged:** `CLAUDE.md`, everything in `design-mockups/` (including the draft J builder and snapshots), `src/` templates and styles, `scripts/` and `.claude/`. A state session that needs a shared change notes it in `research/<state>/claims.md`.
+- **Only one session merges into `main`,** and only when the owner says so. Pushing is a separate approval.
+- Start each session in the worktree's own folder. Use that folder's port; port 4321 shows the main folder, not the branch.
+- New worktree: `git worktree add ../school-finance-atlas-<state> -b <state> main`, then `npm ci`, with a new port added to `launch.json` in the main folder first.
+- After a state is merged and added to draft J, its worktree can be removed with `git worktree remove` (owner's approval).
 
 ## Editorial standards
 
@@ -137,6 +154,7 @@ These are non-negotiable.
 
 - **Mechanism before figures.** Explain how a piece of the formula works before citing any number from it.
 - **Structure first.** Describe a structure as a structure. Never manufacture or inflate a tension for effect. Where a real tension exists, especially in tax equity, make it plain.
+- **Write at the level of `illinois.md`.** Statutory mechanism and defined terms first, section-level citations, official data as illustration. No invented districts or examples. Lay-reader notes are requests to define terms, not to simplify (owner, 2026-12-18).
 - **Plain declarative sentences.** No adjectives doing the work of evidence.
 - **Every claim has a source.** Prefer primary sources: statutes, bills, court opinions, state agency documents. Secondary sources (ECS, Shanker, Education Law Center, academic work) are allowed for context and must be labeled as such.
 - **Never invent anything.** No citation, case name, year, holding, or dollar figure may be invented. If a fact cannot be verified, leave it out and add it to the state's open-questions list.
