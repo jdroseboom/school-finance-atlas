@@ -2,7 +2,7 @@
 state: Illinois
 abbreviation: IL
 status: in-review
-as_of: 2026-12-17
+as_of: 2026-12-18
 reviewed_by: ""
 formula_type: "Evidence-based adequacy"
 enacting_statute:
@@ -28,6 +28,14 @@ key_cases:
     detail: "Students brought a claim under the education article. The court reaffirmed Edgar, writing that \"questions relating to the quality of a public school education are for the legislature, not the courts, to decide.\" It held that the plaintiffs could not state a claim under the education article ([Lewis E., 186 Ill. 2d 198](https://www.illinoiscourts.gov/Resources/cd9a127c-083a-4730-b85c-cbd642ecf23f/83382.htm))."
     funding_effect: "None directly. The ruling confirmed that education-article funding claims could not proceed in Illinois courts."
     url: "https://www.illinoiscourts.gov/Resources/cd9a127c-083a-4730-b85c-cbd642ecf23f/83382.htm"
+  - name: "Chicago Urban League v. State of Illinois, No. 08 CH 30490"
+    short_name: "Chicago Urban League"
+    court: "Circuit Court of Cook County"
+    year: 2009
+    holding_summary: "The court dismissed the claims under the Illinois Constitution, including the education article claim, which it held was foreclosed by Edgar. It allowed one claim to proceed: that the funding system had a discriminatory disparate impact under the Illinois Civil Rights Act, against the State Board of Education only."
+    detail: "The Chicago Urban League, the Quad County Urban League, and other plaintiffs sued the State and the State Board of Education in 2008. Their complaint had five counts. According to the later settlement agreement, it alleged that the funding system had an unlawful disparate impact on \"African-American and Hispanic students who attend schools in Majority-Minority school districts,\" in violation of the Illinois Civil Rights Act ([Settlement Agreement](https://news.wttw.com/sites/default/files/article/file-attachments/SettlementAgreement_021717.pdf)).\n\nOn April 15, 2009, the Circuit Court of Cook County granted the motion to dismiss as to Counts II through V and denied it as to Count I, the Civil Rights Act claim. It dismissed the State itself from Count I on sovereign immunity grounds, leaving the Board as the only defendant. On the education article claim, the court wrote that the state's learning standards and cost studies \"do not change the bedrock principle that the courts are the incorrect place to conduct that evaluation,\" following Edgar ([Memorandum Opinion at 10, 14](https://ylab.law.harvard.edu/wp-content/uploads/2026/02/CUL-v-ISBE-Opinion-4-15-09.pdf)).\n\nThe case settled in 2017. Under the settlement agreement, when an appropriation covered fewer than 95 percent of General State Aid claims, the Board would not reduce every district's aid by the same percentage (\"proration\") and would instead consider other methods, including one that \"distributes GSA based on the needs of each school district and its students.\" The complaint was to be dismissed with prejudice ([Settlement Agreement, ¶¶ 2-3, 5](https://news.wttw.com/sites/default/files/article/file-attachments/SettlementAgreement_021717.pdf)). The plaintiffs reported that the Board approved the settlement on February 22, 2017 ([Chicago Urban League](https://chiul.org/2017/02/22/plaintiffs-settle-longstanding-lawsuit-and-secure-isbe-promise-to-distribute-funds-based-on-individual-district-and-student-need/))."
+    funding_effect: "No change to the formula. The 2017 settlement limited how the State Board could cut General State Aid when appropriations fell short. EBF replaced General State Aid later that year."
+    url: "https://ylab.law.harvard.edu/wp-content/uploads/2026/02/CUL-v-ISBE-Opinion-4-15-09.pdf"
   - name: "Carr v. Koch, 2012 IL 113414"
     short_name: "Carr"
     court: "Supreme Court of Illinois"
@@ -47,10 +55,10 @@ key_cases:
 timeline:
   - year: 1970
     event: "The Illinois Constitution of 1970 states that the State \"has the primary responsibility for financing the system of public education\" (art. X, § 1)."
-    source_url: "https://static.case.law/ill-2d/174/html/0001-01.html"
+    source_url: "https://www.ilga.gov/commission/lrb/con10.htm"
   - year: "Before 2017"
     event: "Illinois funded schools through a foundation formula called General State Aid."
-    detail: "Illinois previously used a foundation formula called General State Aid ([105 ILCS 5/18-8.05](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465), now repealed). The state set a per-pupil \"Foundation Level\" representing \"the minimum level of per pupil financial support that should be available to provide for the basic education of each pupil.\" It then paid each district the difference between that level and what the district was assumed to raise locally ([18-8.05(A)(1), (B)(1)](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465)). Special education and English learner aid were paid through separate grants."
+    detail: "Illinois previously used a foundation formula called General State Aid (105 ILCS 5/18-8.05, repealed by [Public Act 100-0582](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0582), effective March 23, 2018). The state set a per-pupil \"Foundation Level\" representing \"the minimum level of per pupil financial support that should be available to provide for the basic education of each pupil.\" It then paid each district the difference between that level and what the district was assumed to raise locally ([18-8.05(A)(1), (B)(1)](https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465)). Special education and English learner aid were paid through separate grants."
     source_url: "https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0465"
   - year: 1996
     event: "Committee for Educational Rights v. Edgar: the Illinois Supreme Court affirmed dismissal of a challenge to the school funding system."
@@ -58,6 +66,9 @@ timeline:
   - year: 1999
     event: "Lewis E. v. Spagnolo: the court reaffirmed Edgar."
     source_url: "https://www.illinoiscourts.gov/Resources/cd9a127c-083a-4730-b85c-cbd642ecf23f/83382.htm"
+  - year: 2009
+    event: "Chicago Urban League v. State of Illinois: a Cook County court dismissed the constitutional claims but let a Civil Rights Act claim proceed against the State Board of Education. The case settled in 2017."
+    source_url: "https://ylab.law.harvard.edu/wp-content/uploads/2026/02/CUL-v-ISBE-Opinion-4-15-09.pdf"
   - year: 2012
     event: "Carr v. Koch: the court dismissed a taxpayer challenge to the General State Aid statute for lack of standing."
     source_url: "https://www.illinoiscourts.gov/Resources/105fb5fb-a366-4234-8127-95240cdbb95a/113414.pdf"
@@ -118,20 +129,41 @@ sources:
   - title: "Cahokia Unit School District No. 187 v. Pritzker, 2021 IL 126212 (court opinion; primary)"
     url: "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/396d4c84-0e27-408c-bda1-d6a6fb71e352/Cahokia%20Unit%20School%20District%20No.%20187%20v.%20Pritzker,%202021%20IL%20126212.pdf"
     accessed: 2026-12-17
+  - title: "ISBE, Illinois Report Card trend data (rc-trend-data.xlsx, updated 10/30/2026), Expenditure by Source (agency; primary)"
+    url: "https://www.isbe.net/ilreportcarddata"
+    accessed: 2026-12-18
+  - title: "ISBE, 2026 Report Card Glossary of Terms (agency; primary)"
+    url: "https://www.isbe.net/Documents/2026-RC-Glossary.pdf"
+    accessed: 2026-12-18
+  - title: "Chicago Urban League v. State of Illinois, No. 08 CH 30490 (Cir. Ct. Cook County, Apr. 15, 2009), Memorandum Opinion (court opinion; primary; via Harvard Youth Advocacy & Policy Lab)"
+    url: "https://ylab.law.harvard.edu/wp-content/uploads/2026/02/CUL-v-ISBE-Opinion-4-15-09.pdf"
+    accessed: 2026-12-18
+  - title: "Chicago Urban League v. Illinois State Board of Education, No. 08-CH-30490, Settlement Agreement (2017) (court filing; primary; as posted by WTTW)"
+    url: "https://news.wttw.com/sites/default/files/article/file-attachments/SettlementAgreement_021717.pdf"
+    accessed: 2026-12-18
+  - title: "Chicago Urban League, Plaintiffs Settle Longstanding Lawsuit (Feb. 22, 2017) (secondary; plaintiff's statement)"
+    url: "https://chiul.org/2017/02/22/plaintiffs-settle-longstanding-lawsuit-and-secure-isbe-promise-to-distribute-funds-based-on-individual-district-and-student-need/"
+    accessed: 2026-12-18
+  - title: "Illinois Constitution, Article X (constitution; primary)"
+    url: "https://www.ilga.gov/commission/lrb/con10.htm"
+    accessed: 2026-12-18
+  - title: "Public Act 100-0582 (HB5812), repealing 105 ILCS 5/18-8.05 (public act; primary)"
+    url: "https://www.ilga.gov/legislation/publicacts/fulltext.asp?Name=100-0582"
+    accessed: 2026-12-18
+  - title: "ISBE, EBF yearly full calculation files, FY 2018-2027 (agency; primary)"
+    url: "https://www.isbe.net/ebfdist"
+    accessed: 2026-12-18
+  - title: "Illinois Department of Revenue, PIO-74, Property Tax Relief (agency; primary)"
+    url: "https://tax.illinois.gov/localgovernments/property/taxrelief"
+    accessed: 2026-12-18
   - title: "School Finance Indicators Database, Illinois profile, 2022-23 data (secondary)"
     url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_il.pdf"
     accessed: 2026-12-17
 open_questions:
-  - "PTELL box: written from IDOR PIO-62 (revised 02/2012) and 105 ILCS 5/18-8.15(a)(4), (c)(2)(B), (d)(4), read on ilga.gov 2026-12-17. PIO-62 is from 2012: confirm the county list against IDOR's current Counties under the PTELL list before publishing. The box does not define 'non-home rule'; no source in hand defines it."
-  - "Local Capacity Target: page now states the statute's wording (Ratio) and ISBE's method (Percentage), and follows ISBE. Owner's dissertation (Ch. 2, eq. 13) also uses AT x LCP and says the percentile is capped at 90%. The 90% cap is not on the page: confirm it in a primary source (ISBE or statute) first."
-  - "FY 2027 appropriation: P.A. 104-0464 prints $9,286,239,000 for EBF, but the Governor issued item/reduction vetoes on the act. Confirm the EBF line was not reduced before citing the total."
-  - "State and local shares of school revenue in Illinois: no primary source in the packet. Need an ISBE or Census source before stating any share."
-  - "Tier 1 Target Ratio by year: not in dissertation Chs. 1-3. Table 2.12 gives a Tier 1 cutoff of 67.4% (ISBE 2019, n.d.) and the research questions use 64%, neither tied to a fiscal year. Need ISBE's yearly calculation files (isbe.net/ebfdist, FY 2020-2027) or a later chapter."
-  - "Chicago Urban League v. State of Illinois (Cook County, 2009) and the 2017 Chicago Public Schools suit: not verified; decide whether to include."
-  - "Repeal of 18-8.05 by P.A. 100-582 (eff. 3-23-18): not opened."
-  - "ilga.gov: the 18-8.15 page was opened in a browser on 2026-12-17; its source note lists amendments through P.A. 104-852, eff. 8-21-26. The other ilga.gov URLs (P.A. 100-0465, SB1947 bill status, 2-3.170, P.A. 104-0464) have not been opened in a browser yet."
-  - "Constitution art. X, § 1 text is quoted from the Edgar opinion and an ILGA resolution, not from the ilga.gov constitution page itself."
-  - "Link to the Illinois EBF District Explorer once it exists."
+  - "PTELL box: 'non-home rule' is not defined; no source in hand defines it. IDOR's FY 2026 Property Tax Study (PTAX-1500) says 38 counties are subject to PTELL, while PIO-74 implies 39 (6 statutory + 33 by referendum). The page cites PIO-74's 33."
+  - "The 2017 Chicago Public Schools suit: not verified; decide whether to include."
+  - "Chicago Urban League: the settlement text is the version in an ISBE board packet (dated Feb. 17 and 22, 2017). Board approval rests on the plaintiffs' press release. A court-entered dismissal order was not found."
+  - "Link to the Illinois EBF District Explorer once it exists (planned for next week)."
 ---
 
 ## At a glance
@@ -167,7 +199,7 @@ Salaries in the target are based on statewide average salaries and adjusted for 
 
 ### Step 2: Local Capacity
 
-Local Capacity is the amount a district "is assumed to contribute toward its Adequacy Target" from local resources ([18-8.15(c)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). It is based mainly on the district's property wealth: the taxable value of property in the district, called equalized assessed valuation (EAV), compared with its Adequacy Target ([18-8.15(c)(2)(B)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The calculation ranks every district's property wealth against all other districts in the state ([18-8.15(c)(2)(C)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). That ranking turns each district's ratio into a percentile, which the statute calls its Local Capacity Percentage ([18-8.15(c)(2)(A)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+Local Capacity is the amount a district "is assumed to contribute toward its Adequacy Target" from local resources ([18-8.15(c)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). It is based mainly on the district's property wealth: the taxable value of property in the district, called equalized assessed valuation (EAV), compared with its Adequacy Target ([18-8.15(c)(2)(B)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The calculation ranks every district's property wealth against all other districts in the state ([18-8.15(c)(2)(C)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). That ranking turns each district's ratio into a percentile, which the statute calls its Local Capacity Percentage ([18-8.15(c)(2)(A)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The percentage is capped: "If the value assigned to any Organizational Unit is in excess of 90%, the value shall be adjusted to 90%" ([18-8.15(c)(2)(C)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
 
 The statute's text sets the district's Local Capacity Target by "multiplying its Adequacy Target by its Local Capacity Ratio" ([18-8.15(c)(2)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). ISBE's calculation uses the percentile instead: "The Local Capacity Target is a district's LCP multiplied by the district's Adequacy Target" ([ISBE Technical Guide, slide 45](https://www.isbe.net/Documents/EBF_Presentation_Detailed.pdf)). The page describes ISBE's method because ISBE runs the calculation.
 
@@ -199,6 +231,23 @@ Districts are sorted into four tiers by Percent of Adequacy ([18-8.15(g)(3)](htt
 
 The tier shares are fixed in [18-8.15(g)(1)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15). The Tier 2 pool is shared by Tier 1 and Tier 2 districts, so Tier 1 districts receive money from both the Tier 1 pool and the Tier 2 pool. The 90% line between Tier 2 and Tier 3 comes from the statute, which sets Tier 2's target at 90% of adequacy. The Tier 1 cutoff moves each year: ISBE sets it at the level where the Tier 1 pool, paid out as 30% of each Tier 1 district's gap, is used up ([18-8.15(g)(4)(A), (g)(5)(A)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15); [ISBE Technical Guide, slide 59](https://www.isbe.net/Documents/EBF_Presentation_Detailed.pdf)).
 
+ISBE's yearly calculation files show where the Tier 1 cutoff (the "Tier 1 Target Ratio") has fallen ([ISBE, EBF Distribution](https://www.isbe.net/ebfdist)):
+
+| Fiscal year | Tier 1 cutoff |
+|---|---|
+| 2018 | 64.56% |
+| 2019 | 65.73% |
+| 2020 | 67.67% |
+| 2021 | No tier distribution file posted |
+| 2022 | 69.36% |
+| 2023 | 73.18% |
+| 2024 | 77.28% |
+| 2025 | 78.00% |
+| 2026 | 75.62% |
+| 2027 | 71.96% |
+
+For FY 2021, ISBE posted a Base Funding Minimum file only. FY 2019, 2020, and 2022 use ISBE's revised calculations.
+
 Whatever a district receives in a year becomes part of its Base Funding Minimum the next year ([18-8.15(e)(2)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). The statute states that the distribution method "allocates new State funding to those Organizational Units that are least well-funded" ([18-8.15(a)(2)(D)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)). ("Organizational Unit" is the statute's term for a school district or other unit that receives EBF.)
 
 ### How much new money the law calls for
@@ -209,7 +258,9 @@ For fiscal year 2027, ISBE states that the budget act "provides $300 million in 
 
 ## Where the money comes from
 
-EBF counts two kinds of resources toward each district's target: local resources, measured mainly through property wealth, and state aid. The Illinois Constitution states that "the State has the primary responsibility for financing the system of public education" (Ill. Const. 1970, art. X, § 1, as quoted in [Edgar](https://static.case.law/ill-2d/174/html/0001-01.html)). The EBF statute repeats this. It states a purpose of ensuring that "this State satisfies its obligation to assume the primary responsibility to fund public education and simultaneously relieve the disproportionate burden placed on local property taxes to fund schools" ([18-8.15(a)(1)(D)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+EBF counts two kinds of resources toward each district's target: local resources, measured mainly through property wealth, and state aid. The Illinois Constitution states that "the State has the primary responsibility for financing the system of public education" ([Ill. Const. 1970, art. X, § 1](https://www.ilga.gov/commission/lrb/con10.htm)). The EBF statute repeats this. It states a purpose of ensuring that "this State satisfies its obligation to assume the primary responsibility to fund public education and simultaneously relieve the disproportionate burden placed on local property taxes to fund schools" ([18-8.15(a)(1)(D)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
+
+**Shares by source.** According to the 2026 Illinois Report Card, local sources paid for 65.6% of district spending statewide (57.8% local property taxes and 7.8% other local funding), the State for 25.2% (20.3% Evidence-Based Funding and 4.9% other state funding), and the federal government for 9.2% ([ISBE, Report Card trend data](https://www.isbe.net/ilreportcarddata)). ISBE counts Corporate Personal Property Replacement Tax payments within local property taxes for this measure ([2026 Report Card Glossary](https://www.isbe.net/Documents/2026-RC-Glossary.pdf)). The Report Card reports these shares as expenditure by source of funds.
 
 **Local property taxes.** Districts levy their own property taxes. Because property wealth varies widely between districts, the same tax rate raises very different amounts in different places. In Edgar (1996), the Illinois Supreme Court described the plaintiffs' allegation that in 1989-90, "the average tax base in the wealthiest 10% of elementary schools was over 13 times the average tax base in the poorest 10%" ([Edgar](https://static.case.law/ill-2d/174/html/0001-01.html)). EBF does not change how local taxes are levied. It accounts for local wealth through Local Capacity, so that districts with less property wealth receive more state aid.
 
@@ -220,7 +271,7 @@ EBF counts two kinds of resources toward each district's target: local resources
 
 <p><strong>The limit.</strong> Each year's increase in a district's extension is limited to the lesser of 5% or the rise in the national Consumer Price Index for the year before. A district may also add amounts for new construction and annexed land, and voters can approve a higher limit or a higher tax rate (<a href="https://tax.illinois.gov/research/publications/pio-62.html">PIO-62</a>).</p>
 
-<p><strong>Where it applies.</strong> DuPage, Kane, Lake, McHenry, and Will counties came under PTELL for the 1991 levy year, and Cook County for the 1994 levy year. Voters in other counties can adopt it, or later repeal it, by county referendum (<a href="https://tax.illinois.gov/research/publications/pio-62.html">PIO-62</a>).</p>
+<p><strong>Where it applies.</strong> DuPage, Kane, Lake, McHenry, and Will counties came under PTELL for the 1991 levy year, and Cook County for the 1994 levy year. Voters in other counties can adopt it, or later repeal it, by county referendum (<a href="https://tax.illinois.gov/research/publications/pio-62.html">PIO-62</a>). As of January 2026, the Department of Revenue reports that referenda had passed in 33 counties outside Cook and the collar counties, and that none had been rescinded (<a href="https://tax.illinois.gov/localgovernments/property/taxrelief">IDOR, PIO-74</a>).</p>
 
 <p><strong>How EBF accounts for it.</strong> When EBF measures a district's Local Capacity, it divides the district's property wealth by its Adequacy Target. For a district subject to PTELL, the statute uses its Adjusted EAV or its "PTELL EAV," "whichever is less" (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15">18-8.15(c)(2)(B)</a>). PTELL EAV is the district's equalized assessed valuation multiplied by its "Extension Limitation Ratio," a ratio of two years' tax extensions defined in the statute (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15">18-8.15(a)(4), (d)(4)</a>). Because the formula takes the lower figure, a district under PTELL can have its expected local contribution measured from less than its full Adjusted EAV.</p>
 </aside>
@@ -235,7 +286,7 @@ The timeline below shows the main changes to Illinois school funding law. Select
 
 ## Key cases
 
-School districts, students, and taxpayers challenged the funding system three times in the Illinois Supreme Court. Each challenge was dismissed. A fourth suit, filed after EBF was enacted, was dismissed in 2021. Select a case, here or on the timeline above, to read what the court held and what changed in funding.
+School districts, students, and taxpayers challenged the funding system three times in the Illinois Supreme Court. Each challenge was dismissed. A civil rights suit in Cook County, filed in 2008, survived in part and settled in 2017. A later suit, filed after EBF was enacted, was dismissed in 2021. Select a case, here or on the timeline above, to read what the court held and what changed in funding.
 
 ## What to watch
 

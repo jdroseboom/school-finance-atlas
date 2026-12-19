@@ -75,3 +75,30 @@ Moved, not changed: the reform-history and key-case paragraphs now live in `time
 | L1 | Ranking turns each district's ratio into a percentile, the Local Capacity Percentage | 2.4 (c)(2)(A); A.2 | Q |
 | L2 | Statute text: Local Capacity Target = Adequacy Target × Local Capacity Ratio | A.2 (c)(2) | Q |
 | L3 | ISBE: Local Capacity Target = LCP × Adequacy Target; page follows ISBE | 3.2 slide 45; Conflicts §3 | Q. Corroborated by owner's dissertation, Ch. 2 eq. (13) (secondary; unpublished; not cited on page) |
+
+## Added 2026-12-18 (revenue shares)
+
+| # | Claim on the page | Source | Status |
+|---|---|---|---|
+| S1 | 2026 Report Card statewide: local 65.6% (property taxes 57.8 + other local 7.8), state 25.2% (EBF 20.3 + other state 4.9), federal 9.2% | ISBE rc-trend-data.xlsx (updated 10/30/2026), sheet "15-Year Trend Report", rows "Expenditure by Source", column 2026 | Q (values read from the file). Owner confirmed 9.2% federal 2026-12-18 |
+| S2 | ISBE counts CPPRT within local property taxes for this measure | 2026 RC Glossary, "Local Property Taxes": "Also included are payments in lieu of taxes as monies from the Corporate Personal Property Replacement Tax." | Q |
+| S3 | Shares are expenditure by source of funds | Row labels in the trend file | Q. Fiscal year of the 2026 column not stated (OWNER) |
+
+## Open-question pass, 2026-12-18 (owner rulings and new checks)
+
+Owner rulings: add Chicago Urban League; do not cite the dissertation; FY 2027 appropriation accepted (ISBE's FY27 calculation file, sheet "Tier $", also shows $9,286,239,000 "Based on Public Act PA 104-0464"); Report Card year treated as resolved by owner; District Explorer link next week.
+
+| # | Claim on the page | Source | Status |
+|---|---|---|---|
+| C1 | Local Capacity Percentage capped at 90% (quoted) | 18-8.15(c)(2)(C), packet § 2.4; also ISBE Technical Guide slide 44 | Q. Replaces dissertation reference |
+| C2 | Tier 1 Target Ratio FY 2018-2027 table | ISBE full calculation files, sheet "Base Calc", cell under "Target Ratios / Tier 1" (Tier 2 = 0.9 beside it). FY19, FY20, FY22 from "Revised" files | Q (values read from the files, rounded to 2 decimals) |
+| C3 | No tier file for FY 2021; BFM file only | ISBE ebfdist page lists "FY 2021 EBF Base Funding Minimum" and a Student Population allocation summary, no full calculation | Q |
+| C4 | 18-8.05 repealed by P.A. 100-0582, eff. March 23, 2018 | P.A. 100-0582 (HB5812) § 10 "The School Code is amended by repealing Section 18-8.05," § 99 effective upon becoming law (ftp.ilga.gov mirror); date from 18-8.15 source note "100-582, eff. 3-23-18" | Q |
+| C5 | Constitution art. X § 1 quoted from the constitution page | ilga.gov/commission/lrb/con10.htm, opened in Chrome 2026-12-18; matches owner's paste | Q |
+| C6 | 33 referendum counties, none rescinded, as of January 2026 | IDOR PIO-74 (page dated 2026-01-05): "passed in 33 counties ... rescinded in 0 counties" | Q. Conflict: PTAX-1500 says 38 counties total (open question). Owner's pasted list (from ila.org, secondary) has 33 names; not listed on the page |
+| C7 | Chicago Urban League: 2008 suit; Apr. 15, 2009 ruling granted dismissal of Counts II-V, denied as to Count I, dismissed State from Count I; "bedrock principle" quote | Memorandum Opinion pp. 1, 10, 14 (read from page images) | Q |
+| C8 | Disparate-impact allegation quote; settlement terms (95 percent, no proration, needs-based option, dismissal with prejudice) | Settlement Agreement recitals, ¶¶ 2-3, 5 | Q (board-packet copy) |
+| C9 | Board approved Feb. 22, 2017 | Chicago Urban League press release | Secondary (plaintiff) |
+| C10 | EBF replaced GSA later in 2017 | Existing rows 1, 42 | Q |
+
+ilga.gov links opened in Chrome 2026-12-18: P.A. 100-0465, SB1947 bill status, 105 ILCS 5/2-3.170, P.A. 104-0464 (page notes the Governor's item and reduction vetoes), and the Article X constitution page. All resolve (the site now redirects old URLs to new paths).
