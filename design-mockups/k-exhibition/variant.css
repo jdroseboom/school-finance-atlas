@@ -1,0 +1,94 @@
+/* Draft K · Exhibition (UI/UX Pro Max: scroll-triggered storytelling on a minimalist gallery palette, black + white,
+   "each chapter has a distinct color"; Magazine pairing Libre Bodoni + Public Sans).
+   Full-height opening, chapter bands, a reading-progress line, wall labels for states. Reduced motion: no scroll effects. */
+:root {
+  --font-sans: "Public Sans", system-ui, sans-serif;
+  --font-serif: "Libre Bodoni", Georgia, serif;
+  --paper: #fafafa; --ink: #09090b; --ink-muted: #52525b; --rule: #e4e4e7;
+  --c1: #e9e4da; --c2: #d8e1dc; --c3: #e6dde3;
+  --green-900: #09090b; --green-800: #18181b; --green-700: #18181b; --green-600: #3f3f46;
+  --green-100: #ececee; --green-50: #f4f4f5;
+  --gold-400: #b8860b; --gold-100: #f6efdc;
+  --link: #18181b; --link-visited: #4c3a63; --focus: #b8860b;
+  --radius: 0;
+}
+body { background: var(--paper); }
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 400; letter-spacing: -0.02em; }
+a { text-decoration-thickness: 1px; }
+.v-proposal { margin: 0; padding: .35rem 1rem; font-size: var(--step--2); color: var(--ink-muted); text-align: center; }
+
+.v-progress { position: fixed; inset: 0 0 auto; height: 3px; background: var(--ink); transform-origin: left; transform: scaleX(0); z-index: 20; }
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .v-progress { animation: grow linear both; animation-timeline: scroll(root); }
+    @keyframes grow { to { transform: scaleX(1); } }
+    .v-chapter > * { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes rise { from { opacity: .2; transform: translateY(2rem); } to { opacity: 1; transform: none; } }
+  }
+}
+@supports not (animation-timeline: scroll()) { .v-progress { display: none; } }
+
+.v-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: var(--space-s); padding: var(--space-s) var(--space-m); }
+.v-brand { font: 600 var(--step-0) var(--font-sans); letter-spacing: .02em; color: var(--ink) !important; text-decoration: none; }
+.v-head nav { display: flex; gap: var(--space-m); }
+.v-head nav a { color: var(--ink); text-decoration: none; font-size: var(--step--1); }
+.v-head nav a:hover { text-decoration: underline; }
+
+.v-hook { min-height: 86svh; display: flex; flex-direction: column; justify-content: center; padding: var(--space-xl) var(--space-m); max-width: 80rem; margin-inline: auto; }
+.v-hook h1 { font-size: clamp(3rem, 9vw, 8.6rem); line-height: .95; max-width: 13ch; }
+.v-hook .v-lede { margin-top: var(--space-l); max-width: 36rem; font-size: var(--step-1); color: var(--ink-muted); }
+.v-hook--state { min-height: 70svh; }
+.v-hook--state h1 { font-size: clamp(5rem, 18vw, 15rem); line-height: .85; }
+.v-hook--state .v-lede { color: var(--ink); font-family: var(--font-serif); font-size: var(--step-2); }
+.crumb a { color: var(--ink-muted); }
+.v-asof { margin-top: var(--space-s); font-size: var(--step--1); color: var(--ink-muted); }
+.v-asof time { color: var(--ink); font-weight: 600; }
+
+.v-chapter { min-height: 70svh; display: grid; align-content: center; padding: var(--space-2xl) var(--space-m); }
+.v-chapter > * { max-width: 46rem; margin-inline: auto; width: 100%; }
+.v-chapter--1 { background: var(--c1); } .v-chapter--2 { background: var(--c2); } .v-chapter--3 { background: var(--c3); }
+.v-chapter__n { font-size: var(--step--1); font-weight: 600; letter-spacing: .02em; }
+.v-chapter h2 { font-size: clamp(3rem, 8vw, 7rem); line-height: 1; margin-block: .1em .2em; }
+.v-chapter p:last-child { font-size: var(--step-1); }
+
+.v-wall { padding: var(--space-2xl) var(--space-m); max-width: 80rem; margin-inline: auto; display: grid; gap: var(--space-l); grid-template-columns: 3fr 2fr; align-items: start; }
+.v-wall h2 { grid-column: 1 / -1; font-size: var(--step-4); }
+.v-wall ul { list-style: none; padding: 0; display: grid; gap: var(--space-s); }
+.v-wall a { display: block; padding: var(--space-s); background: #fff; box-shadow: 0 1px 2px rgb(0 0 0 / .06); color: var(--ink); text-decoration: none; border-left: 3px solid var(--ink); }
+.v-wall a:hover { background: var(--c1); }
+.v-wall__name { display: block; font: 400 var(--step-2) var(--font-serif); }
+.v-wall__label { display: block; font-size: var(--step--1); color: var(--ink-muted); margin-top: .2em; }
+@media (max-width: 52rem) { .v-wall { grid-template-columns: 1fr; } }
+.usmap .st { fill: #e4e4e7; }
+.usmap .borders { stroke: var(--paper); }
+.usmap a.st path { fill: var(--ink); }
+.usmap a.st:hover path, .usmap a.st:focus-visible path { fill: var(--gold-400); }
+.usmap text { fill: #fff; font-family: var(--font-sans); font-weight: 600; }
+.usmap figcaption { color: var(--ink-muted); font-size: var(--step--1); }
+.usmap a.st.current path { fill: var(--gold-400); }
+
+.v-how--k { max-width: 80rem; margin-inline: auto; padding: var(--space-xl) var(--space-m); border-top: 1px solid var(--ink); }
+.v-how h2 { font-size: var(--step-3); margin-bottom: var(--space-m); }
+.v-how ul { list-style: none; padding: 0; display: grid; gap: var(--space-m); grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.v-how h3 { font-size: var(--step-1); }
+.v-how p { font-size: var(--step--1); color: var(--ink-muted); }
+
+/* Illinois: a wall plaque for the facts; each body section a chapter band */
+.v-plaque { max-width: 80rem; margin-inline: auto; padding: 0 var(--space-m) var(--space-l); display: grid; gap: var(--space-l); grid-template-columns: 1fr 18rem; align-items: center; }
+@media (max-width: 52rem) { .v-plaque { grid-template-columns: 1fr; } }
+.v-plaque .facts { background: none; border: 0; border-top: 1px solid var(--ink); border-radius: 0; }
+.v-plaque .facts > div { background: none; border-bottom: 1px solid var(--rule); padding-inline: 0 var(--space-s); }
+.facts dt { text-transform: none; letter-spacing: 0; font-weight: 600; }
+.state > .facts { display: none; }
+.toc-bar { background: rgb(250 250 250 / .94); backdrop-filter: blur(6px); }
+.prose { font-size: calc(var(--step-0) * 1.04); }
+.prose h2, .state section > h2 { border-top: 0; font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1; padding-top: var(--space-xl); }
+.prose #at-a-glance, .prose #at-a-glance + p { background: none; border-left: 0; padding-inline: 0; }
+.prose #at-a-glance + p { font: 400 var(--step-1) / 1.5 var(--font-serif); }
+.flow__icon { background: var(--ink); }
+.flow__icon svg { stroke: #fff; } .flow__icon .fill { fill: var(--gold-400); }
+.diagram, .callout, .notice, .pop, .case-list__btn { border-radius: 0; }
+.callout { background: var(--c1); border-top-color: var(--ink); }
+.pop { border-top-color: var(--ink); }
+.site-footer { background: var(--ink); }
+.v-hook--state .crumb { margin-bottom: var(--space-s); }

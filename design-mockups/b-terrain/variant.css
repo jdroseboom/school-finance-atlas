@@ -1,0 +1,81 @@
+/* Draft B · Terrain — each guide is a route with four stops. Figtree, survey-map paper, deep blue, river green. */
+:root {
+  --font-sans: "Figtree", system-ui, sans-serif;
+  --paper: #f3f6f4; --ink: #10243a; --ink-muted: #4b5d6e; --rule: #cbd6d6;
+  --green-900: #0c1c2e; --green-800: #12355b; --green-700: #1f6b5c; --green-600: #2b7d6b;
+  --green-100: #dbe8e4; --green-50: #e8f0ed;
+  --gold-400: #f0b84a; --gold-100: #fbefd2;
+  --link: #12558a; --link-visited: #5b3f86; --focus: #f0b84a;
+  --radius: 14px;
+}
+body { background: var(--paper); }
+h1, h2, h3 { font-weight: 650; letter-spacing: -0.015em; }
+.v-proposal { margin: 0; padding: .35rem 1rem; font-size: var(--step--2); background: var(--green-800); color: #fff; }
+
+.v-head__in { max-width: 84rem; margin-inline: auto; padding: var(--space-s) var(--space-m); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-s); }
+.v-brand { display: inline-flex; align-items: center; gap: .5em; font-weight: 700; font-size: var(--step-1); color: var(--ink) !important; text-decoration: none; }
+.v-mark { width: .9em; height: .9em; border-radius: 50%; border: 3px solid var(--green-600); background: var(--paper); }
+.v-head nav { display: flex; gap: var(--space-m); }
+.v-head nav a { color: var(--ink); font-weight: 500; text-decoration: none; }
+.v-head nav a:hover { text-decoration: underline; }
+
+/* Opening: title, then the route running diagonally across the page */
+.ts-terrain.v-hero { max-width: 84rem; margin-inline: auto; min-block-size: auto; padding-block: var(--space-xl); grid-template-areas: "title title ." "context context action" "work work work"; }
+.ts-terrain .title { font-size: clamp(2.4rem, 5.6vw, 5.4rem); font-weight: 560; max-width: 15ch; }
+.ts-terrain .context { color: var(--ink-muted); }
+.ts-button { display: inline-flex; align-items: center; gap: .6em; padding: .8em 1.3em; border-radius: 999px; background: var(--green-800); color: #fff !important; font-weight: 650; text-decoration: none; }
+.ts-button::after { content: ""; width: .5em; height: .5em; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: rotate(45deg); }
+.ts-button:hover { background: var(--green-700); }
+
+.route { list-style: none; padding: 0; margin-top: var(--space-l); display: grid; grid-template-columns: repeat(4, 1fr); position: relative; text-align: left; }
+.route::before { content: ""; position: absolute; left: 6%; right: 6%; top: 58%; border-top: 4px dashed var(--green-600); transform: rotate(-7deg); transform-origin: left; z-index: 0; }
+.route li { position: relative; z-index: 1; display: grid; gap: 4px; padding: var(--space-s); }
+.route li:nth-child(1) { margin-top: 9rem; } .route li:nth-child(2) { margin-top: 6rem; } .route li:nth-child(3) { margin-top: 3rem; } .route li:nth-child(4) { margin-top: 0; }
+.route__dot { width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--gold-400); border: 4px solid var(--green-800); margin-bottom: var(--space-2xs); }
+.route strong { font-size: var(--step-1); }
+.route span:last-child { color: var(--ink-muted); font-size: var(--step--1); max-width: 16ch; }
+@media (max-width: 760px) {
+  .ts-terrain.v-hero { grid-template-columns: 1fr; grid-template-areas: "title" "context" "action" "work"; }
+  .ts-terrain .action { justify-self: start; text-align: start; }
+  .route { grid-template-columns: 1fr; border-left: 4px dashed var(--green-600); margin-left: .6rem; }
+  .route::before { display: none; }
+  .route li { margin-top: 0 !important; padding-left: var(--space-m); }
+  .route__dot { position: absolute; left: -.95rem; top: var(--space-s); }
+}
+
+.v-mapsec { padding-block: var(--space-l); }
+.v-mapsec h2 { margin-bottom: var(--space-s); }
+.usmap .st { fill: #d6e0de; }
+.usmap .borders { stroke: var(--paper); }
+.usmap a.st path { fill: var(--green-600); }
+.usmap a.st:hover path, .usmap a.st:focus-visible path { fill: var(--green-800); }
+.usmap text { fill: #fff; }
+.usmap figcaption { color: var(--ink-muted); }
+.usmap a.st.current path { fill: var(--green-800); }
+.usmap a.st.current text { fill: #fff; }
+
+.state-list a { background: #fff; border: 0; box-shadow: 0 1px 0 var(--rule); }
+.state-list a:hover { background: #fff; box-shadow: inset 0 0 0 2px var(--green-600); }
+.cards li { background: #fff; border-top: 0; border-left: 4px solid var(--green-600); }
+.tag { background: var(--green-100); color: var(--green-800); }
+
+/* State header */
+.v-shero { background: var(--green-800); color: #e7eef5; padding-block: var(--space-l); }
+.v-shero__grid { display: grid; gap: var(--space-m); align-items: center; }
+@media (min-width: 48rem) { .v-shero__grid { grid-template-columns: 1fr minmax(16rem, 24rem); } }
+.v-shero .title { color: #fff; font-size: clamp(2.8rem, 7vw, 5.5rem); font-weight: 560; }
+.v-shero .crumb, .v-shero .crumb a { color: #cfe0ec; }
+.v-dek { font-size: var(--step-1); margin-top: var(--space-2xs); }
+.v-shero .state-hero__meta { color: #b8cadb; margin-top: var(--space-xs); }
+.v-shero .state-hero__meta time { color: #fff; }
+.v-shero .usmap .st { fill: #23497a; } .v-shero .usmap .borders { stroke: var(--green-800); }
+.v-shero .usmap a.st path { fill: #7fc4ae; } .v-shero .usmap text { fill: var(--green-900); }
+.v-shero .usmap a.st.current path { fill: var(--gold-400); }
+.v-facts { margin-top: calc(-1 * var(--space-s)); position: relative; }
+.v-facts .facts { background: var(--rule); box-shadow: 0 8px 24px rgb(16 36 58 / .08); }
+@media (min-width: 60rem) { .v-facts .facts { grid-template-columns: repeat(4, 1fr); } }
+.state > .facts { display: none; }
+.toc-bar { background: var(--paper); }
+.flow__icon { background: var(--green-800); }
+.ts-button { white-space: nowrap; flex-wrap: nowrap; }
+.ts-button::after { display: none; }

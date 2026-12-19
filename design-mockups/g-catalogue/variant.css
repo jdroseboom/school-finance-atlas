@@ -1,0 +1,91 @@
+/* Draft G · Catalogue (Taste: catalogue fit; Newsreader + Familjen Grotesk, embedded).
+   A narrow spine holds the name and scope; the work fills the rest, ordered and sized by the set itself.
+   Keeps F's paper-and-ink feel and brings back the site's deep green. */
+:root {
+  --font-sans: "Familjen Grotesk", system-ui, sans-serif;
+  --font-serif: "Newsreader", Georgia, serif;
+  --paper: #f6f3ec; --ink: #161512; --ink-muted: #59554c; --rule: #d3cdc0;
+  --green-900: #102a20; --green-800: #173d2f; --green-700: #1d5443; --green-600: #2a6b56;
+  --green-100: #e2e8df; --green-50: #edf0ea;
+  --gold-400: #c9a227; --gold-100: #f2ead2;
+  --link: #1d5443; --link-visited: #5a3d78; --focus: #c9a227;
+  --radius: 0;
+}
+body { background: var(--paper); }
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 400; letter-spacing: -0.01em; }
+.v-proposal { margin: 0; padding: .35rem 1rem; font-size: var(--step--2); color: var(--ink-muted); border-bottom: 1px solid var(--rule); }
+.v-margin { font: 500 var(--step--2) var(--font-sans); letter-spacing: .02em; color: var(--ink-muted); margin: 0; }
+
+.v-cat { display: grid; grid-template-columns: minmax(16rem, 3fr) 9fr; min-height: 100svh; }
+.v-spine { position: sticky; top: 0; align-self: start; height: 100svh; overflow: auto; display: flex; flex-direction: column; gap: var(--space-s); padding: var(--space-m); border-right: 1px solid var(--ink); background: var(--paper); }
+.v-brand { font: 600 var(--step-0) var(--font-sans); color: var(--ink) !important; text-decoration: none; }
+.v-spine h1 { font-size: var(--step-3); line-height: 1.08; }
+.v-cat--state .v-spine h1 { font-size: var(--step-5); line-height: 1; }
+.v-lede { font-size: var(--step--1); color: var(--ink-muted); }
+.v-spine nav[aria-label="Site"] { margin-top: auto; display: grid; gap: .3em; }
+.v-spine nav a { color: var(--ink); font-weight: 500; }
+.v-asof { font-size: var(--step--1); color: var(--ink-muted); }
+.v-asof time { color: var(--ink); font-weight: 600; }
+
+/* Landing shelf: every entry a named link; the one with the fullest page is set largest */
+.v-shelf { padding: var(--space-m) var(--space-l); }
+.v-shelf h2 { margin-bottom: var(--space-s); }
+.v-shelf ol { list-style: none; padding: 0; border-top: 1px solid var(--ink); }
+.v-shelf li { border-bottom: 1px solid var(--rule); }
+.v-shelf a { display: grid; grid-template-columns: 3.5rem 1fr; grid-template-areas: "ab name" "ab meta"; column-gap: var(--space-s); padding-block: var(--space-xs); color: var(--ink); text-decoration: none; }
+.v-shelf__ab { grid-area: ab; font: 500 var(--step--1) var(--font-sans); color: var(--ink-muted); padding-top: .6em; }
+.v-shelf__name { grid-area: name; font: 400 var(--step-4) / 1.05 var(--font-serif); }
+.v-shelf__meta { grid-area: meta; font-size: var(--step--1); color: var(--ink-muted); }
+.v-shelf .is-lead .v-shelf__name { font-size: clamp(3.4rem, 8vw, 7.4rem); color: var(--green-800); }
+.v-shelf .is-lead .v-shelf__meta { font-size: var(--step-0); color: var(--ink); }
+.v-shelf a:hover .v-shelf__name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .12em; }
+.v-shelf__map { margin-top: var(--space-l); max-width: 44rem; }
+.usmap .st { fill: #e4dfd3; }
+.usmap .borders { stroke: var(--paper); }
+.usmap a.st path { fill: var(--green-700); }
+.usmap a.st:hover path, .usmap a.st:focus-visible path { fill: var(--ink); }
+.usmap text { fill: #fff; font-family: var(--font-sans); font-weight: 600; }
+.usmap figcaption { color: var(--ink-muted); }
+
+.v-how--cat { padding: var(--space-xl) var(--space-l); border-top: 1px solid var(--ink); }
+.v-how h2 { font-size: var(--step-3); margin-bottom: var(--space-m); }
+.v-how ul { list-style: none; padding: 0; display: grid; gap: var(--space-m) var(--space-l); grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.v-how h3 { font-size: var(--step-1); margin-bottom: .3em; }
+.v-how p { font-size: var(--step--1); }
+
+/* State page: side index on the spine; hide the dropdown */
+.v-index ol { list-style: none; padding: 0; border-top: 1px solid var(--rule); }
+.v-index a { display: block; padding: .35em 0 .35em .7em; border-left: 2px solid transparent; color: var(--ink-muted); text-decoration: none; font-size: var(--step--1); }
+.v-index a:hover { color: var(--ink); }
+.v-index a[aria-current] { color: var(--ink); border-left-color: var(--green-700); font-weight: 600; }
+.v-back { margin-top: auto; font-weight: 500; }
+.v-back::before { content: "← "; }
+.v-cat__body { padding: var(--space-l) var(--space-l) 0; max-width: 52rem; }
+.v-cat__body .toc-bar { display: none; }
+.v-cat__body .state-layout { margin-top: var(--space-l); padding: 0; }
+.v-dek { font: 400 var(--step-2) / 1.3 var(--font-serif); max-width: 34ch; }
+.v-cat__body > .facts { margin-top: var(--space-m); }
+.state > .facts { display: none; }
+.facts { border-radius: 0; border-color: var(--ink); background: var(--ink); }
+.facts dt { text-transform: none; letter-spacing: 0; font-weight: 500; }
+.prose { font-family: var(--font-serif); font-size: calc(var(--step-0) * 1.06); }
+.prose h2, .state section > h2 { border-top: 1px solid var(--ink); font-size: var(--step-3); }
+.prose #at-a-glance, .prose #at-a-glance + p { background: none; border-left: 0; padding-inline: 0; }
+.prose #at-a-glance + p { font-size: var(--step-1); }
+.flow, .tl, .case-list, .callout, .pop, .diagram figcaption, .sources { font-family: var(--font-sans); }
+.diagram, .callout, .notice, .pop { border-radius: 0; }
+.flow__icon { background: var(--green-800); }
+.site-footer { margin-top: 0; }
+
+@media (max-width: 52rem) {
+  .v-cat { grid-template-columns: 1fr; min-height: 0; }
+  .v-spine { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--ink); }
+  .v-cat--state .v-spine { position: sticky; top: 0; z-index: 5; gap: var(--space-2xs); padding-block: var(--space-xs); }
+  .v-cat--state .v-spine h1 { font-size: var(--step-3); }
+  .v-cat--state .v-spine .v-margin, .v-cat--state .v-spine .v-asof { display: none; }
+  .v-index ol { display: flex; gap: var(--space-s); overflow-x: auto; border-top: 0; white-space: nowrap; }
+  .v-index a { border-left: 0; border-bottom: 2px solid transparent; padding: .3em 0; }
+  .v-index a[aria-current] { border-bottom-color: var(--green-700); }
+  .v-back { margin-top: 0; font-size: var(--step--1); }
+  .v-shelf, .v-cat__body, .v-how--cat { padding-inline: var(--space-m); }
+}

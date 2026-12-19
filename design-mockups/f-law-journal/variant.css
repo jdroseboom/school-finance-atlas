@@ -1,0 +1,98 @@
+/* Draft F · Law Journal (UI/UX Pro Max: Minimalist Monochrome Editorial pairing — Playfair Display, Source Serif 4, JetBrains Mono).
+   Off-white paper, black ink, one oxide-red accent; hairline rules; the map as a printed plate; contents with dot leaders. */
+:root {
+  --font-sans: "Source Serif 4", Georgia, serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --paper: #faf8f3; --ink: #111111; --ink-muted: #555049; --rule: #cfc9be;
+  --green-900: #111111; --green-800: #111111; --green-700: #9a2a12; --green-600: #9a2a12;
+  --green-100: #ece7dc; --green-50: #f3efe6;
+  --gold-400: #9a2a12; --gold-100: #f1e9da;
+  --link: #9a2a12; --link-visited: #5c2a6e; --focus: #c8781e;
+  --warn-border: #111; --warn-bg: #f1e9da;
+  --radius: 0;
+  --measure: 38rem;
+}
+body { background: var(--paper); font-size: calc(var(--step-0) * 1.04); line-height: 1.65; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.01em; }
+.v-proposal { margin: 0; padding: .35rem 1rem; text-align: center; font: 400 var(--step--2) var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink-muted); }
+
+.v-head { max-width: 72rem; margin-inline: auto; padding: var(--space-s) var(--space-m) var(--space-xs); text-align: center; border-bottom: 1px solid var(--ink); position: relative; }
+.v-head::after { content: ""; position: absolute; left: var(--space-m); right: var(--space-m); bottom: -5px; border-bottom: 1px solid var(--ink); }
+.v-head__vol { margin: 0; font: 400 var(--step--2) var(--font-mono); text-transform: uppercase; letter-spacing: .14em; color: var(--ink-muted); }
+.v-brand { display: block; margin-block: .1em .2em; font: 900 clamp(2rem, 5vw, 3.6rem) / 1 var(--font-display); color: var(--ink) !important; text-decoration: none; letter-spacing: -.02em; }
+.v-head nav { display: flex; justify-content: center; gap: var(--space-m); }
+.v-head nav a { font: 400 var(--step--2) var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink); text-decoration: none; }
+.v-head nav a:hover { color: var(--link); text-decoration: underline; }
+
+.v-hero { max-width: 60rem; margin: var(--space-2xl) auto var(--space-l); padding-inline: var(--space-m); text-align: center; }
+.v-hero h1 { font-size: clamp(2.8rem, 7.4vw, 6.6rem); font-weight: 900; line-height: .95; letter-spacing: -.03em; text-wrap: balance; }
+.v-hero h1 em { font-weight: 400; color: var(--link); }
+.v-lede { max-width: 36rem; margin: var(--space-m) auto 0; font-size: var(--step-1); line-height: 1.5; color: var(--ink-muted); }
+
+.v-plate { max-width: 60rem; margin: var(--space-l) auto; padding: var(--space-m); border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 5px; background: #fff; }
+.usmap .st { fill: #fff; }
+.usmap .borders { stroke: #111; stroke-width: .8; }
+.usmap a.st path { fill: #111; }
+.usmap a.st:hover path, .usmap a.st:focus-visible path { fill: var(--link); }
+.usmap text { fill: #fff; font-family: var(--font-mono); font-weight: 500; }
+.usmap figcaption { font: italic var(--step--1) var(--font-sans); color: var(--ink-muted); text-align: center; }
+.usmap a.st.current path { fill: var(--link); }
+
+.v-contents { max-width: 44rem; margin: var(--space-2xl) auto 0; padding-inline: var(--space-m); }
+.v-contents h2, .v-how h2 { font: 400 var(--step--1) var(--font-mono); text-transform: uppercase; letter-spacing: .16em; text-align: center; padding-bottom: var(--space-xs); border-bottom: 1px solid var(--ink); margin-bottom: var(--space-s); }
+.v-contents ol { list-style: none; padding: 0; }
+.v-contents a { display: flex; align-items: baseline; gap: .6em; padding-block: .55em; color: var(--ink); text-decoration: none; }
+.v-contents__name { font: 700 var(--step-2) var(--font-display); }
+.v-contents__lead { flex: 1; border-bottom: 2px dotted var(--rule); transform: translateY(-.3em); }
+.v-contents__type { font-style: italic; color: var(--ink-muted); }
+.v-contents a:hover .v-contents__name { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; }
+
+.v-how--notes { max-width: 60rem; margin: var(--space-2xl) auto 0; padding-inline: var(--space-m); }
+.v-how ul { list-style: none; padding: 0; columns: 2 18rem; column-gap: var(--space-l); }
+.v-how li { break-inside: avoid; margin-bottom: var(--space-m); }
+.v-how h3 { font-size: var(--step-1); font-style: italic; font-weight: 400; margin-bottom: .2em; }
+.v-how p { font-size: var(--step--1); }
+
+/* Illinois */
+.v-shero { max-width: 60rem; margin: var(--space-xl) auto 0; padding-inline: var(--space-m); text-align: center; }
+.crumb { font: 400 var(--step--2) var(--font-mono); text-transform: uppercase; letter-spacing: .14em; }
+.v-shero h1 { font-size: clamp(4rem, 14vw, 11rem); font-weight: 900; line-height: .9; letter-spacing: -.04em; }
+.v-shero__dek { max-width: 40rem; margin: var(--space-m) auto 0; font-size: var(--step-1); line-height: 1.45; }
+.v-asof { margin-top: var(--space-s); font: 400 var(--step--2) var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink-muted); }
+.v-caption { margin-top: var(--space-l); display: grid; gap: var(--space-m); text-align: left; border-block: 1px solid var(--ink); padding-block: var(--space-s); }
+@media (min-width: 52rem) { .v-caption { grid-template-columns: 1fr 15rem; align-items: center; } }
+.v-caption .facts { background: none; border: 0; gap: 0; border-radius: 0; }
+.v-caption .facts > div { background: none; padding: var(--space-2xs) var(--space-s) var(--space-2xs) 0; }
+.v-caption .facts dt { font: 400 var(--step--2) var(--font-mono); letter-spacing: .1em; }
+.v-caption .facts dd { font-weight: 600; }
+.state > .facts { display: none; }
+.state-layout { max-width: 60rem; }
+.state { margin-inline: auto; }
+.toc-bar { background: var(--paper); border-bottom: 1px solid var(--ink); }
+.toc { margin-inline: auto; }
+.toc summary { font: 400 var(--step--2) var(--font-mono); text-transform: uppercase; letter-spacing: .14em; color: var(--ink); }
+.toc nav { border-radius: 0; border: 1px solid var(--ink); box-shadow: none; }
+.notice { border-radius: 0; font-family: var(--font-mono); font-size: var(--step--1); }
+.prose h2, .state section > h2 { border-top: 0; text-align: center; font-size: var(--step-3); padding-top: var(--space-m); }
+.prose h2::after, .state section > h2::after { content: "§"; display: block; font: 400 var(--step-0) var(--font-sans); color: var(--link); margin-top: .2em; }
+.prose #at-a-glance, .prose #at-a-glance + p { background: none; border-left: 0; padding-inline: 0; }
+.prose #at-a-glance + p::first-letter { float: left; font: 900 3.6em/.8 var(--font-display); padding: .05em .08em 0 0; }
+.diagram { border-radius: 0; border: 1px solid var(--ink); background: #fff; }
+.flow__icon { background: #111; }
+.flow__icon svg { stroke: #fff; } .flow__icon .fill { fill: #fff; }
+.flow__num, .tl__year, .case-list__year { font-family: var(--font-mono); }
+.tl { border-left: 1px solid var(--ink); }
+.tl__item::before { border: 1px solid var(--ink); width: .8rem; height: .8rem; left: -.45rem; }
+.tl__item--open::before { background: var(--link); }
+.case-list__btn { border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; }
+.case-list__name { font-style: italic; }
+.callout { border-radius: 0; border: 1px solid var(--ink); border-top: 4px double var(--ink); background: #fff; }
+.pop { border-radius: 0; border: 1px solid var(--ink); border-top: 4px double var(--ink); box-shadow: 0 20px 60px rgb(0 0 0 / .25); }
+.pop__close { border-radius: 0; border: 1px solid var(--ink); background: none; color: var(--ink); font-family: var(--font-mono); font-size: var(--step--2); text-transform: uppercase; letter-spacing: .1em; }
+.tag { border-radius: 0; background: none; border: 1px solid currentColor; color: var(--ink-muted); font-family: var(--font-mono); }
+thead th { background: #111; }
+.site-footer { background: none; color: var(--ink-muted); border-top: 1px solid var(--ink); }
+.site-footer a { color: var(--link); }
+.usmap .st { stroke: #111; stroke-width: .8; } .usmap--compact .st { stroke-width: 1.2; }
+.crumb a { color: var(--link); }

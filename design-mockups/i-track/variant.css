@@ -1,0 +1,104 @@
+/* Draft I · Track (Taste: track fit; Newsreader + Instrument Sans, embedded).
+   One large frame over a low strip you can step through. Landing: pick a state, the frame and map follow.
+   Illinois: the reform history becomes the strip; the frame shows one entry at a time, paused on 2017. */
+:root {
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-serif: "Newsreader", Georgia, serif;
+  --paper: #f5f3ee; --ink: #121826; --ink-muted: #545b68; --rule: #d3d0c8;
+  --frame: #142033; --on-frame: #eef1f6; --on-frame-muted: #b4bfce;
+  --mark: #e8b04a;
+  --green-900: #0d1522; --green-800: #142033; --green-700: #2b4c7e; --green-600: #2b4c7e;
+  --green-100: #e1e5ec; --green-50: #eceef2;
+  --gold-400: #e8b04a; --gold-100: #f5ead3;
+  --link: #24467a; --link-visited: #5a3d78; --focus: #e8b04a;
+  --radius: 4px;
+}
+body { background: var(--paper); }
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 400; letter-spacing: -0.015em; }
+.v-proposal { margin: 0; padding: .35rem 1rem; font-size: var(--step--2); color: var(--ink-muted); border-bottom: 1px solid var(--rule); }
+
+.v-head { display: flex; flex-wrap: wrap; gap: var(--space-s) var(--space-m); justify-content: space-between; align-items: baseline; }
+.v-head nav { display: flex; gap: var(--space-m); }
+.v-head a { color: var(--ink); text-decoration: none; font-weight: 500; font-size: var(--step--1); }
+.v-head a:hover { text-decoration: underline; }
+.v-brand { font: 500 var(--step-1) var(--font-serif) !important; }
+.v-head--bar { padding: var(--space-s) var(--space-m); border-bottom: 1px solid var(--rule); }
+
+.v-track { max-width: 92rem; margin-inline: auto; padding: var(--space-m); display: grid; gap: var(--space-s) var(--space-l); grid-template-columns: 5fr 2fr 3fr; grid-template-areas: "head head head" "title title ." "lede lede ." "work work work" "other other other"; }
+.v-track > .v-head { grid-area: head; padding-bottom: var(--space-s); border-bottom: 1px solid var(--rule); }
+.v-track h1 { grid-area: title; font-size: clamp(2.6rem, 6vw, 5.8rem); line-height: 1; margin-top: var(--space-l); }
+.v-track > .v-lede { grid-area: lede; font-size: var(--step-1); color: var(--ink-muted); max-width: 40rem; }
+
+/* Frame */
+.v-frame { grid-area: work; background: var(--frame); color: var(--on-frame); border-radius: var(--radius); padding: var(--space-l); display: grid; gap: var(--space-l); grid-template-columns: 7fr 4fr; align-items: center; margin-top: var(--space-m); min-height: 26rem; }
+.v-frame .usmap .st { fill: #24324a; }
+.v-frame .usmap .borders { stroke: var(--frame); }
+.v-frame .usmap a.st path { fill: #4f6f9f; }
+.v-frame .usmap a.st.picked path, .v-frame .usmap a.st:hover path { fill: var(--mark); }
+.v-frame .usmap text { fill: #fff; font-family: var(--font-sans); font-weight: 600; }
+.v-frame .usmap a.st.picked text { fill: var(--ink); }
+.v-frame .usmap figcaption { color: var(--on-frame-muted); }
+.v-card__ab { font: 600 var(--step--1) var(--font-sans); color: var(--mark); letter-spacing: .04em; }
+.v-card h2 { font-size: clamp(2.6rem, 5vw, 4.6rem); line-height: 1; margin-block: .1em .3em; }
+.v-card p { color: var(--on-frame); }
+.v-card__status { color: var(--on-frame-muted) !important; font-size: var(--step--1); margin-top: .3em; }
+.v-button { display: inline-flex; margin-top: var(--space-m); padding: .8em 1.2em; background: var(--mark); color: var(--ink) !important; border-radius: var(--radius); font-weight: 600; text-decoration: none; }
+.v-button:hover { background: #f3c873; }
+
+/* Strip */
+.v-strip { grid-area: other; display: flex; gap: 2px; margin-top: 2px; border-radius: var(--radius); overflow-x: auto; }
+.v-strip button { flex: 1; min-width: 7rem; min-height: 3.2rem; font: 500 var(--step--1) var(--font-sans); color: var(--ink); background: #e4e1d9; border: 0; cursor: pointer; padding: .6em .8em; text-align: left; position: relative; }
+.v-strip button:hover { background: #d9d5cb; }
+.v-strip button[aria-pressed="true"] { background: var(--frame); color: #fff; }
+.v-strip button[aria-pressed="true"]::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--mark); }
+.v-strip button:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; box-shadow: none; }
+
+/* Illinois */
+.v-track--state { grid-template-areas: "name name lede" "work work action" "other other other"; align-items: end; }
+.v-track__name { grid-area: name; }
+.v-track--state h1 { margin-top: 0; font-size: clamp(3.6rem, 10vw, 8.5rem); line-height: .9; }
+.crumb a { color: var(--link); }
+.v-asof { margin-top: var(--space-xs); color: var(--ink-muted); font-size: var(--step--1); }
+.v-asof time { color: var(--ink); font-weight: 600; }
+.v-track--state > .v-lede { grid-area: lede; font-family: var(--font-serif); font-size: var(--step-1); color: var(--ink); }
+.v-frame--tl { grid-template-columns: 1fr; min-height: 18rem; align-content: center; }
+.v-ev__year { font: 400 clamp(3rem, 8vw, 6.5rem) / 1 var(--font-serif); color: var(--mark); }
+.v-ev__text { font: 400 var(--step-2) / 1.3 var(--font-serif); max-width: 40ch; margin-top: var(--space-s); }
+.v-ev__more { margin-top: var(--space-m); font: 600 var(--step--1) var(--font-sans); color: var(--ink); background: var(--mark); border: 0; border-radius: var(--radius); padding: .6em 1em; cursor: pointer; }
+.v-track--state > .v-action { grid-area: action; display: grid; gap: var(--space-2xs); align-self: stretch; margin-top: var(--space-m); }
+.v-step { font: 600 var(--step-0) var(--font-sans); color: var(--ink); background: none; border: 2px solid var(--ink); border-radius: var(--radius); cursor: pointer; }
+.v-step:hover { background: var(--ink); color: #fff; }
+.v-strip--years button { min-width: 6.5rem; }
+
+.state-layout { margin-top: var(--space-xl); }
+.state .facts, .state > .notice { margin-top: 0; }
+.facts dt { text-transform: none; letter-spacing: 0; font-weight: 600; }
+.prose { font-family: var(--font-serif); font-size: calc(var(--step-0) * 1.06); }
+.prose h2, .state section > h2 { border-top: 1px solid var(--ink); font-size: var(--step-3); }
+.prose #at-a-glance, .prose #at-a-glance + p { background: none; border-left: 0; padding-inline: 0; }
+.flow, .tl, .case-list, .callout, .pop, .sources { font-family: var(--font-sans); }
+.flow__icon { background: var(--frame); }
+.flow__icon svg { stroke: var(--mark); } .flow__icon .fill { fill: var(--mark); }
+.pop { border-top-color: var(--mark); }
+.site-footer { background: var(--frame); }
+
+.v-how--track { max-width: 92rem; margin: var(--space-xl) auto 0; padding-inline: var(--space-m); }
+.v-how h2 { font-size: var(--step-3); margin-bottom: var(--space-m); }
+.v-how ul { list-style: none; padding: 0; display: grid; gap: var(--space-m); grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.v-how li { border-top: 1px solid var(--ink); padding-top: var(--space-s); }
+.v-how h3 { font-size: var(--step-1); margin-bottom: .3em; }
+.v-how p { font-size: var(--step--1); }
+
+@media (max-width: 52rem) {
+  .v-track { grid-template-columns: 1fr; grid-template-areas: "head" "title" "lede" "work" "other"; }
+  .v-track--state { grid-template-areas: "name" "lede" "work" "other" "action"; }
+  .v-frame { grid-template-columns: 1fr; padding: var(--space-m); min-height: 0; }
+  .v-track--state > .v-action { grid-template-columns: 1fr 1fr; margin-top: 0; }
+  .v-step { min-height: 3rem; }
+}
+@media (min-width: 52.01rem) {
+  .v-track:not(.v-track--state) { grid-template-areas: "head head head" "title title lede" "work work work" "other other other"; align-items: end; }
+  .v-track:not(.v-track--state) h1 { margin-top: var(--space-m); }
+  .v-track--state > .v-action { align-self: end; display: flex; flex-direction: column; }
+  .v-step { min-height: 3.2rem; }
+}
