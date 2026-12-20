@@ -139,6 +139,7 @@ Caveats that apply to many rows:
 |---|---|---|---|
 | M1 | Article 6, section 6(b); adequacy and equity | B22; C9 | Q / D |
 | M2 | 2023-24 revenue: total, state, local and federal amounts and shares | E6; E8 | Q / D. Amounts are NCES, written out from thousands. Shares are printed by USAFacts (secondary) and match the NCES amounts by arithmetic |
+| M2c | Per-student revenue by source, Kansas and US (chart) | E6; E8 | Q / D. Totals are printed by NCES. Amounts by source are NCES revenue divided by students, and match the data behind the USAFacts chart |
 | M2a | Property taxes within local revenue, 2022-23 | E7 | Q |
 | M2b | Federal money: not local foundation aid; subtracted in excess cost; $316,754,000 in relief funds | A2 (t); A31; E6 | Q / D |
 | M3 | Six areas of state aid; approved amounts, 2025-26 and 2026-27; $2,850,483,814 from the state general fund | B17; B18; E9; E10 | Q. "Most of the rest" from the statewide levy is D (M8) |
@@ -232,3 +233,5 @@ Port 4324, at 1,024, 1,280 and 375 pixels. All 26 pop-ups open, and each same-ye
 | Amounts in truncated millions | Budget figures are now whole dollars. The table compares two approved years, because the report prints the 2024-25 actual amounts only in thousands |
 
 **Shared change needed:** `design-mockups/src/extract.mjs` (lines 27 and 86) ends the draft J headline at the first period followed by a space, so "K.S.A." cuts it off. Split only before a capital letter. Done 2026-12-20; it also repairs New Jersey's headline.
+
+**Second review (2026-12-20).** NCES replaces Shanker as the source of revenue shares on every state page, because it is updated more often and reports all three sources. A per-student chart was added, in whole dollars. The owner waived a lay-reader rerun.

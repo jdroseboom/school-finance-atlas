@@ -4654,6 +4654,26 @@ Reading notes. HCAP text carries reporter page numbers; a pinpoint "at 770" is t
 
 > Kansas 8,944,629 2,404,628 5,504,112 1,035,889 7,938,144 7,179,324 510,478 248,342
 
+**Fact:** PDF p. 11, table 1 — United States revenues: total, local, state, federal
+
+> United States6 $1,038,226,203 7 $441,329,942 7 $475,652,201 $121,244,060
+
+**Fact:** PDF p. 13, table 2 — Kansas total revenue per pupil, FY 2024: $18,500 (the state names and rows extract out of order; this row follows Iowa's)
+
+> 17,576 18,187 3.5 18,500 1.7
+
+**Fact:** PDF p. 13, table 2 — United States total revenue per pupil, FY 2024
+
+> United States3 $20,273 $20,548 4 1.4 $21,065
+
+**Fact:** PDF p. 17, table 4 — Students, Kansas
+
+> Kansas 483,505 14,848
+
+**Fact:** PDF p. 17, table 4 — Students, United States
+
+> United States6 49,286,224 $17,644
+
 **Fact:** PDF p. 28, table 10 — Kansas COVID-19 relief revenues: ESSER I, ESSER II, ARP ESSER
 
 > Kansas 60 21,952 316,754
@@ -4684,6 +4704,8 @@ Reading notes. HCAP text carries reporter page numbers; a pinpoint "at 770" is t
 **Fact:** Shares by source, 2023-24
 
 > In the 2023–2024 school year, the most recent year of available data, about 61.5% of Kansas public school funding came from state sources. Another 26.9% came through local programs, and the federal government provided the remaining 11.6%.
+
+**Fact:** Page data behind the per-student chart, read from the page source (not in the saved text): Kansas local 4973.33, state 11383.78, federal 2142.46; US local 8954.43, state 9650.81, federal 2460.00. Dividing NCES table 1 by table 4 gives the same amounts.
 
 ### E9. Division of the Budget, FY 2027 Comparison Report: approved amounts in dollars
 

@@ -212,6 +212,22 @@ tbody th { font-weight: 700; }
 .toc li a { display: block; padding: var(--space-3xs) 0; text-decoration: none; }
 .toc li a:hover { text-decoration: underline; }
 
+/* Revenue by source: stacked bars per student. Bar width and segment sizes come from inline styles. */
+.shares { --src-local: #c98500; --src-state: #0a7d4f; --src-federal: #2a78d6; }
+.shares__title { font-weight: 700; }
+.shares__row { margin-top: var(--space-s); }
+.shares__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--space-s); font-size: var(--step--1); }
+.shares__bar { display: flex; gap: 2px; height: 24px; margin-top: var(--space-3xs); }
+.shares__seg { flex: 1 1 0; min-width: 0; }
+.shares__seg:last-child { border-radius: 0 4px 4px 0; }
+.shares ul.shares__key { list-style: none; padding: 0; margin-top: var(--space-3xs); display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; font-size: var(--step--1); }
+.shares ul.shares__key li { display: flex; align-items: center; gap: .4em; margin: 0; }
+.shares__sw { width: .8em; height: .8em; border-radius: 2px; }
+.shares__seg--local, .shares__sw--local { background: var(--src-local); }
+.shares__seg--state, .shares__sw--state { background: var(--src-state); }
+.shares__seg--federal, .shares__sw--federal { background: var(--src-federal); }
+@media (forced-colors: active) { .shares__seg, .shares__sw { forced-color-adjust: none; } }
+
 /* Four-step flow graphic */
 .flow { list-style: none; padding: 0; display: grid; gap: var(--space-m); counter-reset: none; }
 .flow li { position: relative; display: grid; grid-template-columns: 3.25rem 1fr; column-gap: var(--space-s); align-items: start; align-content: start; font-size: var(--step--1); margin: 0; }

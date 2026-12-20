@@ -559,6 +559,23 @@ The Kansas Constitution directs the legislature to "make suitable provision for 
 
 Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes them in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/kansas/), a secondary source that uses NCES data.
 
+Kansas received $18,500 per student in 2023-24, compared with $21,065 nationally ([NCES, table 2](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)). Kansas received more state money per student than the national average and less local and federal money.
+
+<figure class="diagram shares" aria-labelledby="shares-cap">
+<p class="shares__title">School revenue per student by source, 2023-24</p>
+<div class="shares__row">
+<p class="shares__head"><strong>Kansas</strong> <span>$18,500 per student</span></p>
+<div class="shares__bar" style="width:87.8%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:4973" title="Kansas: local $4,973 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:11384" title="Kansas: state $11,384 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2142" title="Kansas: federal $2,142 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $4,973</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $11,384</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,142</li></ul>
+</div>
+<div class="shares__row">
+<p class="shares__head"><strong>United States</strong> <span>$21,065 per student</span></p>
+<div class="shares__bar" style="width:100%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:8954" title="United States: local $8,954 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:9651" title="United States: state $9,651 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2460" title="United States: federal $2,460 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $8,954</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $9,651</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,460</li></ul>
+</div>
+<figcaption id="shares-cap">Revenue from each source divided by the number of students (<a href="https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf">NCES, tables 1 and 4</a>; <a href="https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/kansas/">USAFacts</a>, a secondary source, charts the same figures). The Kansas amounts add to $18,499 because of rounding.</figcaption>
+</figure>
+
 **State money.** The legislature appropriates state aid each year. The Kansas Legislative Research Department groups it into six areas ([KLRD, 2026 overview](https://klrd.gov/2026/12/18/briefing-book-2027-overview-of-kansas-school-finance-system/)). The table shows the amount the legislature approved for each.
 
 | State aid | 2025-26 | 2026-27 |
