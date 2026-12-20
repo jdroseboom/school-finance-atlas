@@ -391,7 +391,6 @@ open_questions:
   - "Overseas: the packet names no article saying who pays for collèges and lycées in Saint-Pierre-et-Miquelon, and does not cover New Caledonia or French Polynesia in detail. Corsica's own rules are not covered on the page."
   - "Alsace-Moselle: no source found on who pays for schools there beyond the hourly payment for religious teaching."
   - "Private member's bill no. 2786 on publishing local contributions to private schools: its outcome after the committee stage of June 16, 2026 is not established, so the page does not mention it."
-  - "Légifrance links were not opened, because the site refuses automated requests. The text comes from the official LEGI open data. The links need opening by hand."
 ---
 
 ## At a glance

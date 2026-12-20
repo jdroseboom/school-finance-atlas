@@ -35,7 +35,7 @@ The ministry's two methods come closest to a formula, but no source opened print
 
 ## Shared changes France needs (main folder only)
 
-**Items 1 to 3 were made on 2026-12-19, with the owner's approval, committed on `main` and merged into this branch (not pushed).** Items 4 to 6 are not made and still need approval.
+**Items 1 to 3 were made on 2026-12-19, with the owner's approval, committed on `main` and merged into this branch (not pushed).** Item 5 was made on 2026-12-19 at the owner's request, with a France header map (item 7), and committed on `main` (not pushed). Items 4 and 6 are not made and still need approval.
 
 The country page labels its fact box "Funding method" and "Main statute" in place of "Formula type" and "Enacting statute". Its breadcrumb goes to the home page until item 4 adds a Countries list.
 
@@ -45,6 +45,7 @@ The country page labels its fact box "Funding method" and "Main statute" in plac
 4. `src/pages/index.astro`: a Countries list below States, and wording that now says "state by state" and "each state".
 5. `design-mockups/build4.mjs` and `design-mockups/src/extract.mjs` (draft J): a page without the US map. Pushing it puts France in front of the owner's reviewers, so ask first.
 6. `CLAUDE.md`: the site description (now "50-state"), the country template and the worktree table.
+7. France header map, for the live page and draft J: `src/frmap.ts`, `src/components/FranceMap.astro`, `src/data/france-regions.json`, and styles in `src/styles/site.css`, copied to `design-mockups/site.css`. Boundaries: data.gouv.fr "Contours administratifs" (from IGN ADMIN EXPRESS), ODbL 1.0; the credit under the map must stay. Draft J's France snapshot (`design-mockups/src/fr.raw.html`) must be retaken if `france.md` changes.
 
 Template note: timeline `event` text is printed as plain text, so French terms there have no italics. No change is needed.
 
@@ -55,7 +56,7 @@ Made 2026-12-19, uncommitted in the main folder: `atlas-france` (port 4323) in `
 - **Lay-reader pass:** done. The page now defines or glosses the terms the packet can support: the "Atlas translation" label, finance act, appropriations, *académies* in the timeline, the simple contract, the *instituteur* corps, referral and promulgation. Changed claims are updated below; new rows are H16b, M13b and C-intro.
 - **Owner rulings (2026-12-19):** research local taxes (M4b, M4c); add popular names where an official page gives them (T17); define the consumption unit from Insee (H16c); keep the heading "How the money is allocated"; use DEPP sheet 10.04 for the shares of public schools (M1 to M3). New sources are Part E of the packet.
 - **Not done, because the packet has no definition:** full-time equivalents worked, the difference between commitment authorizations and payment appropriations. Requests for a worked example were not followed (copy rule of 2026-12-18).
-- **Link check:** 84 unique URLs. The 37 that could be checked work. The DEPP PDF on education.gouv.fr is also blocked; the owner opened it by hand. The budget annex link failed without "www." and was corrected on the page and in `sources.md` (B5). The collectivites-locales.gouv.fr link redirects to a new address and works. The 46 Légifrance links are blocked, check by hand.
+- **Link check:** 84 unique URLs. The 37 that could be checked work. The DEPP PDF on education.gouv.fr is also blocked; the owner opened it by hand. The budget annex link failed without "www." and was corrected on the page and in `sources.md` (B5). The collectivites-locales.gouv.fr link redirects to a new address and works. The 46 Légifrance links block automated checks; **the owner opened the links by hand on 2026-12-19 and reports that all work.**
 - **Browser check:** port 4323, 1280 and 375 pixels wide. Diagram, four tables, timeline and the five case pop-ups work. At phone width the cost and grants tables scroll sideways.
 - **For the main folder:** the fact box on country pages has three cells, so the fourth space shows as an empty green block at desktop width.
 
@@ -66,7 +67,7 @@ Status key: **Q** = supported by a verbatim quote in the packet · **D** = defin
 - Quotes and translations were copied from `sources.md` by script. All translations are the Atlas's own.
 - A passage used twice is quoted in full the first time. Later rows point to that row.
 - PDF quotes keep stray spaces from the text extraction.
-- Légifrance and education.gouv.fr refuse automated requests. The Légifrance links need opening by hand.
+- Légifrance and education.gouv.fr refuse automated requests. The owner opened the links by hand (2026-12-19).
 
 ### Front matter
 
