@@ -404,7 +404,7 @@ open_questions:
 
 ## At a glance
 
-Kansas funds its public schools mainly through the Kansas School Equity and Enhancement Act, enacted in 2017 and codified at K.S.A. 72-5131 through 72-5176. The act multiplies a base amount per student, $5,778 for 2026-27, by each district's enrollment, which is first increased by weightings for student needs and district characteristics. The state pays that amount after subtracting certain money the district already receives. Each district also adopts a local option budget, paid for by a local property tax and, in districts with less property wealth, by additional state aid. The legislature enacted the formula after the Kansas Supreme Court held that the block grants then in effect did not meet the state constitution's adequacy requirement. The act expires on July 1, 2027.
+Kansas funds its public schools mainly through the Kansas School Equity and Enhancement Act, enacted in 2017. The act is codified at K.S.A. 72-5131 through 72-5176. It multiplies a base amount per student, $5,778 for 2026-27, by each district's enrollment, which is first increased by weightings for student needs and district characteristics. The state pays that amount after subtracting certain money the district already receives. Each district also adopts a local option budget, paid for by a local property tax and, in districts with less property wealth, by additional state aid. The legislature enacted the formula after the Kansas Supreme Court held that the block grants then in effect did not meet the state constitution's adequacy requirement. The act expires on July 1, 2027.
 
 ## How the formula works
 

@@ -69,9 +69,9 @@ Nothing, as of 2026-12-20.
 
 ## Shared changes needed (main folder, after merge)
 
-- `.gitignore`: add `research/**/source-text/`. The saved source texts are 8.3 MB and should stay out of the repository.
-- `CLAUDE.md`: state of play, worktree table, Kansas decisions.
-- Draft J: the steps in `handoff-kansas.md`, step 9.
+- `.gitignore`: add `research/**/source-text/`. Done 2026-12-20.
+- `CLAUDE.md`: state of play, worktree table, Kansas decisions. Done 2026-12-20.
+- Draft J: the steps in `handoff-kansas.md`, step 9. Done 2026-12-20.
 
 # Claims on the page (2026-12-20)
 
@@ -214,7 +214,7 @@ Port 4324, at 1,024, 1,280 and 375 pixels. All 26 pop-ups open, and each same-ye
 
 71 unique URLs: 53 OK, 17 redirects that load, 0 broken, 0 timeouts, 1 blocked. The four redirects from the old kslegislature.org address were changed to kslegislature.gov. The other 13 redirect within the Legislature's site and were left as they are. All 31 statute links open the section cited.
 
-**Blocked, check by hand (HTTP 403):** https://kscourts.gov/Cases-Decisions/High-Interest-Cases/Luke-Gannon-v-State-of-Kansas. This one link serves Gannon IV, V, VI and VII, the 2024 order and the mandate.
+**Blocks automated requests (HTTP 403); the owner opened it by hand and it works (2026-12-20):** https://kscourts.gov/Cases-Decisions/High-Interest-Cases/Luke-Gannon-v-State-of-Kansas. This one link serves Gannon IV, V, VI and VII, the 2024 order and the mandate.
 
 ## Shared change noted while drafting
 

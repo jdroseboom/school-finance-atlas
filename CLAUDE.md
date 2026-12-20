@@ -47,9 +47,11 @@ Build five states first, all on the same template. The template is proven before
 | New Jersey | Long-running court-driven reform (Abbott line) |
 | Texas | Recapture from property-wealthy districts |
 | California | Weighted student funding (LCFF) |
-| Washington | A recent adequacy lawsuit that forced new legislation (McCleary). Confirmed as the fifth pilot state 2026-12-18 (Kansas dropped as the alternate) |
+| Washington | A recent adequacy lawsuit that forced new legislation (McCleary). Confirmed as the fifth pilot state 2026-12-18 (Kansas was the alternate; it was added outside the pilot later) |
 
 **Florida added outside the pilot (owner, 2026-12-18).** Florida is a sixth state, done before Texas and California, on the same template and production workflow. It does not replace a pilot state; California was completed after it. Florida decisions (2026-12-18): the page covers the FEFP core mechanism and each main allocation, with a diagram; the source packet proposes which cases get pop-ups; a court opinion missing from HCAP (post-2018) is cited to the Florida courts' official opinion copy, labeled primary.
+
+**Kansas added outside the pilot (owner, 2026-12-19).** Kansas is the seventh state, on the same template and production workflow. It does not replace a pilot state.
 
 Illinois will later link to the Illinois EBF District Explorer, a separate district-level data tool built in another session.
 
@@ -124,6 +126,9 @@ State of play:
 - **California** is `in-review`, content as of 2026-12-18, merged to `main` and rendered in draft J (`california.html`). No open questions remain; the owner opened the leginfo and CDE links by hand. Owner rulings are in `research/california/claims.md`.
 - California decisions (2026-12-18): four case pop-ups (Serrano I, Serrano II, Butt, Campaign for Quality Education), with Williams and the 1986 Serrano ruling on the timeline only; full LCFF treatment with a short LCAP subsection; Propositions 98 and 13 in boxes under "Where the money comes from"; basic aid districts ("community-funded") under state aid.
 - **California sites that block automated requests:** leginfo.legislature.ca.gov, www.cde.ca.gov and www.sco.ca.gov. Do not work around them. Read statutes and bills from the Legislature's bulk data, https://downloads.leginfo.legislature.ca.gov/, and link to the leginfo section pages.
+- **Kansas** (seventh state, outside the pilot) is `in-review`, content as of 2026-12-20, merged to `main` and rendered in draft J (`kansas.html`). Two open questions: replace the news reports on the Education Funding Task Force with its own report (due January 11, 2027), and check again for a special education suit before publication. The act expires July 1, 2027 (K.S.A. 72-5176), so recheck the page during the 2027 session.
+- Kansas decisions (2026-12-19 and 2026-12-20): six case pop-ups (U.S.D. No. 229; Montoy 2005; Gannon I, II, IV, VII), other rulings on the timeline only; six weightings in full and five in a table; the expiration in both "At a glance" and "What to watch"; the special education share uses the 65.3 percent approved for FY 2027. Details are in `research/kansas/claims.md`.
+- **Kansas sites that block automated requests:** kscourts.gov and kslpa.gov. Do not work around them. The owner downloaded the Gannon opinions after 304 Kan. by hand; cite them to the court's case page, labeled primary. The opinion PDFs and `research/kansas/source-text/` are not in the repository.
 - New Jersey decisions (2026-12-18): six case pop-ups (Robinson I; Abbott II, IV, V, XX, XXI), other rulings on the timeline only; revenue split uses Shanker's state share (FY 2023, Census basis), which reports no local or federal share; SFRA is cited to the session law.
 - **Design:** J · Scholarly Swiss leads (H close behind). J is still a static draft built by `design-mockups/build4.mjs` from dev-server snapshots (`design-mockups/src/*.raw.html`); the live Astro templates are unchanged. The J Percent of Adequacy bullet-chart graphic is to be revisited.
 - **Court opinions:** cite the Harvard Caselaw Access Project (HCAP) copy as an authoritative source ("via Harvard Caselaw Access Project" in the source title). Do not flag HCAP quotes for recheck against official reporters (owner, 2026-12-18).
@@ -133,7 +138,7 @@ To do, in order:
 1. ~~Fill in California and add it to draft J.~~ Done 2026-12-18. All five pilot states and Florida are now `in-review`.
 2. Decide whether to port J into the real Astro templates (fonts stored with the site, not Google Fonts) and revisit the Percent of Adequacy graphic.
 3. Next week: the Illinois EBF District Explorer link.
-4. Remaining open questions: Illinois 4 (2017 CPS suit; PTELL county count 38 vs 39 and "non-home rule"; Chicago Urban League board approval and dismissal order; District Explorer link). California none. Washington none. New Jersey: none (all resolved by the owner 2026-12-18; revenue split uses Shanker's state share). See `open_questions` in each state file and `research/<state>/claims.md`.
+4. Remaining open questions: Illinois 4 (2017 CPS suit; PTELL county count 38 vs 39 and "non-home rule"; Chicago Urban League board approval and dismissal order; District Explorer link). California none. Washington none. Kansas 2 (task force report; special education suit). New Jersey: none (all resolved by the owner 2026-12-18; revenue split uses Shanker's state share). See `open_questions` in each state file and `research/<state>/claims.md`.
 
 ## Parallel sessions and worktrees (decided 2026-12-18)
 
@@ -143,6 +148,7 @@ Each new state gets its own worktree and branch, so sessions do not share files.
 |---|---|---|
 | `school-finance-atlas` | `main` | `atlas`, port 4321 |
 | `school-finance-atlas-california` | `california` | `atlas-california`, port 4322 |
+| `school-finance-atlas-kansas` | `kansas` | `atlas-kansas`, port 4324 |
 
 - **A state session edits only its own files:** `src/content/states/<state>.md` and `research/<state>/`.
 - **Shared files are edited only in the main folder, after the state is merged:** `CLAUDE.md`, everything in `design-mockups/` (including the draft J builder and snapshots), `src/` templates and styles, `scripts/` and `.claude/`. A state session that needs a shared change notes it in `research/<state>/claims.md`.

@@ -4,3 +4,5 @@ dist/
 .DS_Store
 # Source PDFs stay on this computer, not in the repository
 research/**/*.pdf
+# Saved source texts, used by the quote checks, stay on this computer too
+research/**/source-text/
