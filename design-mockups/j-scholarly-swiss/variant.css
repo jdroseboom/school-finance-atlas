@@ -41,6 +41,11 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 .frmap .inset { stroke: var(--ink-muted); }
 .frmap figcaption { color: var(--ink-muted); }
 
+.v-countries { margin-top: var(--space-s); max-width: 18rem; border: 1px solid var(--ink); background: var(--paper); }
+.v-countries summary { padding: var(--space-2xs) var(--space-xs); color: var(--navy); font-weight: 700; cursor: pointer; }
+.v-countries ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.v-countries a { display: block; padding: var(--space-2xs) var(--space-xs); }
+
 .v-toc { padding-block: var(--space-l); border-top: 1px solid var(--ink); }
 .v-toc h2, .v-how h2 { grid-column: 1 / 4; font-size: var(--step-2); }
 .v-toc ol { grid-column: 4 / -1; list-style: none; padding: 0; }

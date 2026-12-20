@@ -86,7 +86,9 @@ const V = {
   <p class="v-kicker">A reference on the law of school funding</p>
   <h1 id="hero-h">${X.headline}</h1>
   <p class="v-lede">${X.lede}</p>
-  <div class="v-hero__map">${X.bigMap}</div>
+  <div class="v-hero__map">${X.bigMap}
+    <details class="v-countries"><summary>Other Countries</summary><ul><li><a href="france.html">France</a></li></ul></details>
+  </div>
 </section>
 <section id="states" class="v-grid v-toc" aria-labelledby="states-h">
   <h2 id="states-h">State guides</h2>
