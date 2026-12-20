@@ -16,6 +16,7 @@ Page: `src/content/states/new-york.md` (drafted 2026-12-20) · Source packet: `r
 - 2026-12-20: owner supplied the Division of the Budget mid-year update (D5); school aid paragraph rewritten; no open questions remain.
 - 2026-12-20: browser check done at desktop and phone width. Page ready for in-review, waiting on the owner.
 - 2026-12-20: owner approved in-review; `status: in-review` set. Not committed. Remaining after the owner's yes: merge, `docs/draft-j.md`, `STATUS.md`; push needs a separate yes.
+- 2026-12-20: committed (6229784) and merged to `main` with the owner's yes. Added to draft J (`new-york.html`), checked in a browser; `npm run build` wrote 10 review pages. `STATUS.md` updated. Not committed: the draft J and status changes. Not pushed.
 
 ## Owner decisions
 
