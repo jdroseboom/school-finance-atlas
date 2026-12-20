@@ -26,6 +26,7 @@ Open questions are in each page's `open_questions`. Owner rulings are in `resear
 3. Kansas: use the task force's own report (due January 11, 2027); check for a special education suit before publication; recheck during the 2027 session.
 4. Texas: check the Midland ISD v. Morath docket; add the 2026-27 special education weights when TEA publishes them.
 5. France: update "What to watch" when the 2027 finance act is promulgated.
+6. Illinois: add a short subsection on how Chicago raises local school revenue, matching the New York page's Big Five subsection (owner, 2026-12-20; later date).
 
 ## Review copy
 
