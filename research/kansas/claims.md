@@ -97,9 +97,9 @@ Caveats that apply to many rows:
 
 | # | Claim | Packet | Status |
 |---|---|---|---|
-| G1 | BASE $5,778 for 2026-27; weighted enrollment; subtraction | A2; A4; A55 | Q |
+| G1 | BASE $5,778 for 2026-27; weightings "on the basis of costs attributable to" needs and conditions; subtraction | A2; A4; A55 | Q |
 | G2 | Local option budget; local tax and state aid | B5; B7; B9 | Q |
-| G3 | Enacted after the block grants were held inadequate | C12; C15 | Q |
+| G3 | 2017 S.B. 19; K.S.A. 72-5131 through 72-5176 | B31; A29 | Q |
 | G4 | Expires July 1, 2027 | A29 | Q |
 
 ## How the formula works
@@ -130,7 +130,7 @@ Caveats that apply to many rows:
 | H22 | Supplemental state aid and equation | B7 | Q / D |
 | H23 | Use of the fund; transfers | B5 (i) | Q |
 | H24 | Excess cost; 92 percent; "subject to appropriation acts"; proration; $601,018,818 | A31; A33; A63 | Q |
-| H25 | $617.0 million; 65.3 percent, July 2026 | E5; D1 | Q. Owner decision 8. The November 2026 estimate is 64.7 percent (D1) and is not on the page |
+| H25 | $617,018,818; 65.3 percent, July 2026 | E5; E9; D1 | Q. Owner decision 8. The November 2026 estimate is 64.7 percent (D1) and is not on the page |
 | H26 | $528,018,516 schedule; equalization schedule | A31 | Q / D (the 80 percent items are summarized) |
 
 ## Where the money comes from
@@ -138,13 +138,15 @@ Caveats that apply to many rows:
 | # | Claim | Packet | Status |
 |---|---|---|---|
 | M1 | Article 6, section 6(b); adequacy and equity | B22; C9 | Q / D |
-| M2 | 61.4 and 44.7 percent, fiscal 2023; no local or federal share | B15 | Q (secondary) |
-| M3 | State aid table | B18; E5 | Q / D (rounded from thousands) |
-| M4 | $97.8 million below the approved amount | A55 | Q (estimate) |
+| M2 | 2023-24 revenue: total, state, local and federal amounts and shares | E6; E8 | Q / D. Amounts are NCES, written out from thousands. Shares are printed by USAFacts (secondary) and match the NCES amounts by arithmetic |
+| M2a | Property taxes within local revenue, 2022-23 | E7 | Q |
+| M2b | Federal money: not local foundation aid; subtracted in excess cost; $316,754,000 in relief funds | A2 (t); A31; E6 | Q / D |
+| M3 | Six areas of state aid; approved amounts, 2025-26 and 2026-27; $2,850,483,814 from the state general fund | B17; B18; E9; E10 | Q. "Most of the rest" from the statewide levy is D (M8) |
+| M4 | About $97,800,000 below the approved amount | A55 | Q (estimate; KLRD prints $97.8 million) |
 | M5 | 20 mills; two school years; state fund; distribution | B1; B3 | Q |
 | M6 | A mill; assessed value | E1 | D for the mill (a definition; no packet source states it). Q for assessed value |
 | M7 | $75,000 exemption; replacement transfer above $42,049 | B2; B3 | Q |
-| M8 | $929.2 million approved | D1 | Q |
+| M8 | $929,200,000 approved | D1 | Q (written out from thousands) |
 | M9 | 20 mills since 1998-99; two-year limit; proceeds kept by districts until 2014 | E2 | Q, from KSDE |
 | M10 | Four property taxes table | B1; B5; B7; B9-B12 | Q / D |
 | M11 | Galena and Burlington | C9 | Q |
@@ -190,7 +192,8 @@ Caveats that apply to many rows:
 
 ## In the packet but not on the page
 
-- **KSDE spending by source, 2024-25 (B16).** Dollars by state, federal and local source. Left off because the owner chose Shanker's share; KSDE's local figure is a residual.
+- **KSDE spending by source, 2024-25 (B16).** Left off: KSDE's local figure is a residual, and NCES reports revenue by source.
+- **Shanker's state share, 61.4 percent for fiscal 2023 (B15).** Replaced by the NCES shares so the page gives one set of figures. The profile is still linked in the facts box.
 - **S.B. 315 (2026) and its floor amendment (A44, A45).** The record does not show whether the amendment was adopted.
 - **Transportation density schedule (A11).** The statute defines density as square miles divided by transported students and gives the highest allowance to the lowest density figures. The page says only that the allowance depends on area and number of transported students.
 - **Petrella v. Brownback.** Left off by owner decision.
@@ -219,3 +222,13 @@ Port 4324, at 1,024, 1,280 and 375 pixels. All 26 pop-ups open, and each same-ye
 ## Shared change noted while drafting
 
 - The `atlas-kansas` entry is only in the main folder's uncommitted `launch.json`, so the preview tool could not start it from this worktree. The same command was run directly on port 4324.
+
+## Owner review (2026-12-20)
+
+| Note | Change |
+|---|---|
+| The headline text does not meet the Illinois standard | "At a glance" rewritten in the Illinois order: the law, its bill and code citation, why it is built that way, then each step. This replaces the earlier decision to lead with the year alone |
+| Money section incomplete; find local and federal shares | Added NCES amounts and shares for 2023-24, from the USAFacts page the owner found and the NCES report behind it. Added local and federal paragraphs. Added the state's retirement contributions, the sixth area of state aid, which the first draft omitted. This replaces the decision to use Shanker's state share |
+| Amounts in truncated millions | Budget figures are now whole dollars. The table compares two approved years, because the report prints the 2024-25 actual amounts only in thousands |
+
+**Shared change needed:** `design-mockups/src/extract.mjs` (lines 27 and 86) ends the draft J headline at the first period followed by a space, so "K.S.A." cuts it off. Split only before a capital letter.

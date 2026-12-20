@@ -4639,3 +4639,91 @@ Reading notes. HCAP text carries reporter page numbers; a pinpoint "at 770" is t
 **Fact:** PDF p. 69 — Special Education Aid row
 
 > Special Education Aid 600,877 727,156 611,184 737,690 617,019 733,000
+
+### E6. NCES, Revenues and Expenditures for Public Elementary and Secondary Education: FY 2024 (NCES 2026-008)
+
+- Type: federal agency report
+- Issuer: National Center for Education Statistics
+- Date: 2026
+- URL: https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf
+- Accessed: 2026-12-20
+- File: nces-2026008-fy24-npefs-first-look.txt
+- Note: Thousands of dollars. Table 1 columns: total, local, state, federal revenues; then expenditures. The owner pointed to the USAFacts page (E8), which uses this data. The PDF was read from the agency's file store; the URL above is the link on the NCES report page.
+
+**Fact:** PDF p. 11, table 1 — Kansas revenues: total, local, state, federal
+
+> Kansas 8,944,629 2,404,628 5,504,112 1,035,889 7,938,144 7,179,324 510,478 248,342
+
+**Fact:** PDF p. 28, table 10 — Kansas COVID-19 relief revenues: ESSER I, ESSER II, ARP ESSER
+
+> Kansas 60 21,952 316,754
+
+### E7. NCES, Digest of Education Statistics 2025, table 235.20 (school year 2022-23)
+
+- Type: federal agency table
+- Issuer: National Center for Education Statistics
+- Date: prepared March 2026
+- URL: https://nces.ed.gov/programs/digest/d25/tables/dt25_235.20.asp
+- Accessed: 2026-12-20
+- File: nces-digest-2025-table-235-20.txt
+- Note: Columns: total; federal amount, per pupil, percent; state amount, percent; local amount, percent; property taxes amount, percent; other public amount, percent; private amount, percent.
+
+**Fact:** Kansas row
+
+> Kansas 8,161,979 718,801 1,473 8.8 5,260,559 64.5 2,182,619 26.7 1,391,511 17.0 631,851 7.7 159,256 2.0
+
+### E8. USAFacts, How are public schools in Kansas funded?
+
+- Type: secondary
+- Issuer: USAFacts
+- Date: updated September 30, 2026
+- URL: https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/kansas/
+- Accessed: 2026-12-20
+- File: usafacts-kansas-school-funding-2026-09-30.txt
+
+**Fact:** Shares by source, 2023-24
+
+> In the 2023–2024 school year, the most recent year of available data, about 61.5% of Kansas public school funding came from state sources. Another 26.9% came through local programs, and the federal government provided the remaining 11.6%.
+
+### E9. Division of the Budget, FY 2027 Comparison Report: approved amounts in dollars
+
+- Type: agency document
+- Issuer: Kansas Division of the Budget
+- Date: 2026-07-30
+- URL: https://budget.kansas.gov/wp-content/uploads/FY2027_Comparison_Report-07.30.2026.pdf
+- Accessed: 2026-12-19
+- File: budget-fy2027-comparison-report-2026-07-30.txt
+- Note: Schedule 4.1 (all funds), pp. 142-145, and the state general fund schedule, pp. 150-151. The last figure in each row is the approved budget.
+
+**Fact:** p. 150 — Special education, state general fund, FY 2026
+
+> Special Education Aid 611,184,052 -- -- -- 611,184,052
+
+**Fact:** p. 151 — Special education, state general fund, FY 2027
+
+> Special Education Aid 661,629,375 -- (44,610,557) -- 617,018,818
+
+**Fact:** p. 151 — State foundation aid, state general fund, FY 2027
+
+> State Foundation Aid 2,850,483,814 -- -- -- 2,850,483,814
+
+**Fact:** p. 144 — Retirement contributions, school districts, FY 2026
+
+> KPERS-School--USDs 520,823,579 -- -- -- 520,823,579
+
+**Fact:** p. 145 — Retirement contributions, school districts, FY 2027
+
+> KPERS-School--USDs 521,217,895 -- -- -- 521,217,895
+
+### E10. KLRD, 2026 overview: retirement contributions
+
+- Type: legislative staff analysis
+- Issuer: Kansas Legislative Research Department
+- Date: 2026-12-18
+- URL: https://klrd.gov/2026/12/18/briefing-book-2027-overview-of-kansas-school-finance-system/
+- Accessed: 2026-12-19
+- File: klrd-overview-school-finance-2027.html.txt
+
+**Fact:** The state pays the employer share
+
+> The State pays the employer contributions to the Kansas Public Employees Retirement System (KPERS) for all KPERS-eligible school employees in Kansas.

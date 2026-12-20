@@ -109,7 +109,7 @@ timeline:
     source_url: "https://static.case.law/kan/282/html/0009-01.html"
   - year: 2006
     event: "Montoy v. State (Montoy IV): the court held that the 2005 and 2006 legislation substantially complied with its orders and dismissed the appeal."
-    detail: "In May 2006 the legislature enacted S.B. 549 (L. 2006, ch. 197), a three-year plan. It scheduled base amounts of $4,316, $4,374 and $4,433 and raised the at-risk weighting in steps to 0.456. The court put the total increase since January 2005 at an estimated $755.6 million ([Montoy IV, 282 Kan. at 16-18](https://static.case.law/kan/282/html/0009-01.html)).\n\nOn July 28, 2006 the court held that this legislation was in \"substantial compliance with our prior orders\" and dismissed the appeal. It did not decide whether the 2006 act was constitutional. It wrote that a challenge to S.B. 549 \"must wait for another day\" and would have to begin as a new case in district court ([282 Kan. at 18-19, 24-27](https://static.case.law/kan/282/html/0009-01.html))."
+    detail: "In May 2006 the legislature enacted S.B. 549 (L. 2006, ch. 197), a three-year plan. It scheduled base amounts of $4,316, $4,374 and $4,433 and raised the at-risk weighting in steps to 0.456. The court put the total increase since January 2005 at an estimated $755,600,000 ([Montoy IV, 282 Kan. at 16-18](https://static.case.law/kan/282/html/0009-01.html)).\n\nOn July 28, 2006 the court held that this legislation was in \"substantial compliance with our prior orders\" and dismissed the appeal. It did not decide whether the 2006 act was constitutional. It wrote that a challenge to S.B. 549 \"must wait for another day\" and would have to begin as a new case in district court ([282 Kan. at 18-19, 24-27](https://static.case.law/kan/282/html/0009-01.html))."
     source_url: "https://static.case.law/kan/282/html/0009-01.html"
   - year: "2009 to 2012"
     event: "The legislature reduced the base amount per pupil, stopped capital outlay state aid and paid only part of the state aid owed for local option budgets."
@@ -385,6 +385,15 @@ sources:
   - title: "KLRD, Overview of Excess Cost and Special Education Reimbursements, May 6, 2025 (legislative staff analysis)"
     url: "https://www.kslegislature.gov/li/b2025_26/committees/testimony/pdf/?apn=b2025_26/year2/other_committees/ctte_tf_edu_fund_task_force_1/testimony/published/ctte_tf_edu_fund_task_force_1_20250506_18_testimony.html"
     accessed: 2026-12-19
+  - title: "NCES, Revenues and Expenditures for Public Elementary and Secondary Education: School Year 2023-24 (Fiscal Year 2024), NCES 2026-008 (federal agency; primary)"
+    url: "https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf"
+    accessed: 2026-12-20
+  - title: "NCES, Digest of Education Statistics 2025, table 235.20, revenues by source and state, 2022-23 (federal agency; primary)"
+    url: "https://nces.ed.gov/programs/digest/d25/tables/dt25_235.20.asp"
+    accessed: 2026-12-20
+  - title: "USAFacts, How are public schools in Kansas funded?, updated September 30, 2026 (secondary)"
+    url: "https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/kansas/"
+    accessed: 2026-12-20
   - title: "School Finance Indicators Database, Kansas profile, 2022-23 data (secondary)"
     url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_ks.pdf"
     accessed: 2026-12-19
@@ -404,7 +413,7 @@ open_questions:
 
 ## At a glance
 
-Kansas funds its public schools mainly through the Kansas School Equity and Enhancement Act, enacted in 2017. The act is codified at K.S.A. 72-5131 through 72-5176. It multiplies a base amount per student, $5,778 for 2026-27, by each district's enrollment, which is first increased by weightings for student needs and district characteristics. The state pays that amount after subtracting certain money the district already receives. Each district also adopts a local option budget, paid for by a local property tax and, in districts with less property wealth, by additional state aid. The legislature enacted the formula after the Kansas Supreme Court held that the block grants then in effect did not meet the state constitution's adequacy requirement. The act expires on July 1, 2027.
+Kansas funds its public schools mainly through the Kansas School Equity and Enhancement Act, enacted in 2017 by Senate Bill 19 and codified at K.S.A. 72-5131 through 72-5176. The formula gives every district the same base amount per student, $5,778 for 2026-27. It then adds "weightings," which raise a district's enrollment count "on the basis of costs attributable to" particular needs and conditions, such as services for at-risk students, bilingual programs and small size. The base amount multiplied by the weighted enrollment is the district's total. The state subtracts certain money the district already receives and pays the rest. Each district also adopts a local option budget, paid for by a local property tax and, in districts with less property wealth, by additional state aid. The act expires on July 1, 2027.
 
 ## How the formula works
 
@@ -531,7 +540,7 @@ Kansas pays for special education through a separate appropriation based on **ex
 
 Under K.S.A. 72-3422, the State Board calculates total statewide excess cost and multiplies it by 92 percent. "Subject to appropriation acts," the result is the amount of state aid ([72-3422(b)](https://www.ksrevisor.gov/statutes/chapters/ch72/072_034_0022.html)). If the appropriation is smaller, the State Board divides it proportionally among the districts ([72-3423(a)](https://www.ksrevisor.gov/statutes/chapters/ch72/072_034_0023.html)). Since fiscal year 2025 the statute has also required an appropriation of at least $601,018,818 ([72-3422(d)](https://www.ksrevisor.gov/statutes/chapters/ch72/072_034_0022.html)).
 
-For fiscal year 2027 (the 2026-27 school year) the legislature approved $617.0 million, which the Division of the Budget stated in July 2026 would cover 65.3 percent of excess costs ([FY 2027 Comparison Report, p. 13](https://budget.kansas.gov/wp-content/uploads/FY2027_Comparison_Report-07.30.2026.pdf)).
+For fiscal year 2027 (the 2026-27 school year) the legislature approved $617,018,818, which the Division of the Budget stated in July 2026 would cover 65.3 percent of excess costs ([FY 2027 Comparison Report, p. 13](https://budget.kansas.gov/wp-content/uploads/FY2027_Comparison_Report-07.30.2026.pdf)).
 
 The State Board distributes $528,018,516 under a schedule in the statute, which reimburses 80 percent of certain travel, transportation and related costs and divides the rest in proportion to each district's special education teachers. It distributes any amount above that under an equalization schedule that considers each district's own excess cost ([72-3422(c), (e)](https://www.ksrevisor.gov/statutes/chapters/ch72/072_034_0022.html)).
 
@@ -539,19 +548,35 @@ The State Board distributes $528,018,516 under a schedule in the statute, which 
 
 The Kansas Constitution directs the legislature to "make suitable provision for finance of the educational interests of the state" ([art. 6, § 6(b)](https://www.ksrevisor.gov/kanconst/093_006_0006.html)). The Kansas Supreme Court has held that this provision has at least two components. Adequacy concerns whether the finance system is designed and funded so that students can meet set educational standards. Equity concerns whether districts have reasonably equal access to similar educational opportunity through similar tax effort ([Gannon I, 298 Kan. at 1163, 1170, 1175](https://static.case.law/kan/298/html/1107-01.html)).
 
-**State share.** State sources provided 61.4 percent of Kansas school revenue in fiscal year 2023, compared with 44.7 percent nationally ([School Finance Indicators Database, Kansas profile](https://schoolfinancedata.org/sites/default/files/data/profiles26_ks.pdf), secondary source). The profile does not report local or federal shares.
+**Shares by source.** Kansas public schools received $8,944,629,000 in the 2023-24 school year, according to the National Center for Education Statistics (NCES). The state provided the largest share, 61.5 percent. Local sources provided 26.9 percent, and the federal government provided 11.6 percent.
 
-**State appropriations.** The table shows the main kinds of state aid, in millions of dollars. State foundation aid includes the proceeds of the statewide property tax.
-
-| State aid | 2024-25, actual | 2026-27, approved |
+| Source, 2023-24 | Amount | Share |
 |---|---|---|
-| State foundation aid | $3,667.0 | $3,917.4 |
-| Special education state aid (state general fund) | $600.9 | $617.0 |
-| Supplemental state aid (local option budgets) | $583.0 | $613.0 |
-| Capital improvement state aid (bonds) | $188.1 | $195.0 |
-| Capital outlay state aid | $103.1 | $112.0 |
+| State | $5,504,112,000 | 61.5% |
+| Local | $2,404,628,000 | 26.9% |
+| Federal | $1,035,889,000 | 11.6% |
+| **Total** | **$8,944,629,000** | |
 
-Source: [Division of the Budget, FY 2027 Comparison Report, July 30, 2026, p. 69](https://budget.kansas.gov/wp-content/uploads/FY2027_Comparison_Report-07.30.2026.pdf), rounded from thousands. Of the $3,917.4 million approved for state foundation aid in 2026-27, $2,850.5 million is from the state general fund. The Division of the Budget and KLRD estimated in November 2026 that state foundation aid for the year would be $97.8 million below the approved amount ([Fall 2026 estimates, p. 2](https://www.kslegislature.gov/li/b2025_26/committees/testimony/pdf/?apn=b2025_26/year2/other_committees/ctte_tf_edu_fund_task_force_1/testimony/published/ctte_tf_edu_fund_task_force_1_20261117_02_testimony.html)).
+Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes them in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/kansas/), a secondary source that uses NCES data.
+
+**State money.** The legislature appropriates state aid each year. The Kansas Legislative Research Department groups it into six areas ([KLRD, 2026 overview](https://klrd.gov/2026/12/18/briefing-book-2027-overview-of-kansas-school-finance-system/)). The table shows the amount the legislature approved for each.
+
+| State aid | 2025-26 | 2026-27 |
+|---|---|---|
+| State foundation aid, the main formula | $3,798,942,468 | $3,917,447,814 |
+| Special education state aid | $611,184,052 | $617,018,818 |
+| Supplemental state aid, for local option budgets | $595,000,000 | $613,000,000 |
+| Employer contributions to the school employees' retirement system | $520,823,579 | $521,217,895 |
+| Capital improvement state aid, for bonds | $195,000,000 | $195,000,000 |
+| Capital outlay state aid, for buildings and equipment | $109,000,000 | $112,000,000 |
+
+Source: [Division of the Budget, FY 2027 Comparison Report, July 30, 2026, pp. 142-151](https://budget.kansas.gov/wp-content/uploads/FY2027_Comparison_Report-07.30.2026.pdf). The retirement row covers school districts only. The special education row excludes federal money.
+
+State foundation aid comes from more than one state fund. For 2026-27, $2,850,483,814 of it is from the state general fund. Most of the rest is from the statewide property tax described below. In November 2026 the Division of the Budget and KLRD estimated that state foundation aid for the year would be about $97,800,000 less than the amount approved ([Fall 2026 estimates, p. 2](https://www.kslegislature.gov/li/b2025_26/committees/testimony/pdf/?apn=b2025_26/year2/other_committees/ctte_tf_edu_fund_task_force_1/testimony/published/ctte_tf_edu_fund_task_force_1_20261117_02_testimony.html)).
+
+**Local money.** Local money comes mainly from property taxes. In 2022-23, the latest year for which NCES publishes the detail, property taxes provided $1,391,511,000 of the $2,182,619,000 that Kansas schools received from local sources ([NCES, Digest of Education Statistics, table 235.20](https://nces.ed.gov/programs/digest/d25/tables/dt25_235.20.asp)). The property taxes that districts levy are described below.
+
+**Federal money.** Federal money is mostly separate from the state formula. It is not one of the items subtracted as local foundation aid ([72-5132(t)](https://www.ksrevisor.gov/statutes/chapters/ch72/072_051_0032.html)). The exception is federal special education money, which is subtracted when the state calculates the excess cost of special education ([72-3422(b)](https://www.ksrevisor.gov/statutes/chapters/ch72/072_034_0022.html)). The 2023-24 federal total included $316,754,000 from the COVID-19 school relief fund created by the American Rescue Plan Act of 2021 ([NCES, table 10](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)).
 
 <aside class="callout" aria-labelledby="levy-h">
 <h3 id="levy-h">The statewide 20-mill property tax</h3>
@@ -560,7 +585,7 @@ Source: [Division of the Budget, FY 2027 Comparison Report, July 30, 2026, p. 69
 
 <p><strong>Where it goes.</strong> Districts send the proceeds to the state treasurer for the state school district finance fund (<a href="https://www.ksrevisor.gov/statutes/chapters/ch72/072_051_0042.html">72-5142(c)</a>). The state distributes the fund to districts as part of state foundation aid (<a href="https://www.ksrevisor.gov/statutes/chapters/ch72/072_051_0033.html">72-5133(c)</a>). What a district receives depends on the formula and not on how much the tax raises in that district. Until 2014 districts kept the proceeds, which were subtracted from their aid (<a href="https://www.ksde.gov/docs/default-source/sf/school-finance-historyeab4d8a2-28dd-4020-b797-00ba7d1def5c.pdf?sfvrsn=5d987fa3_2">KSDE, school finance history, p. 11</a>).</p>
 
-<p><strong>The amount.</strong> The approved figure for 2026-27 is $929.2 million (<a href="https://www.kslegislature.gov/li/b2025_26/committees/testimony/pdf/?apn=b2025_26/year2/other_committees/ctte_tf_edu_fund_task_force_1/testimony/published/ctte_tf_edu_fund_task_force_1_20261117_02_testimony.html">Fall 2026 estimates, p. 5</a>). When the exemption was raised to $75,000 in 2024, the legislature required a transfer from the state general fund to replace the revenue lost by raising it above $42,049 (<a href="https://www.ksrevisor.gov/statutes/chapters/ch72/072_051_0033a.html">72-5133a</a>).</p>
+<p><strong>The amount.</strong> The approved figure for 2026-27 is $929,200,000 (<a href="https://www.kslegislature.gov/li/b2025_26/committees/testimony/pdf/?apn=b2025_26/year2/other_committees/ctte_tf_edu_fund_task_force_1/testimony/published/ctte_tf_edu_fund_task_force_1_20261117_02_testimony.html">Fall 2026 estimates, p. 5</a>). When the exemption was raised to $75,000 in 2024, the legislature required a transfer from the state general fund to replace the revenue lost by raising it above $42,049 (<a href="https://www.ksrevisor.gov/statutes/chapters/ch72/072_051_0033a.html">72-5133a</a>).</p>
 
 <p><strong>Renewal.</strong> The rate has been 20 mills since 1998-99. The legislature has renewed it every two years, because the Kansas Constitution generally limits a state property tax to two years at a time (<a href="https://www.ksde.gov/docs/default-source/sf/school-finance-historyeab4d8a2-28dd-4020-b797-00ba7d1def5c.pdf?sfvrsn=5d987fa3_2">KSDE, school finance history, p. 11</a>).</p>
 </aside>
