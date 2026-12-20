@@ -1,17 +1,24 @@
 // Editorial checks that run before every build. Fails the build on any error.
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 
-const DIR = 'src/content/states';
-const SECTIONS = [
-  'At a glance', 'How the formula works', 'Where the money comes from',
+// Countries may have several allocation mechanisms, so their second heading differs.
+const COLLECTIONS = [
+  { dir: 'src/content/states', method: 'How the formula works' },
+  { dir: 'src/content/countries', method: 'How the money is allocated' },
+];
+const sectionsFor = (method) => [
+  'At a glance', method, 'Where the money comes from',
   'Reform history', 'Key cases', 'What to watch',
   // "Sources" is generated from front matter by the page template.
 ];
 let errors = 0;
 const fail = (f, msg) => { console.error(`✗ ${f}: ${msg}`); errors++; };
 
-for (const f of readdirSync(DIR).filter((n) => n.endsWith('.md'))) {
-  const text = readFileSync(`${DIR}/${f}`, 'utf8');
+const files = COLLECTIONS.filter((c) => existsSync(c.dir)).flatMap((c) =>
+  readdirSync(c.dir).filter((n) => n.endsWith('.md')).map((n) => ({ f: `${c.dir}/${n}`, SECTIONS: sectionsFor(c.method) })));
+
+for (const { f, SECTIONS } of files) {
+  const text = readFileSync(f, 'utf8');
   const m = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!m) { fail(f, 'missing front matter'); continue; }
   const [, fm, body] = m;

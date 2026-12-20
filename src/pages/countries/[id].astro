@@ -1,0 +1,117 @@
+---
+import Base from '../../layouts/Base.astro';
+import Timeline from '../../components/Timeline.astro';
+import CaseList from '../../components/CaseList.astro';
+import { visibleCountries, fmtDate, href } from '../../lib';
+
+export async function getStaticPaths() {
+  const countries = await visibleCountries();
+  return countries.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const stale = Date.now() - d.as_of.getTime() > 365 * 24 * 3600 * 1000;
+const iso = d.as_of.toISOString().slice(0, 10);
+
+// Split the rendered Markdown body into its h2 sections, so the template can place
+// generated pieces (timeline, courthouse) inside "Reform history" and "Key cases".
+const html = entry.rendered?.html ?? '';
+const sections = html.split(/(?=<h2 id=")/).filter((s) => s.trim()).map((s) => ({
+  id: s.match(/^<h2 id="([^"]+)"/)?.[1] ?? '',
+  text: (s.match(/^<h2[^>]*>([\s\S]*?)<\/h2>/)?.[1] ?? '').replace(/<[^>]+>/g, ''),
+  // Wide tables scroll inside their own box on narrow screens.
+  html: s.replace(/<table>/g, '<div class="table-scroll" role="region" aria-label="Table" tabindex="0"><table>').replace(/<\/table>/g, '</table></div>'),
+}));
+const caseId = (c: { year: number; name: string }) => `case-${c.year}-${c.name.toLowerCase().replace(/[^a-z]+/g, '-').slice(0, 24)}`;
+const caseIdByYear = new Map(d.key_cases.map((c) => [c.year, caseId(c)]));
+const toc = [...sections.filter((s) => s.id).map((s) => ({ slug: s.id, text: s.text })), { slug: 'sources', text: 'Sources' }];
+const isSecondary = (t: string) => /secondary/i.test(t);
+---
+<Base title={d.country} description={`How ${d.country} funds its public schools by law.`}>
+  <header class="state-hero">
+    <div class="wrap">
+      <p class="crumb"><a href={href('/')}>Home</a></p>
+      <h1>{d.country}</h1>
+      <p class="state-hero__meta">
+        Content as of <time datetime={iso}>{fmtDate(d.as_of)}</time>
+        {d.reviewed_by && <> · Reviewed by {d.reviewed_by}</>}
+      </p>
+    </div>
+  </header>
+
+  <div class="toc-bar">
+    <div class="wrap">
+      <details class="toc">
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ol>{toc.map((t) => <li><a href={`#${t.slug}`}>{t.text}</a></li>)}</ol>
+        </nav>
+      </details>
+    </div>
+  </div>
+
+  <div class="wrap state-layout">
+    <article class="state">
+      {d.status !== 'published' && (
+        <div class="notice notice--warning" role="note">
+          <p><strong>Draft for review.</strong> Status: {d.status}. This page has not been reviewed for publication.</p>
+        </div>
+      )}
+      {stale && (
+        <div class="notice notice--warning" role="note">
+          <p><strong>This page may be out of date.</strong> It was last verified more than 12 months ago. Check the primary sources.</p>
+        </div>
+      )}
+
+      <dl class="facts">
+        {d.formula_type && <div><dt>Funding method</dt><dd>{d.formula_type}</dd></div>}
+        {d.enacting_statute.name && (
+          <div><dt>Main statute</dt><dd>
+            {d.enacting_statute.url ? <a href={d.enacting_statute.url}>{d.enacting_statute.name}</a> : d.enacting_statute.name}
+            {d.enacting_statute.citation && <span class="facts__sub">{d.enacting_statute.citation}</span>}
+          </dd></div>
+        )}
+        {d.current_code_citation && <div><dt>Current code</dt><dd>{d.current_code_citation}</dd></div>}
+      </dl>
+
+      <div class="prose">
+        {sections.map((s) => (
+          <>
+            <Fragment set:html={s.html} />
+            {s.id === 'reform-history' && d.timeline.length > 0 && <Timeline events={d.timeline} caseIdByYear={caseIdByYear} />}
+            {s.id === 'key-cases' && d.key_cases.length > 0 && <CaseList cases={d.key_cases} idOf={caseId} />}
+          </>
+        ))}
+      </div>
+
+      <section aria-labelledby="sources">
+        <h2 id="sources">Sources</h2>
+        <p class="sources__intro">Primary sources (statutes, public acts, court opinions, agency documents) come first; secondary sources are labeled.</p>
+        {d.sources.length === 0 ? <p>No sources recorded yet.</p> : (
+          <ol class="sources">
+            {d.sources.map((s) => (
+              <li><a href={s.url}>{s.title}</a> {isSecondary(s.title) && <span class="tag tag--muted">secondary</span>}<span class="sources__date">Accessed {fmtDate(s.accessed)}</span></li>
+            ))}
+          </ol>
+        )}
+      </section>
+
+      {import.meta.env.DEV && d.open_questions.length > 0 && (
+        <section class="notice notice--review" aria-labelledby="oq-h">
+          <h2 id="oq-h">Open questions <span class="tag">local review only</span></h2>
+          <ul>{d.open_questions.map((q) => <li>{q}</li>)}</ul>
+        </section>
+      )}
+    </article>
+  </div>
+  <script>
+    // Close the "On this page" dropdown after a jump.
+    document.querySelectorAll('.toc a').forEach((a) =>
+      a.addEventListener('click', () => a.closest('details')?.removeAttribute('open')));
+    // Move keyboard focus into a pop-up when it opens (the browser returns it on close).
+    document.querySelectorAll<HTMLElement>('[popover]').forEach((p) =>
+      p.addEventListener('toggle', (e) => {
+        if ((e as ToggleEvent).newState === 'open') p.querySelector<HTMLElement>('.pop__close')?.focus();
+      }));
+  </script>
+</Base>

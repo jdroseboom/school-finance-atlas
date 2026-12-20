@@ -7,6 +7,13 @@ export async function visibleStates() {
   return list.sort((a, b) => a.data.state.localeCompare(b.data.state));
 }
 
+/** Same rule for country pages. */
+export async function visibleCountries() {
+  const all = await getCollection('countries');
+  const list = import.meta.env.DEV ? all : all.filter((c) => c.data.status === 'published');
+  return list.sort((a, b) => a.data.country.localeCompare(b.data.country));
+}
+
 export const fmtDate = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
