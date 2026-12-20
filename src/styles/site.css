@@ -274,3 +274,12 @@ tbody th { font-weight: 700; }
 .callout { margin-block: var(--space-m); padding: var(--space-m); background: var(--gold-100); border-radius: var(--radius); border-top: 6px solid var(--gold-400); font-size: var(--step--1); }
 .callout > * + * { margin-top: var(--space-xs); }
 .prose .callout h3 { margin-top: 0; font-size: var(--step-1); }
+
+/* Country maps: France */
+.frmap { width: 100%; max-width: 24rem; justify-self: end; }
+.frmap svg { display: block; width: 100%; height: auto; }
+.frmap .rg { fill: var(--gold-400); stroke: var(--green-800); stroke-width: 1.5; stroke-linejoin: round; }
+.frmap .inset { fill: none; stroke: #c6dccf; stroke-opacity: .5; stroke-width: 1; }
+.frmap figcaption { margin-top: var(--space-2xs); font-size: var(--step--1); color: #c6dccf; }
+.frmap figcaption a { color: inherit; }
+@media print { .frmap { display: none; } }

@@ -36,6 +36,10 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 .usmap text { fill: #fff; font-family: var(--font-sans); font-weight: 700; }
 .usmap figcaption { color: var(--ink-muted); font-size: var(--step--1); }
 .usmap a.st.current path { fill: var(--gold); }
+.frmap { justify-self: start; }
+.frmap .rg { fill: var(--navy); stroke: var(--paper); }
+.frmap .inset { stroke: var(--ink-muted); }
+.frmap figcaption { color: var(--ink-muted); }
 
 .v-toc { padding-block: var(--space-l); border-top: 1px solid var(--ink); }
 .v-toc h2, .v-how h2 { grid-column: 1 / 4; font-size: var(--step-2); }

@@ -9,6 +9,7 @@ const il = body(path.join(here, 'il.raw.html'));
 const cut = (h, a, b) => { const i = h.indexOf(a); const j = b ? h.indexOf(b, i) : h.length; return h.slice(i, j); };
 
 export const links = (h, pages = []) => pages.reduce((a, st) => a.replaceAll(`/school-finance-atlas/states/${st}/`, `${st}.html`), h)
+  .replace(/\/school-finance-atlas\/countries\/([a-z-]+)\//g, '$1.html')
   .replaceAll('/school-finance-atlas/states/illinois/', 'illinois.html')
   .replace(/\/school-finance-atlas\/states\/[a-z-]+\//g, '#draft')
   .replaceAll('/school-finance-atlas/#', 'index.html#')
@@ -71,18 +72,19 @@ const strip = (s) => s.replace(/<span class="visually-hidden">.*?<\/span>/g, '')
 export const timeline = [...ilRest.matchAll(/<li class="tl__item[^"]*"><span class="tl__year">(.*?)<\/span>(?:<p class="tl__event">([\s\S]*?)<\/p>|<button type="button" class="tl__btn" popovertarget="([^"]+)">([\s\S]*?)<\/button>)/g)]
   .map(([, year, p, pop, btn]) => ({ year, text: strip(p || btn), pop: pop || null }));
 
-// Any state page snapshot (src/<abbr>.raw.html), for drafts that render more than Illinois.
-export function statePage(file) {
+// Any page snapshot (src/<abbr>.raw.html), for drafts that render more than Illinois.
+// Country pages have their own second heading and their own map.
+export function statePage(file, { method = 'how-the-formula-works', map = '<figure class="usmap usmap--compact"' } = {}) {
   const h = body(path.join(here, file));
   const rest = cut(h, '<div class="toc-bar"', '</main>');
   const facts = cut(h, '<dl class="facts">', '</dl>') + '</dl>';
-  const g = (cut(h, '<h2 id="at-a-glance">', '<h2 id="how-the-formula-works">').match(/<p>([\s\S]*?)<\/p>/) || [])[1];
+  const g = (cut(h, '<h2 id="at-a-glance">', `<h2 id="${method}">`).match(/<p>([\s\S]*?)<\/p>/) || [])[1];
   const t = h.match(/<time datetime="([\d-]+)">([^<]+)<\/time>/);
   return {
     rest, facts,
     factList: [...facts.matchAll(/<div><dt>(.*?)<\/dt><dd>(.*?)<\/dd><\/div>/g)].map(([, dt, dd]) => ({ dt, dd })),
     first: g.split('. ')[0] + '.',
-    smallMap: cut(h, '<figure class="usmap usmap--compact"', '</figure>') + '</figure>',
-    asOf: asOfOf(h), date: t[2],
+    smallMap: cut(h, map, '</figure>') + '</figure>',
+    asOf: asOfOf(h), date: t[2], status: (h.match(/Status: ([a-z-]+)\./) || [])[1],
   };
 }

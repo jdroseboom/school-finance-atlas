@@ -1,0 +1,10 @@
+---
+import { mainlandPaths, insets, VIEWBOX } from '../frmap';
+---
+<figure class="frmap">
+  <svg viewBox={VIEWBOX} role="img" aria-label="Map of France and its 18 régions: 13 in mainland France, counting Corse, and 5 overseas, shown in boxes: Guadeloupe, Martinique, Guyane, La Réunion and Mayotte.">
+    {mainlandPaths.map((r) => <path class="rg" d={r.d} />)}
+    {insets.map((r) => <><rect class="inset" x={r.x} y={r.y} width={r.size} height={r.size} /><path class="rg" d={r.d} /></>)}
+  </svg>
+  <figcaption>The 18 <i lang="fr">régions</i>. Overseas <i lang="fr">régions</i>, in boxes, are not to scale. Boundaries: <a href="https://www.data.gouv.fr/datasets/contours-administratifs">IGN and OpenStreetMap contributors, data.gouv.fr</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>.</figcaption>
+</figure>

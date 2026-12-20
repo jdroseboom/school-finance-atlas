@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Timeline from '../../components/Timeline.astro';
 import CaseList from '../../components/CaseList.astro';
+import FranceMap from '../../components/FranceMap.astro';
 import { visibleCountries, fmtDate, href } from '../../lib';
 
 export async function getStaticPaths() {
@@ -29,13 +30,16 @@ const isSecondary = (t: string) => /secondary/i.test(t);
 ---
 <Base title={d.country} description={`How ${d.country} funds its public schools by law.`}>
   <header class="state-hero">
-    <div class="wrap">
-      <p class="crumb"><a href={href('/')}>Home</a></p>
-      <h1>{d.country}</h1>
-      <p class="state-hero__meta">
-        Content as of <time datetime={iso}>{fmtDate(d.as_of)}</time>
-        {d.reviewed_by && <> · Reviewed by {d.reviewed_by}</>}
-      </p>
+    <div class:list={["wrap", { "state-hero__grid": entry.id === 'france' }]}>
+      <div>
+        <p class="crumb"><a href={href('/')}>Home</a></p>
+        <h1>{d.country}</h1>
+        <p class="state-hero__meta">
+          Content as of <time datetime={iso}>{fmtDate(d.as_of)}</time>
+          {d.reviewed_by && <> · Reviewed by {d.reviewed_by}</>}
+        </p>
+      </div>
+      {entry.id === 'france' && <FranceMap />}
     </div>
   </header>
 

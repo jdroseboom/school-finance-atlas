@@ -5,18 +5,19 @@ import * as X from './src/extract.mjs';
 
 const here = path.dirname(new URL(import.meta.url).pathname);
 const S = X.states;
-const citeFor = (name, slug, date) => `School Finance Atlas, “${name},” content as of ${date}, jdroseboom.github.io&#47;school-finance-atlas&#47;states&#47;${slug}&#47;.`;
+const citeFor = (name, slug, date, kind = 'states') => `School Finance Atlas, “${name},” content as of ${date}, jdroseboom.github.io&#47;school-finance-atlas&#47;${kind}&#47;${slug}&#47;.`;
 const cite = citeFor('Illinois', 'illinois', X.asOf.replace(/<[^>]+>/g, '').replace('Content as of ', ''));
 const WA = X.statePage('wa.raw.html');
 const NJ = X.statePage('nj.raw.html');
 const FL = X.statePage('fl.raw.html');
 const TX = X.statePage('tx.raw.html');
 const CA = X.statePage('ca.raw.html');
-const jArticle = (name, P, rest) => `
+const FR = X.statePage('fr.raw.html', { method: 'how-the-money-is-allocated', map: '<figure class="frmap"' });
+const jArticle = (name, P, rest, kind = 'states') => `
 <header class="v-head"><a class="v-brand" href="index.html" rel="home">School Finance Atlas</a>${X.nav}</header>
 <main id="main" tabindex="-1">
 <header class="v-grid v-art">
-  <p class="v-kicker"><a href="index.html#states">State guides</a> / ${name}</p>
+  <p class="v-kicker"><a href="index.html#${kind}">${kind === 'states' ? 'State' : 'Country'} guides</a> / ${name}</p>
   <h1>${name}</h1>
   <p class="v-art__sub">${P.first}</p>
   <aside class="v-meta" aria-label="About this page">
@@ -24,7 +25,7 @@ const jArticle = (name, P, rest) => `
     <dl>${P.factList.map((f) => `<div><dt>${f.dt}</dt><dd>${f.dd}</dd></div>`).join('')}</dl>
   </aside>
   <div class="v-art__map">${P.smallMap}</div>
-  <div class="v-cite"><p class="v-cite__h">Cite this page</p><p class="v-cite__text">${citeFor(name, name.toLowerCase(), P.date)}</p></div>
+  <div class="v-cite"><p class="v-cite__h">Cite this page</p><p class="v-cite__text">${citeFor(name, name.toLowerCase(), P.date, kind)}</p></div>
 </header>
 ${rest}
 </main>`;
@@ -75,6 +76,7 @@ const V = {
       florida: { title: 'Florida', inner: () => jArticle('Florida', FL, FL.rest) },
       texas: { title: 'Texas', inner: () => jArticle('Texas', TX, TX.rest) },
       california: { title: 'California', inner: () => jArticle('California', CA, CA.rest) },
+      france: { title: 'France', inner: () => jArticle('France', FR, FR.rest, 'countries') },
     },
     fonts: 'family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400',
     home: () => `
@@ -89,6 +91,10 @@ const V = {
 <section id="states" class="v-grid v-toc" aria-labelledby="states-h">
   <h2 id="states-h">State guides</h2>
   <ol>${S.map((s) => `<li><a href="${s.href}"><span class="v-toc__ab">${X.abbr[s.name]}</span><span class="v-toc__name">${s.name}</span><span class="v-toc__type">${s.type || 'Formula type not yet recorded'}</span><span class="v-toc__status">${s.status}</span></a></li>`).join('')}</ol>
+</section>
+<section id="countries" class="v-grid v-toc" aria-labelledby="countries-h">
+  <h2 id="countries-h">Country guides</h2>
+  <ol><li><a href="france.html"><span class="v-toc__ab">FR</span><span class="v-toc__name">France</span><span class="v-toc__type">${FR.factList[0].dd}</span><span class="v-toc__status">${FR.status}</span></a></li></ol>
 </section>
 ${X.howSec('v-grid v-how--swiss')}
 </main>`,
