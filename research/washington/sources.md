@@ -1049,3 +1049,31 @@ C7. McCleary compliance. The Supreme Court's June 7, 2018 order (5.6) says the S
 
 C8. Local levies and basic education. Seattle School District (5.1) held special excess levies cannot fund basic education; RCW 28A.150.276 (3.3) limits local revenue to enrichment; OSPI (6.1) says the court did not require a levy cap and that the cap was a policy choice. These are consistent, but the cap and the court holding are separate things; do not attribute the cap to the court.
 
+
+---
+
+## Added 2026-12-20: revenue shares (NCES)
+
+### NCES, Revenues and Expenditures for Public Elementary and Secondary Education: FY 2024 (NCES 2026-008)
+
+- Type: federal agency report (primary); provisional data
+- URL: https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf
+- Accessed: 2026-12-20
+- Note: Thousands of dollars. Table 1 columns: total, local, state, federal revenues; then expenditures. Small digits after a figure are footnote marks.
+
+**Fact:** PDF p. 12, table 1 — Washington revenues and expenditures
+
+> Washington 24,000,705 6,228,861 15,758,048 2,013,796 23,587,137 8 20,386,141 8 2,376,574 824,423
+
+**Fact:** PDF p. 18, table 4 — Washington students; current spending per student
+
+> Washington 1,093,745 18,639
+
+**Fact:** PDF pp. 13-14, table 2 — Total revenue per student, FY 2024: Washington $21,944; United States $21,065
+
+### USAFacts, How are public schools in Washington funded? (secondary)
+
+- URL: https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/washington-state/
+- Accessed: 2026-12-20
+
+**Fact:** Shares, 2023-24: state 65.7 percent, local 26.0 percent, federal 8.4 percent

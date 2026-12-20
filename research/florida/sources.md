@@ -1895,3 +1895,31 @@ Program cost factors (document p. 15):
 - C3 (enacted base student allocation): $5,457.60 (9.1, 9.2). C5 (discretionary millage): 0.748 mill enacted (9.1, 9.2).
 - "Scholarship Funding Allocation": in the as-introduced Senate workpapers only. The final calculation (9.2) has no such line; scholarship students stay in the base FEFP count (535,091.33 weighted FTE) and the State-Funded Discretionary Supplement is funded at 1,000,785,453.
 - fldoe.org: not used. A search result showed an extract of the Department's Second Calculation (July 16, 2026) from a host that the project treats as blocked; it was not fetched, and nothing on the page relies on it.
+
+---
+
+## Added 2026-12-20: revenue shares (NCES)
+
+### NCES, Revenues and Expenditures for Public Elementary and Secondary Education: FY 2024 (NCES 2026-008)
+
+- Type: federal agency report (primary); provisional data
+- URL: https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf
+- Accessed: 2026-12-20
+- Note: Thousands of dollars. Table 1 columns: total, local, state, federal revenues; then expenditures. Small digits after a figure are footnote marks.
+
+**Fact:** PDF p. 11, table 1 — Florida revenues and expenditures
+
+> Florida 47,832,386 24,493,313 16,459,364 6,879,709 46,810,336 39,411,002 5,655,348 1,743,986
+
+**Fact:** PDF p. 17, table 4 — Florida students; current spending per student
+
+> Florida 2,872,335 13,721
+
+**Fact:** PDF pp. 13-14, table 2 — Total revenue per student, FY 2024: Florida $16,653; United States $21,065
+
+### USAFacts, How are public schools in Florida funded? (secondary)
+
+- URL: https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/florida/
+- Accessed: 2026-12-20
+
+**Fact:** Shares, 2023-24: state 34.4 percent, local 51.2 percent, federal 14.4 percent

@@ -244,6 +244,12 @@ sources:
   - title: "Albert Shanker Institute, School Finance Indicators Database, New Jersey profile 2022-23 (secondary)"
     url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_nj.pdf"
     accessed: 2026-12-18
+  - title: "NCES, Revenues and Expenditures for Public Elementary and Secondary Education: School Year 2023-24 (Fiscal Year 2024), NCES 2026-008 (federal agency; primary)"
+    url: "https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf"
+    accessed: 2026-12-20
+  - title: "USAFacts, How are public schools in New Jersey funded? (secondary)"
+    url: "https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/new-jersey/"
+    accessed: 2026-12-20
 open_questions: []
 ---
 
@@ -341,7 +347,35 @@ District factor groups are categories the State uses to group districts. In the 
 
 The New Jersey Constitution states: "The Legislature shall provide for the maintenance and support of a thorough and efficient system of free public schools for the instruction of all the children in the State between the ages of five and eighteen years" ([art. VIII, sec. IV, para. 1](https://www.njleg.state.nj.us/constitution)). The courts have read this clause as placing the final responsibility for school funding on the State (see Key cases).
 
-The Albert Shanker Institute's School Finance Indicators Database reports that 45.1 percent of New Jersey's K-12 school revenue came from state sources in fiscal 2023, compared with 44.7 percent for the United States. The figure uses the Census Bureau's Annual Survey of School System Finances ([Shanker profile](https://schoolfinancedata.org/sites/default/files/data/profiles26_nj.pdf), secondary). In the early 1970s, when Robinson v. Cahill was filed, the trial court found that local taxes paid 67 percent of school operating costs and the State 28 percent ([Robinson I, 62 N.J. 473](https://static.case.law/nj/62/cases/0473-01.json)).
+**Shares by source.** New Jersey public schools received $43,052,189,000 in the 2023-24 school year, according to the National Center for Education Statistics (NCES). The state provided the largest share, 47.4 percent. Local sources provided 45.9 percent, and the federal government provided 6.7 percent.
+
+| Source, 2023-24 | Amount | Share |
+|---|---|---|
+| State | $20,412,674,000 | 47.4% |
+| Local | $19,753,232,000 | 45.9% |
+| Federal | $2,886,283,000 | 6.7% |
+| **Total** | **$43,052,189,000** | |
+
+Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes provisional data in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/new-jersey/), a secondary source that uses NCES data.
+
+New Jersey received $30,916 per student in 2023-24, compared with $21,065 nationally ([NCES, table 2](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)). New Jersey received more local and state money per student than the national average and less federal money.
+
+<figure class="diagram shares" aria-labelledby="shares-cap">
+<p class="shares__title">School revenue per student by source, 2023-24</p>
+<div class="shares__row">
+<p class="shares__head"><strong>New Jersey</strong> <span>$30,916 per student</span></p>
+<div class="shares__bar" style="width:100%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:14185" title="New Jersey: local $14,185 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:14658" title="New Jersey: state $14,658 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2073" title="New Jersey: federal $2,073 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $14,185</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $14,658</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,073</li></ul>
+</div>
+<div class="shares__row">
+<p class="shares__head"><strong>United States</strong> <span>$21,065 per student</span></p>
+<div class="shares__bar" style="width:68.1%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:8954" title="United States: local $8,954 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:9651" title="United States: state $9,651 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2460" title="United States: federal $2,460 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $8,954</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $9,651</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,460</li></ul>
+</div>
+<figcaption id="shares-cap">Revenue from each source divided by the number of students (<a href="https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf">NCES, tables 1 and 4</a>; <a href="https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/new-jersey/">USAFacts</a>, a secondary source, charts the same figures).</figcaption>
+</figure>
+
+**Historical shares.** In the early 1970s, when Robinson v. Cahill was filed, the trial court found that local taxes paid 67 percent of school operating costs and the State 28 percent ([Robinson I, 62 N.J. 473](https://static.case.law/nj/62/cases/0473-01.json)).
 
 **State aid.** The fiscal 2027 appropriations act provides $9,518,170,000 for equalization aid in 2026-27, most of it from a state account called the Property Tax Relief Fund ([P.L.2026, c.27](https://pub.njleg.state.nj.us/Bills/2026/AL26/27_.PDF)). NJDOE's table for the Governor's proposed budget puts total K-12 formula aid for 2026-27, excluding aid for school debt, at $12,427,526,443, a 3.09 percent increase over 2025-26. That larger total adds special education, transportation, security, and several smaller aids to equalization aid ([NJDOE, FY2027 county summary](https://nj.gov/education/stateaid/2627/FY27_GBM_County_Summary.pdf)).
 

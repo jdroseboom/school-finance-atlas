@@ -102,3 +102,14 @@ Owner rulings: add Chicago Urban League; do not cite the dissertation; FY 2027 a
 | C10 | EBF replaced GSA later in 2017 | Existing rows 1, 42 | Q |
 
 ilga.gov links opened in Chrome 2026-12-18: P.A. 100-0465, SB1947 bill status, 105 ILCS 5/2-3.170, P.A. 104-0464 (page notes the Governor's item and reduction vetoes), and the Article X constitution page. All resolve (the site now redirects old URLs to new paths).
+
+## Revenue shares added (2026-12-20)
+
+Owner decision: use NCES, not Shanker, for shares on every state page, with a per-student chart.
+
+| # | Claim | Source | Status |
+|---|---|---|---|
+| NC1 | 2023-24 revenue, total and by source | NCES 2026-008, table 1 | Q (written out from thousands; provisional) |
+| NC2 | Shares: 35.3 / 54.5 / 10.2 percent | USAFacts (secondary) | Q. Checked against the NCES amounts |
+| NC3 | $26,107 per student; amounts by source in the chart | NCES tables 1, 2 and 4 | Q for the total. By source: D (revenue divided by students), matching the data behind the USAFacts chart |
+| NC4 | Report Card shares kept as a separate measure (spending, not revenue) | S1 above | Q |

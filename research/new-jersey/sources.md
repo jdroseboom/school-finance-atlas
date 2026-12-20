@@ -987,3 +987,31 @@ Retrieved by the main session, not the source-researcher. Scratch copies: /priva
 > The bill also revises the definition of equalized valuation and district income used in a school district's calculation of local share to provide that both measures are equal to the average of the district's values for the preceding three years
 - New Jersey Senate Democrats press release, May 12, 2026 (secondary): http://www.njsendems.org/m/newsflash/Home/Detail/1346 (fetched through a search-index extract; direct curl returns 403)
 > The bill, S-1767, would base special education for school districts on the actual number of students receiving special education services in each district, rather than using a statewide estimate generated from the census-based formula.
+
+---
+
+## Added 2026-12-20: revenue shares (NCES)
+
+### NCES, Revenues and Expenditures for Public Elementary and Secondary Education: FY 2024 (NCES 2026-008)
+
+- Type: federal agency report (primary); provisional data
+- URL: https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf
+- Accessed: 2026-12-20
+- Note: Thousands of dollars. Table 1 columns: total, local, state, federal revenues; then expenditures. Small digits after a figure are footnote marks.
+
+**Fact:** PDF p. 11, table 1 — New Jersey revenues and expenditures
+
+> New Jersey 43,052,189 19,753,232 20,412,674 2,886,283 42,069,085 38,739,092 2,551,874 778,119
+
+**Fact:** PDF p. 17, table 4 — New Jersey students; current spending per student
+
+> New Jersey 1,392,567 27,818
+
+**Fact:** PDF pp. 13-14, table 2 — Total revenue per student, FY 2024: New Jersey $30,916; United States $21,065
+
+### USAFacts, How are public schools in New Jersey funded? (secondary)
+
+- URL: https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/new-jersey/
+- Accessed: 2026-12-20
+
+**Fact:** Shares, 2023-24: state 47.4 percent, local 45.9 percent, federal 6.7 percent

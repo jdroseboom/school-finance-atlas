@@ -232,6 +232,12 @@ sources:
   - title: "School Finance Indicators Database, Washington profile, 2022-23 data (secondary)"
     url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_wa.pdf"
     accessed: 2026-12-18
+  - title: "NCES, Revenues and Expenditures for Public Elementary and Secondary Education: School Year 2023-24 (Fiscal Year 2024), NCES 2026-008 (federal agency; primary)"
+    url: "https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf"
+    accessed: 2026-12-20
+  - title: "USAFacts, How are public schools in Washington funded? (secondary)"
+    url: "https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/washington-state/"
+    accessed: 2026-12-20
 open_questions: []
 ---
 
@@ -296,7 +302,35 @@ The statute treats the result of all four steps as full funding: the instruction
 
 The Washington Constitution states: "It is the paramount duty of the state to make ample provision for the education of all children residing within its borders" ([art. IX, § 1](https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/?section=7ee60562-f33c-4f7c-af29-65d79a9f3892)). The Legislature has declared that the program of basic education described above complies with that duty ([RCW 28A.150.200(1)](https://app.leg.wa.gov/RCW/default.aspx?cite=28A.150.200)).
 
-OSPI reports that Washington's public schools are funded through "state revenue (78%), local levies (15%), and federal revenue (7%)" ([OSPI](https://ospi.k12.wa.us/policy-funding/legislative-priorities/understanding-public-school-funding)). Legislative staff report that the 2025-27 state budget appropriated $33.7 billion for K-12 schools, "about 43 percent" of the state's main operating accounts (the "near-general fund") ([Citizen's Guide 2026](https://fiscal.wa.gov/PublicationsAndReports/K12%20Booklet%202026.pdf); [2025 Legislative Budget Notes](https://fiscal.wa.gov/lbns/2025LBN.pdf)). After the 2026 supplemental budget, the K-12 total for the biennium was $33.9 billion, 42.2 percent of those accounts ([2026 Legislative Budget Notes](https://fiscal.wa.gov/lbns/2026LBN.pdf)).
+**Shares by source.** Washington public schools received $24,000,705,000 in the 2023-24 school year, according to the National Center for Education Statistics (NCES). The state provided the largest share, 65.7 percent. Local sources provided 26.0 percent, and the federal government provided 8.4 percent.
+
+| Source, 2023-24 | Amount | Share |
+|---|---|---|
+| State | $15,758,048,000 | 65.7% |
+| Local | $6,228,861,000 | 26.0% |
+| Federal | $2,013,796,000 | 8.4% |
+| **Total** | **$24,000,705,000** | |
+
+Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes provisional data in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/washington-state/), a secondary source that uses NCES data.
+
+Washington received $21,944 per student in 2023-24, compared with $21,065 nationally ([NCES, table 2](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)). Washington received more state money per student than the national average and less local and federal money.
+
+<figure class="diagram shares" aria-labelledby="shares-cap">
+<p class="shares__title">School revenue per student by source, 2023-24</p>
+<div class="shares__row">
+<p class="shares__head"><strong>Washington</strong> <span>$21,944 per student</span></p>
+<div class="shares__bar" style="width:100%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:5695" title="Washington: local $5,695 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:14407" title="Washington: state $14,407 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:1841" title="Washington: federal $1,841 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $5,695</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $14,407</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $1,841</li></ul>
+</div>
+<div class="shares__row">
+<p class="shares__head"><strong>United States</strong> <span>$21,065 per student</span></p>
+<div class="shares__bar" style="width:96.0%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:8954" title="United States: local $8,954 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:9651" title="United States: state $9,651 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2460" title="United States: federal $2,460 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $8,954</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $9,651</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,460</li></ul>
+</div>
+<figcaption id="shares-cap">Revenue from each source divided by the number of students (<a href="https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf">NCES, tables 1 and 4</a>; <a href="https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/washington-state/">USAFacts</a>, a secondary source, charts the same figures). The Washington amounts add to $21,943 because of rounding.</figcaption>
+</figure>
+
+**State money.** OSPI gives a higher state share. It reports that Washington's public schools are funded through "state revenue (78%), local levies (15%), and federal revenue (7%)" ([OSPI](https://ospi.k12.wa.us/policy-funding/legislative-priorities/understanding-public-school-funding)). Those shares match OSPI's figures for school districts' general funds in 2024-25, a narrower measure than the total revenue NCES reports. Legislative staff report that the 2025-27 state budget appropriated $33.7 billion for K-12 schools, "about 43 percent" of the state's main operating accounts (the "near-general fund") ([Citizen's Guide 2026](https://fiscal.wa.gov/PublicationsAndReports/K12%20Booklet%202026.pdf); [2025 Legislative Budget Notes](https://fiscal.wa.gov/lbns/2025LBN.pdf)). After the 2026 supplemental budget, the K-12 total for the biennium was $33.9 billion, 42.2 percent of those accounts ([2026 Legislative Budget Notes](https://fiscal.wa.gov/lbns/2026LBN.pdf)).
 
 Property tax rates in Washington are stated in dollars per $1,000 of assessed value, the value placed on a property for tax purposes.
 

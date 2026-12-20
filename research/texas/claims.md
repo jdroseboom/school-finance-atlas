@@ -130,3 +130,14 @@ Owner ruling: H.B. 3 (2019) is the enacting law. Open question removed.
 | Special education weights | Use 2025-26 figures | 2025-26 weights added from H.B. 2's deleted text (13.4); TEA had not set 2026-27 weights as of June 2026 (13.5) |
 | Basic allotment | $6,215 confirmed by owner | TEA letter added as a second source; later adjustments explained (13.6) |
 | 2011 cut and 2013 restoration | Add, with amounts | Two timeline entries (13.1-13.3). The first packet had missed the amounts in Morath |
+
+## Revenue shares added (2026-12-20)
+
+Owner decision: use NCES, not Shanker, for shares on every state page, with a per-student chart. This replaces the Shanker state share in the earlier row.
+
+| # | Claim | Source | Status |
+|---|---|---|---|
+| NC1 | 2023-24 revenue, total and by source | NCES 2026-008, table 1 | Q (written out from thousands; provisional) |
+| NC2 | Shares: 38.6 / 47.7 / 13.7 percent | USAFacts (secondary) | Q. Checked against the NCES amounts |
+| NC3 | $16,159 per student; amounts by source in the chart | NCES tables 1, 2 and 4 | Q for the total. By source: D (revenue divided by students), matching the data behind the USAFacts chart |
+| NC4 | Recapture and FSP tables written in full dollars instead of millions | Fiscal Size-Up | D (source prints millions to one decimal) |

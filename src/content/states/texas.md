@@ -272,6 +272,12 @@ sources:
   - title: "Permian Press, Three judges assigned to hear MISD Robin Hood lawsuit, September 1, 2026 (secondary)"
     url: "https://www.permianpress.com/misds-recapture-lawsuit-three-judges/"
     accessed: 2026-12-18
+  - title: "NCES, Revenues and Expenditures for Public Elementary and Secondary Education: School Year 2023-24 (Fiscal Year 2024), NCES 2026-008 (federal agency; primary)"
+    url: "https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf"
+    accessed: 2026-12-20
+  - title: "USAFacts, How are public schools in Texas funded? (secondary)"
+    url: "https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/texas/"
+    accessed: 2026-12-20
 open_questions:
   - "Midland ISD v. Morath. Latest status found is from September 1, 2026 (secondary). Check the Travis County docket, No. D-1-GN-26-006002, for the State's answer or a hearing date before publication. The petition cited is the copy the district posted, which leaves some plaintiff names blank; the filed version may differ."
   - "Special education weights for 2026-27. TEA had not set them as of June 2026. The page gives the 2025-26 weights (owner, 2026-12-18). Add the new ones when TEA publishes them."
@@ -392,18 +398,18 @@ These districts made the five largest payments in 2024-25 ([TEA, Recapture Paid 
 
 Statewide, recapture has varied with property values and with legislation:
 
-| Fiscal year | Recapture (millions) | Share of total M&O revenue | Districts paying |
+| Fiscal year | Recapture | Share of total M&O revenue | Districts paying |
 |---|---|---|---|
-| 2018 | $2,004.9 | 4.6% | 185 |
-| 2019 | $2,702.8 | 6.0% | 215 |
-| 2020 | $2,556.7 | 5.1% | 150 |
-| 2021 | $2,967.0 | 5.8% | 158 |
-| 2022 | $3,006.4 | 6.0% | 156 |
-| 2023 | $4,537.6 | 8.8% | 227 |
-| 2024 | $2,679.9 | 4.9% | 217 |
-| 2025 (estimated) | $3,081.8 | 5.5% | 238 |
-| 2026 (projected) | $2,428.9 | 4.0% | 207 |
-| 2027 (projected) | $2,505.2 | 4.0% | 213 |
+| 2018 | $2,004,900,000 | 4.6% | 185 |
+| 2019 | $2,702,800,000 | 6.0% | 215 |
+| 2020 | $2,556,700,000 | 5.1% | 150 |
+| 2021 | $2,967,000,000 | 5.8% | 158 |
+| 2022 | $3,006,400,000 | 6.0% | 156 |
+| 2023 | $4,537,600,000 | 8.8% | 227 |
+| 2024 | $2,679,900,000 | 4.9% | 217 |
+| 2025 (estimated) | $3,081,800,000 | 5.5% | 238 |
+| 2026 (projected) | $2,428,900,000 | 4.0% | 207 |
+| 2027 (projected) | $2,505,200,000 | 4.0% | 213 |
 
 Figures include both tiers ([Fiscal Size-Up](https://www.lbb.texas.gov/Documents/Publications/Fiscal_SizeUp/9046_Fiscal_Size-up_26-27_Biennium.pdf), Figure 155, legislative staff analysis). The Legislative Budget Board attributes the general increase to property values that grew faster than FSP entitlements, and the years of decline to legislation that reduced property taxes and raised entitlements.
 
@@ -425,18 +431,44 @@ Figures include both tiers ([Fiscal Size-Up](https://www.lbb.texas.gov/Documents
 
 The Texas Constitution makes it the duty of the Legislature "to establish and make suitable provision for the support and maintenance of an efficient system of public free schools" ([art. VII, § 1](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.7.htm#7.1)). It prohibits a state property tax ([art. VIII, § 1-e](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm#8.1-e)) and authorizes school district property taxes approved by local voters ([art. VII, § 3(e)](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.7.htm#7.3)). The FSP is financed by available school fund distributions, local property tax revenue, and state appropriations "sufficient to finance the cost of each district's Foundation School Program not covered by other funds" ([§ 48.251(c)](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.251)).
 
-**Shares by source.** The Albert Shanker Institute reports that state sources provided 28.1 percent of Texas's K-12 revenue in fiscal year 2023, compared with 44.7 percent nationally. The figure is drawn from the Census Bureau's Annual Survey of School System Finances. The profile does not report local or federal shares ([School Finance Indicators Database](https://schoolfinancedata.org/sites/default/files/data/profiles26_tx.pdf), secondary).
+**Shares by source.** Texas public schools received $89,400,375,000 in the 2023-24 school year, according to the National Center for Education Statistics (NCES). Local sources provided the largest share, 47.7 percent. The state provided 38.6 percent, and the federal government provided 13.7 percent.
+
+| Source, 2023-24 | Amount | Share |
+|---|---|---|
+| State | $34,516,726,000 | 38.6% |
+| Local | $42,600,503,000 | 47.7% |
+| Federal | $12,283,145,000 | 13.7% |
+| **Total** | **$89,400,375,000** | |
+
+Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes provisional data in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/texas/), a secondary source that uses NCES data.
+
+Texas received $16,159 per student in 2023-24, compared with $21,065 nationally ([NCES, table 2](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)). Texas received less from each source than the national average.
+
+<figure class="diagram shares" aria-labelledby="shares-cap">
+<p class="shares__title">School revenue per student by source, 2023-24</p>
+<div class="shares__row">
+<p class="shares__head"><strong>Texas</strong> <span>$16,159 per student</span></p>
+<div class="shares__bar" style="width:76.7%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:7700" title="Texas: local $7,700 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:6239" title="Texas: state $6,239 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2220" title="Texas: federal $2,220 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $7,700</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $6,239</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,220</li></ul>
+</div>
+<div class="shares__row">
+<p class="shares__head"><strong>United States</strong> <span>$21,065 per student</span></p>
+<div class="shares__bar" style="width:100%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:8954" title="United States: local $8,954 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:9651" title="United States: state $9,651 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2460" title="United States: federal $2,460 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $8,954</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $9,651</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,460</li></ul>
+</div>
+<figcaption id="shares-cap">Revenue from each source divided by the number of students (<a href="https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf">NCES, tables 1 and 4</a>; <a href="https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/texas/">USAFacts</a>, a secondary source, charts the same figures).</figcaption>
+</figure>
 
 Within the FSP alone, the Legislative Budget Board projects a state share of 50.0 percent for fiscal year 2026, up from 45.0 percent in 2025 ([Fiscal Size-Up](https://www.lbb.texas.gov/Documents/Publications/Fiscal_SizeUp/9046_Fiscal_Size-up_26-27_Biennium.pdf), Figure 153, legislative staff analysis):
 
-| Source, fiscal year 2026 (projected) | Millions |
+| Source, fiscal year 2026 (projected) | Amount |
 |---|---|
-| State | $33,840.2 |
-| Local property tax, excluding recapture | $31,386.2 |
-| Recapture | $2,428.9 |
-| **Total FSP** | **$67,655.3** |
+| State | $33,840,200,000 |
+| Local property tax, excluding recapture | $31,386,200,000 |
+| Recapture | $2,428,900,000 |
+| **Total FSP** | **$67,655,300,000** |
 
-This measure covers formula funding for operations and facilities only. It is not comparable with the Census-based share above, which counts all school revenue. For the 2026-27 biennium, recapture supplies $4.9 billion of the $73.2 billion appropriated to the FSP.
+This measure covers formula funding for operations and facilities only. It is not comparable with the NCES shares above, which count all school revenue. For the 2026-27 biennium, recapture supplies $4.9 billion of the $73.2 billion appropriated to the FSP.
 
 **Local property taxes.** District tax rates have up to four components:
 

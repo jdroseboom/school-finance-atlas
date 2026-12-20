@@ -3818,3 +3818,31 @@ Note: Header string of the bulk-data record.
 **Fact:** (b)(2) adoption with the budget
 
 > A governing board of a school district shall adopt a local control and accountability plan or annual update to the local control and accountability plan in a public meeting. This meeting shall be held after, but not on the same day as, the public hearing held pursuant to paragraph (1). This meeting shall be the same meeting as that during which the governing board of the school district adopts a budget pursuant to paragraph (2) of subdivision (a) of Section 42127.
+
+---
+
+## Added 2026-12-20: revenue shares (NCES)
+
+### NCES, Revenues and Expenditures for Public Elementary and Secondary Education: FY 2024 (NCES 2026-008)
+
+- Type: federal agency report (primary); provisional data
+- URL: https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf
+- Accessed: 2026-12-20
+- Note: Thousands of dollars. Table 1 columns: total, local, state, federal revenues; then expenditures. Small digits after a figure are footnote marks.
+
+**Fact:** PDF p. 11, table 1 — California revenues and expenditures
+
+> California 147,479,955 7 49,546,313 7 81,518,553 16,415,089 139,688,364 7 119,279,741 7 14,682,943 7 5,725,680 7
+
+**Fact:** PDF p. 17, table 4 — California students; current spending per student
+
+> California 5,837,338 20,434
+
+**Fact:** PDF pp. 13-14, table 2 — Total revenue per student, FY 2024: California $25,265; United States $21,065
+
+### USAFacts, How are public schools in California funded? (secondary)
+
+- URL: https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/california/
+- Accessed: 2026-12-20
+
+**Fact:** Shares, 2023-24: state 55.3 percent, local 33.6 percent, federal 11.1 percent

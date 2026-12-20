@@ -2724,3 +2724,31 @@ Each quote below was matched by script against the downloaded text. This section
 ## Verification
 
 On 2026-12-18 a script re-read this file, took every block quote (each run of consecutive lines starting with ">", split at empty ">" lines), collapsed whitespace, and searched for it in the downloaded source text files (statute, bill, bill-history, PDF, HTML and HCAP text copies in the scratchpad folder). Result: 390 quote blocks checked, 0 not found. The check shows each quote occurs in a fetched file; it does not check that I chose the right passage.
+
+---
+
+## Added 2026-12-20: revenue shares (NCES)
+
+### NCES, Revenues and Expenditures for Public Elementary and Secondary Education: FY 2024 (NCES 2026-008)
+
+- Type: federal agency report (primary); provisional data
+- URL: https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf
+- Accessed: 2026-12-20
+- Note: Thousands of dollars. Table 1 columns: total, local, state, federal revenues; then expenditures. Small digits after a figure are footnote marks.
+
+**Fact:** PDF p. 12, table 1 — Texas revenues and expenditures
+
+> Texas 89,400,375 42,600,503 34,516,726 12,283,145 94,225,062 71,352,626 17,271,509 5,600,927
+
+**Fact:** PDF p. 18, table 4 — Texas students; current spending per student
+
+> Texas 5,532,518 12,897
+
+**Fact:** PDF pp. 13-14, table 2 — Total revenue per student, FY 2024: Texas $16,159; United States $21,065
+
+### USAFacts, How are public schools in Texas funded? (secondary)
+
+- URL: https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/texas/
+- Accessed: 2026-12-20
+
+**Fact:** Shares, 2023-24: state 38.6 percent, local 47.7 percent, federal 13.7 percent

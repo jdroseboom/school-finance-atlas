@@ -871,3 +871,31 @@ URL: https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K18-8.15
 > (d)(4) "PTELL EAV" means a figure calculated by the State Board for Organizational Units subject to PTELL as described in this paragraph (4) for the purposes of calculating an Organizational Unit's Local Capacity Ratio. Except as otherwise provided in this paragraph (4), the PTELL EAV of an Organizational Unit shall be equal to the product of the equalized assessed valuation last used in the calculation of general State aid under Section 18-8.05 of this Code (now repealed) or Evidence-Based Funding under this Section and the Organizational Unit's Extension Limitation Ratio.
 
 > (Source: P.A. 103-8, eff. 6-7-23; 103-154, eff. 6-30-23; 103-175, eff. 6-30-23; 103-605, eff. 7-1-24; 103-780, eff. 8-2-24; 103-802, eff. 1-1-25; 104-2, eff. 6-16-25; 104-417, eff. 8-15-25; 104-435, eff. 11-21-25; 104-803, eff. 8-7-26; 104-852, eff. 8-21-26.)
+
+---
+
+## Added 2026-12-20: revenue shares (NCES)
+
+### NCES, Revenues and Expenditures for Public Elementary and Secondary Education: FY 2024 (NCES 2026-008)
+
+- Type: federal agency report (primary); provisional data
+- URL: https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf
+- Accessed: 2026-12-20
+- Note: Thousands of dollars. Table 1 columns: total, local, state, federal revenues; then expenditures. Small digits after a figure are footnote marks.
+
+**Fact:** PDF p. 11, table 1 — Illinois revenues and expenditures
+
+> Illinois 48,063,415 26,205,280 16,948,612 4,909,523 46,468,015 40,331,770 4,656,191 1,480,053
+
+**Fact:** PDF p. 17, table 4 — Illinois students; current spending per student
+
+> Illinois 1,841,039 21,907
+
+**Fact:** PDF pp. 13-14, table 2 — Total revenue per student, FY 2024: Illinois $26,107; United States $21,065
+
+### USAFacts, How are public schools in Illinois funded? (secondary)
+
+- URL: https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/illinois/
+- Accessed: 2026-12-20
+
+**Fact:** Shares, 2023-24: state 35.3 percent, local 54.5 percent, federal 10.2 percent

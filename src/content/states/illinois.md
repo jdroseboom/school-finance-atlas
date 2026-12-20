@@ -159,6 +159,12 @@ sources:
   - title: "School Finance Indicators Database, Illinois profile, 2022-23 data (secondary)"
     url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_il.pdf"
     accessed: 2026-12-17
+  - title: "NCES, Revenues and Expenditures for Public Elementary and Secondary Education: School Year 2023-24 (Fiscal Year 2024), NCES 2026-008 (federal agency; primary)"
+    url: "https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf"
+    accessed: 2026-12-20
+  - title: "USAFacts, How are public schools in Illinois funded? (secondary)"
+    url: "https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/illinois/"
+    accessed: 2026-12-20
 open_questions:
   - "PTELL box: 'non-home rule' is not defined; no source in hand defines it. IDOR's FY 2026 Property Tax Study (PTAX-1500) says 38 counties are subject to PTELL, while PIO-74 implies 39 (6 statutory + 33 by referendum). The page cites PIO-74's 33."
   - "The 2017 Chicago Public Schools suit: not verified; decide whether to include."
@@ -260,7 +266,35 @@ For fiscal year 2027, ISBE states that the budget act "provides $300 million in 
 
 EBF counts two kinds of resources toward each district's target: local resources, measured mainly through property wealth, and state aid. The Illinois Constitution states that "the State has the primary responsibility for financing the system of public education" ([Ill. Const. 1970, art. X, § 1](https://www.ilga.gov/commission/lrb/con10.htm)). The EBF statute repeats this. It states a purpose of ensuring that "this State satisfies its obligation to assume the primary responsibility to fund public education and simultaneously relieve the disproportionate burden placed on local property taxes to fund schools" ([18-8.15(a)(1)(D)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
 
-**Shares by source.** According to the 2026 Illinois Report Card, local sources paid for 65.6% of district spending statewide (57.8% local property taxes and 7.8% other local funding), the State for 25.2% (20.3% Evidence-Based Funding and 4.9% other state funding), and the federal government for 9.2% ([ISBE, Report Card trend data](https://www.isbe.net/ilreportcarddata)). ISBE counts Corporate Personal Property Replacement Tax payments within local property taxes for this measure ([2026 Report Card Glossary](https://www.isbe.net/Documents/2026-RC-Glossary.pdf)). The Report Card reports these shares as expenditure by source of funds.
+**Shares by source.** Illinois public schools received $48,063,415,000 in the 2023-24 school year, according to the National Center for Education Statistics (NCES). Local sources provided the largest share, 54.5 percent. The state provided 35.3 percent, and the federal government provided 10.2 percent.
+
+| Source, 2023-24 | Amount | Share |
+|---|---|---|
+| State | $16,948,612,000 | 35.3% |
+| Local | $26,205,280,000 | 54.5% |
+| Federal | $4,909,523,000 | 10.2% |
+| **Total** | **$48,063,415,000** | |
+
+Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes provisional data in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/illinois/), a secondary source that uses NCES data. NCES notes that the Illinois data leave out independent charter school districts and their students.
+
+Illinois received $26,107 per student in 2023-24, compared with $21,065 nationally ([NCES, table 2](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)). Illinois received more local and federal money per student than the national average and less state money.
+
+<figure class="diagram shares" aria-labelledby="shares-cap">
+<p class="shares__title">School revenue per student by source, 2023-24</p>
+<div class="shares__row">
+<p class="shares__head"><strong>Illinois</strong> <span>$26,107 per student</span></p>
+<div class="shares__bar" style="width:100%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:14234" title="Illinois: local $14,234 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:9206" title="Illinois: state $9,206 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2667" title="Illinois: federal $2,667 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $14,234</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $9,206</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,667</li></ul>
+</div>
+<div class="shares__row">
+<p class="shares__head"><strong>United States</strong> <span>$21,065 per student</span></p>
+<div class="shares__bar" style="width:80.7%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:8954" title="United States: local $8,954 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:9651" title="United States: state $9,651 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2460" title="United States: federal $2,460 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $8,954</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $9,651</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,460</li></ul>
+</div>
+<figcaption id="shares-cap">Revenue from each source divided by the number of students (<a href="https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf">NCES, tables 1 and 4</a>; <a href="https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/illinois/">USAFacts</a>, a secondary source, charts the same figures).</figcaption>
+</figure>
+
+**The Illinois Report Card's shares.** The state reports a different measure: spending by source of funds, not revenue. According to the 2026 Illinois Report Card, local sources paid for 65.6% of district spending statewide (57.8% local property taxes and 7.8% other local funding), the State for 25.2% (20.3% Evidence-Based Funding and 4.9% other state funding), and the federal government for 9.2% ([ISBE, Report Card trend data](https://www.isbe.net/ilreportcarddata)). ISBE counts Corporate Personal Property Replacement Tax payments within local property taxes for this measure ([2026 Report Card Glossary](https://www.isbe.net/Documents/2026-RC-Glossary.pdf)).
 
 **Local property taxes.** Districts levy their own property taxes. Because property wealth varies widely between districts, the same tax rate raises very different amounts in different places. In Edgar (1996), the Illinois Supreme Court described the plaintiffs' allegation that in 1989-90, "the average tax base in the wealthiest 10% of elementary schools was over 13 times the average tax base in the poorest 10%" ([Edgar](https://static.case.law/ill-2d/174/html/0001-01.html)). EBF does not change how local taxes are levied. It accounts for local wealth through Local Capacity, so that districts with less property wealth receive more state aid.
 

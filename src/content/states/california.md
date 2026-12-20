@@ -285,6 +285,12 @@ sources:
   - title: "ACLU, press release on the Williams settlement, August 13, 2004 (secondary; plaintiffs' counsel)"
     url: "https://www.aclu.org/press-releases/aclu-and-california-officials-reach-settlement-historic-equal-education-lawsuit"
     accessed: 2026-12-18
+  - title: "NCES, Revenues and Expenditures for Public Elementary and Secondary Education: School Year 2023-24 (Fiscal Year 2024), NCES 2026-008 (federal agency; primary)"
+    url: "https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf"
+    accessed: 2026-12-20
+  - title: "USAFacts, How are public schools in California funded? (secondary)"
+    url: "https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/california/"
+    accessed: 2026-12-20
 open_questions: []
 ---
 
@@ -405,7 +411,33 @@ Charter schools are funded by the same formula, with three differences. They are
 
 The constitution gives schools the first claim on state revenue: "From all state revenues there shall first be set apart the moneys to be applied by the State for support of the public school system and public institutions of higher education" ([Cal. Const. art. XVI, § 8(a)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%208.&article=XVI)).
 
-**State share.** State sources provided 56.8 percent of California school revenue in fiscal 2023, compared with 44.7 percent nationally ([Shanker Institute profile](https://schoolfinancedata.org/sites/default/files/data/profiles26_ca.pdf), secondary, from U.S. Census Bureau data). The profile does not report a local or federal share.
+**Shares by source.** California public schools received $147,479,955,000 in the 2023-24 school year, according to the National Center for Education Statistics (NCES). The state provided the largest share, 55.3 percent. Local sources provided 33.6 percent, and the federal government provided 11.1 percent.
+
+| Source, 2023-24 | Amount | Share |
+|---|---|---|
+| State | $81,518,553,000 | 55.3% |
+| Local | $49,546,313,000 | 33.6% |
+| Federal | $16,415,089,000 | 11.1% |
+| **Total** | **$147,479,955,000** | |
+
+Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes provisional data in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/california/), a secondary source that uses NCES data. NCES notes that the California data leave out prekindergarten students and some prekindergarten revenue.
+
+California received $25,265 per student in 2023-24, compared with $21,065 nationally ([NCES, table 2](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)). California received more state and federal money per student than the national average and less local money.
+
+<figure class="diagram shares" aria-labelledby="shares-cap">
+<p class="shares__title">School revenue per student by source, 2023-24</p>
+<div class="shares__row">
+<p class="shares__head"><strong>California</strong> <span>$25,265 per student</span></p>
+<div class="shares__bar" style="width:100%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:8488" title="California: local $8,488 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:13965" title="California: state $13,965 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2812" title="California: federal $2,812 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $8,488</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $13,965</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,812</li></ul>
+</div>
+<div class="shares__row">
+<p class="shares__head"><strong>United States</strong> <span>$21,065 per student</span></p>
+<div class="shares__bar" style="width:83.4%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:8954" title="United States: local $8,954 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:9651" title="United States: state $9,651 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2460" title="United States: federal $2,460 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $8,954</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $9,651</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,460</li></ul>
+</div>
+<figcaption id="shares-cap">Revenue from each source divided by the number of students (<a href="https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf">NCES, tables 1 and 4</a>; <a href="https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/california/">USAFacts</a>, a secondary source, charts the same figures).</figcaption>
+</figure>
 
 **The LCFF.** The formula is paid for with local property tax and state General Fund money. About 80 percent of the Proposition 98 funding that goes to public schools is distributed through it ([Legislative Analyst's Office, 2023](https://lao.ca.gov/Publications/Report/4661), legislative staff analysis).
 

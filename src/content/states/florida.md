@@ -208,6 +208,12 @@ sources:
   - title: "Albert Shanker Institute, School Finance Indicators Database, Florida profile 2022-23 (secondary)"
     url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_fl.pdf"
     accessed: 2026-12-18
+  - title: "NCES, Revenues and Expenditures for Public Elementary and Secondary Education: School Year 2023-24 (Fiscal Year 2024), NCES 2026-008 (federal agency; primary)"
+    url: "https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf"
+    accessed: 2026-12-20
+  - title: "USAFacts, How are public schools in Florida funded? (secondary)"
+    url: "https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/florida/"
+    accessed: 2026-12-20
 open_questions: []
 ---
 
@@ -357,9 +363,35 @@ The Department recalculates the FEFP during the year as actual enrollment comes 
 
 The Florida Constitution states that "it is, therefore, a paramount duty of the state to make adequate provision for the education of all children residing within its borders. Adequate provision shall be made by law for a uniform, efficient, safe, secure, and high quality system of free public schools that allows students to obtain a high quality education" ([art. IX, s. 1(a)](https://www.leg.state.fl.us/statutes/index.cfm?Mode=Constitution&Submenu=3&Tab=statutes)). Each school board "shall ... determine the rate of school district taxes within the limits prescribed herein" (art. IX, s. 4(b)).
 
-The Albert Shanker Institute's School Finance Indicators Database reports that 31.2 percent of Florida's K-12 school revenue came from state sources in fiscal 2023, compared with 44.7 percent for the United States. The figure uses the Census Bureau's Annual Survey of School System Finances and counts all school revenue. The profile does not report the local and federal shares ([Shanker profile](https://schoolfinancedata.org/sites/default/files/data/profiles26_fl.pdf), secondary).
+**Shares by source.** Florida public schools received $47,832,386,000 in the 2023-24 school year, according to the National Center for Education Statistics (NCES). Local sources provided the largest share, 51.2 percent. The state provided 34.4 percent, and the federal government provided 14.4 percent.
 
-**Within the FEFP.** The figures below count only FEFP money: the formula, the related state categorical funds such as class size reduction, and the two local operating taxes the FEFP counts (the required local effort and the nonvoted discretionary millage). For 2026-27 they total $30,029,304,567, or $9,337.67 per student: $16,049,348,225 from the State (53.45 percent) and $13,979,956,342 from the two local taxes (46.55 percent) ([2026-27 FEFP calculation](https://flsenate.gov/PublishedContent/Session/2026E/Conference/11/RelatedDocument/Florida%20Education%20Finance%20Program%20(FEFP)%205-26-26_1749.pdf), p. 1). These figures cover a narrower base and a later year than Shanker's figure, so the two should not be compared directly.
+| Source, 2023-24 | Amount | Share |
+|---|---|---|
+| State | $16,459,364,000 | 34.4% |
+| Local | $24,493,313,000 | 51.2% |
+| Federal | $6,879,709,000 | 14.4% |
+| **Total** | **$47,832,386,000** | |
+
+Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes provisional data in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/florida/), a secondary source that uses NCES data.
+
+Florida received $16,653 per student in 2023-24, compared with $21,065 nationally ([NCES, table 2](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)). Florida received less from each source than the national average.
+
+<figure class="diagram shares" aria-labelledby="shares-cap">
+<p class="shares__title">School revenue per student by source, 2023-24</p>
+<div class="shares__row">
+<p class="shares__head"><strong>Florida</strong> <span>$16,653 per student</span></p>
+<div class="shares__bar" style="width:79.1%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:8527" title="Florida: local $8,527 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:5730" title="Florida: state $5,730 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2395" title="Florida: federal $2,395 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $8,527</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $5,730</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,395</li></ul>
+</div>
+<div class="shares__row">
+<p class="shares__head"><strong>United States</strong> <span>$21,065 per student</span></p>
+<div class="shares__bar" style="width:100%" aria-hidden="true"><span class="shares__seg shares__seg--local" style="flex-grow:8954" title="United States: local $8,954 per student"></span><span class="shares__seg shares__seg--state" style="flex-grow:9651" title="United States: state $9,651 per student"></span><span class="shares__seg shares__seg--federal" style="flex-grow:2460" title="United States: federal $2,460 per student"></span></div>
+<ul class="shares__key"><li><span class="shares__sw shares__sw--local" aria-hidden="true"></span>Local $8,954</li><li><span class="shares__sw shares__sw--state" aria-hidden="true"></span>State $9,651</li><li><span class="shares__sw shares__sw--federal" aria-hidden="true"></span>Federal $2,460</li></ul>
+</div>
+<figcaption id="shares-cap">Revenue from each source divided by the number of students (<a href="https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf">NCES, tables 1 and 4</a>; <a href="https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/florida/">USAFacts</a>, a secondary source, charts the same figures). The Florida amounts add to $16,652 because of rounding.</figcaption>
+</figure>
+
+**Within the FEFP.** The figures below count only FEFP money: the formula, the related state categorical funds such as class size reduction, and the two local operating taxes the FEFP counts (the required local effort and the nonvoted discretionary millage). For 2026-27 they total $30,029,304,567, or $9,337.67 per student: $16,049,348,225 from the State (53.45 percent) and $13,979,956,342 from the two local taxes (46.55 percent) ([2026-27 FEFP calculation](https://flsenate.gov/PublishedContent/Session/2026E/Conference/11/RelatedDocument/Florida%20Education%20Finance%20Program%20(FEFP)%205-26-26_1749.pdf), p. 1). These figures cover a narrower base and a later year than the NCES figures above, so the two should not be compared directly.
 
 **Property tax limits.** The constitution caps nonvoted property taxes "for all school purposes" at ten mills, not counting taxes for bonds or short-term taxes approved by voters ([art. VII, s. 9(b)](https://www.leg.state.fl.us/statutes/index.cfm?Mode=Constitution&Submenu=3&Tab=statutes)). Within that limit, a district levies up to four kinds of school property tax ([s. 1011.71](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.71.html)):
 

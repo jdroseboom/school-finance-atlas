@@ -557,7 +557,7 @@ The Kansas Constitution directs the legislature to "make suitable provision for 
 | Federal | $1,035,889,000 | 11.6% |
 | **Total** | **$8,944,629,000** | |
 
-Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes them in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/kansas/), a secondary source that uses NCES data.
+Sources: amounts from [NCES, fiscal year 2024 report, table 1](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf), which publishes provisional data in thousands of dollars; shares from [USAFacts](https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/kansas/), a secondary source that uses NCES data.
 
 Kansas received $18,500 per student in 2023-24, compared with $21,065 nationally ([NCES, table 2](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)). Kansas received more state money per student than the national average and less local and federal money.
 

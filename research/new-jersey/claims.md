@@ -192,3 +192,13 @@ Not acted on: the reader asked who Abbott and Burke were (not in the packet beyo
 | 2026 codification bills | Put in What to watch | New bullet: A3881 (committee statement, primary) and S1767 (press release, secondary) | 9.5 |
 
 Link check of the new URLs (plain curl): njsda.gov, pub.njleg.gov SFRA, A3881 statement and Yaffe return 200. nytimes.com and njsendems.org return 403 to plain curl, and kansas.com drops the HTTP/2 connection; all three were read through a search-index extract on 2026-12-18. These are bot blocks, not dead pages.
+
+## Revenue shares added (2026-12-20)
+
+Owner decision: use NCES, not Shanker, for shares on every state page, with a per-student chart. This replaces the Shanker state share in the earlier row.
+
+| # | Claim | Source | Status |
+|---|---|---|---|
+| NC1 | 2023-24 revenue, total and by source | NCES 2026-008, table 1 | Q (written out from thousands; provisional) |
+| NC2 | Shares: 47.4 / 45.9 / 6.7 percent | USAFacts (secondary) | Q. Checked against the NCES amounts |
+| NC3 | $30,916 per student; amounts by source in the chart | NCES tables 1, 2 and 4 | Q for the total. By source: D (revenue divided by students), matching the data behind the USAFacts chart |

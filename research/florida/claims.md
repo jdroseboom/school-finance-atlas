@@ -235,3 +235,13 @@ Not used from section 8: the ballot-language court challenge and the "about 62 p
 | 2026 amendment | $150,000/$250,000 exemption is for people who were permanent residents at the end of 2026; newer residents start at $50,000 | 8.1 | Q (corrects an incomplete sentence) |
 
 All open questions are resolved. Questions 3, 4, 5 and 7 did not need the fldoe.org PDF: the budget act and the final calculation are on official sites that accept plain requests.
+
+## Revenue shares added (2026-12-20)
+
+Owner decision: use NCES, not Shanker, for shares on every state page, with a per-student chart. This replaces the Shanker state share in the earlier row.
+
+| # | Claim | Source | Status |
+|---|---|---|---|
+| NC1 | 2023-24 revenue, total and by source | NCES 2026-008, table 1 | Q (written out from thousands; provisional) |
+| NC2 | Shares: 34.4 / 51.2 / 14.4 percent | USAFacts (secondary) | Q. Checked against the NCES amounts |
+| NC3 | $16,653 per student; amounts by source in the chart | NCES tables 1, 2 and 4 | Q for the total. By source: D (revenue divided by students), matching the data behind the USAFacts chart |

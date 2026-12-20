@@ -174,3 +174,14 @@ OCR check: rendered the scanned PDFs to images and read the pages. Every quoted 
 | SF6 | Case name given as "Seattle School District No. 1 v. State (Thurston County Superior Court, 1983)" | McCleary heading "Seattle School District v. State, 1983 Trial Court Ruling" | Q. Superior court cause number not in hand; not given |
 
 Washington open questions: none.
+
+## Revenue shares added (2026-12-20)
+
+Owner decision: use NCES, not Shanker, for shares on every state page, with a per-student chart.
+
+| # | Claim | Source | Status |
+|---|---|---|---|
+| NC1 | 2023-24 revenue, total and by source | NCES 2026-008, table 1 | Q (written out from thousands; provisional) |
+| NC2 | Shares: 65.7 / 26.0 / 8.4 percent | USAFacts (secondary) | Q. Checked against the NCES amounts |
+| NC3 | $21,944 per student; amounts by source in the chart | NCES tables 1, 2 and 4 | Q for the total. By source: D (revenue divided by students), matching the data behind the USAFacts chart |
+| NC4 | OSPI's 78 / 15 / 7 split kept, with a note that it matches district general funds in 2024-25 | 6.1; 6.2; Conflict C1 | Q / D |

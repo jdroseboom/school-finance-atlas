@@ -155,3 +155,13 @@ The owner also opened the 34 leginfo links and the CDE rates link by hand and re
 - **Planned link-check job:** it will report those two hosts as dead unless they are treated as "blocked, check by hand."
 - **Table styles:** wide tables can overflow on phones. A scrolling wrapper in the shared styles would prevent it on every page.
 - **Draft J:** add California after the page is approved and merged.
+
+## Revenue shares added (2026-12-20)
+
+Owner decision: use NCES, not Shanker, for shares on every state page, with a per-student chart. This replaces the Shanker state share in the earlier row.
+
+| # | Claim | Source | Status |
+|---|---|---|---|
+| NC1 | 2023-24 revenue, total and by source | NCES 2026-008, table 1 | Q (written out from thousands; provisional) |
+| NC2 | Shares: 55.3 / 33.6 / 11.1 percent | USAFacts (secondary) | Q. Checked against the NCES amounts |
+| NC3 | $25,265 per student; amounts by source in the chart | NCES tables 1, 2 and 4 | Q for the total. By source: D (revenue divided by students), matching the data behind the USAFacts chart |
