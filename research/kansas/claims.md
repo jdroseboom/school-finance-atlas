@@ -71,7 +71,7 @@ Nothing, as of 2026-12-20.
 
 - `.gitignore`: add `research/**/source-text/`. Done 2026-12-20.
 - `CLAUDE.md`: state of play, worktree table, Kansas decisions. Done 2026-12-20.
-- Draft J: the steps in `handoff-kansas.md`, step 9. Done 2026-12-20.
+- Draft J: the steps in `docs/draft-j.md`. Done 2026-12-20.
 
 # Claims on the page (2026-12-20)
 
@@ -202,7 +202,7 @@ Caveats that apply to many rows:
 ## Quote check (2026-12-20)
 
 - Packet: 786 quotes matched, 0 missing (`check-quotes.mjs`), including the 10 added in Part E.
-- Page: `research/kansas/tools/check-page.py` compared every quotation of 8 or more characters and every figure with the packet's quotes. All quotations matched except the page's own section title. The only figures not printed in that form are amounts rounded from thousands and two decimals the opinion prints without a leading zero (.145, .193).
+- Page: `scripts/sources/check-page.py` compared every quotation of 8 or more characters and every figure with the packet's quotes. All quotations matched except the page's own section title. The only figures not printed in that form are amounts rounded from thousands and two decimals the opinion prints without a leading zero (.145, .193).
 
 ## Lay-reader pass (2026-12-20)
 

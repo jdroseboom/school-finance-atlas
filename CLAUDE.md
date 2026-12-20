@@ -7,6 +7,30 @@ Interim address: jdroseboom.github.io/school-finance-atlas (until a domain is bo
 
 Claude Code reads this file at the start of every session in this folder. It is the standing instruction set for the project. Update it when a decision changes.
 
+## Start here
+
+1. Open sessions in this folder (`00-inbox/school-finance-atlas`). The agents `source-researcher`, `lay-reader` and `link-checker` load by name only here.
+2. Read `STATUS.md` for page status, decisions by state and the to-do list.
+3. To build or revise a state page, follow `docs/state-workflow.md`. To refresh the design draft, follow `docs/draft-j.md`.
+
+| Where | What |
+|---|---|
+| `src/content/states/`, `src/content/countries/` | The pages |
+| `research/<place>/sources.md` | Source packet: quoted passages with citations |
+| `research/<place>/claims.md` | Owner rulings, progress and the claim table |
+| `research/<place>/source-text/` | Saved source texts for quote checks (this computer only) |
+| `scripts/sources/` | Packet reader, quote checks, text extraction |
+| `design-mockups/` | Design drafts; J leads |
+| `notes/` | Old handoffs (this computer only; history, not instructions) |
+
+**Read packets in parts.** A packet can run past 600,000 characters, and one read returns only the beginning. Do not read one whole or assume you have seen all of it:
+
+- `node scripts/sources/packet.mjs list kansas` prints every section with its id.
+- `node scripts/sources/packet.mjs show kansas A2 A5` prints whole sections.
+- `node scripts/sources/packet.mjs find kansas "local option budget"` searches the whole packet. Do this before writing that no source says something.
+
+**Chat replies** to the owner are short: answer first, no recap. This does not apply to page text.
+
 ## What the site is
 
 School Finance Atlas is a public, 50-state reference on how each state funds its public schools by law. Each state page explains:
@@ -39,7 +63,7 @@ Write for a smart reader who is new to that state.
 
 ## Pilot scope
 
-Build five states first, all on the same template. The template is proven before expanding to 50.
+The five pilot states, all on the same template, are drafted and in review. The template is proven before expanding to 50.
 
 | State | What it illustrates |
 |---|---|
@@ -49,9 +73,7 @@ Build five states first, all on the same template. The template is proven before
 | California | Weighted student funding (LCFF) |
 | Washington | A recent adequacy lawsuit that forced new legislation (McCleary). Confirmed as the fifth pilot state 2026-12-18 (Kansas was the alternate; it was added outside the pilot later) |
 
-**Florida added outside the pilot (owner, 2026-12-18).** Florida is a sixth state, done before Texas and California, on the same template and production workflow. It does not replace a pilot state; California was completed after it. Florida decisions (2026-12-18): the page covers the FEFP core mechanism and each main allocation, with a diagram; the source packet proposes which cases get pop-ups; a court opinion missing from HCAP (post-2018) is cited to the Florida courts' official opinion copy, labeled primary.
-
-**Kansas added outside the pilot (owner, 2026-12-19).** Kansas is the seventh state, on the same template and production workflow. It does not replace a pilot state.
+Kansas and Florida were added outside the pilot, on the same template; see `STATUS.md`. France is the first country page.
 
 Illinois will later link to the Illinois EBF District Explorer, a separate district-level data tool built in another session.
 
@@ -117,47 +139,13 @@ Decided 2026-12-17 (design pass, direction B "Field guide"):
 - **Callout boxes** (`<aside class="callout">`) are allowed for side explanations such as Illinois's PTELL box.
 - **To revisit** with the design repos: the formula equation graphic.
 
-## Next session (from 2026-12-18)
+## Sessions and branches (revised 2026-12-20)
 
-State of play:
-- **Illinois**, **Washington** and **New Jersey** are `in-review`, content as of 2026-12-18. All three are rendered in design draft J (`design-mockups/j-scholarly-swiss/`: `illinois.html`, `washington.html`, `new-jersey.html`). Only the owner sets `published` and `reviewed_by`.
-- **Florida** (sixth state, outside the pilot) is `in-review`, content as of 2026-12-18, and rendered in draft J (`florida.html`). No open questions remain. 2026-27 figures are the enacted ones, from the budget act (ch. 2026-232) and the Legislature's final FEFP calculation (May 26, 2026); fldoe.org blocks automated requests and is not used.
-- **Texas** is `in-review`, content as of 2026-12-18, and rendered in draft J (`texas.html`). Two open questions: the Midland ISD v. Morath docket after September 1, 2026, and the 2026-27 special education weights. Owner rulings are in `research/texas/claims.md`.
-- **California** is `in-review`, content as of 2026-12-18, merged to `main` and rendered in draft J (`california.html`). No open questions remain; the owner opened the leginfo and CDE links by hand. Owner rulings are in `research/california/claims.md`.
-- California decisions (2026-12-18): four case pop-ups (Serrano I, Serrano II, Butt, Campaign for Quality Education), with Williams and the 1986 Serrano ruling on the timeline only; full LCFF treatment with a short LCAP subsection; Propositions 98 and 13 in boxes under "Where the money comes from"; basic aid districts ("community-funded") under state aid.
-- **California sites that block automated requests:** leginfo.legislature.ca.gov, www.cde.ca.gov and www.sco.ca.gov. Do not work around them. Read statutes and bills from the Legislature's bulk data, https://downloads.leginfo.legislature.ca.gov/, and link to the leginfo section pages.
-- **Kansas** (seventh state, outside the pilot) is `in-review`, content as of 2026-12-20, merged to `main` and rendered in draft J (`kansas.html`). Two open questions: replace the news reports on the Education Funding Task Force with its own report (due January 11, 2027), and check again for a special education suit before publication. The act expires July 1, 2027 (K.S.A. 72-5176), so recheck the page during the 2027 session.
-- Kansas decisions (2026-12-19 and 2026-12-20): six case pop-ups (U.S.D. No. 229; Montoy 2005; Gannon I, II, IV, VII), other rulings on the timeline only; six weightings in full and five in a table; the expiration in both "At a glance" and "What to watch"; the special education share uses the 65.3 percent approved for FY 2027. Details are in `research/kansas/claims.md`.
-- **Kansas sites that block automated requests:** kscourts.gov and kslpa.gov. Do not work around them. The owner downloaded the Gannon opinions after 304 Kan. by hand; cite them to the court's case page, labeled primary. The opinion PDFs and `research/kansas/source-text/` are not in the repository.
-- **Revenue shares on every state page (owner, 2026-12-20):** use NCES, not Shanker. Give the state, local and federal amounts and shares for the latest year, in whole dollars, plus the per-student chart. Amounts come from the NCES "Revenues and Expenditures" report (tables 1, 2 and 4); USAFacts uses the same data and prints the shares. `kansas.md` is the model; the chart styles are `.shares` in `site.css`. All seven states have it as of 2026-12-20. Illinois and Washington also keep their state agency's own shares, labeled as a different measure. The Shanker profile stays linked in the facts box.
-- **Dollar amounts (owner, 2026-12-20):** write budget figures in full ($3,917,447,814, not $3,917.4 million).
-- New Jersey decisions (2026-12-18): six case pop-ups (Robinson I; Abbott II, IV, V, XX, XXI), other rulings on the timeline only; revenue split now uses NCES (above); SFRA is cited to the session law.
-- **Design:** J · Scholarly Swiss leads (H close behind). J is still a static draft built by `design-mockups/build4.mjs` from dev-server snapshots (`design-mockups/src/*.raw.html`); the live Astro templates are unchanged. The J Percent of Adequacy bullet-chart graphic is to be revisited.
-- **Court opinions:** cite the Harvard Caselaw Access Project (HCAP) copy as an authoritative source ("via Harvard Caselaw Access Project" in the source title). Do not flag HCAP quotes for recheck against official reporters (owner, 2026-12-18).
-- Start Claude Code in this folder (not the parent `Desktop/Claude`) so the project agents `source-researcher`, `lay-reader` and `link-checker` load by name.
-
-To do, in order:
-1. ~~Fill in California and add it to draft J.~~ Done 2026-12-18. All five pilot states and Florida are now `in-review`.
-2. Decide whether to port J into the real Astro templates (fonts stored with the site, not Google Fonts) and revisit the Percent of Adequacy graphic.
-3. Next week: the Illinois EBF District Explorer link.
-4. Remaining open questions: Illinois 4 (2017 CPS suit; PTELL county count 38 vs 39 and "non-home rule"; Chicago Urban League board approval and dismissal order; District Explorer link). California none. Washington none. Kansas 2 (task force report; special education suit). New Jersey: none (all resolved by the owner 2026-12-18). See `open_questions` in each state file and `research/<state>/claims.md`.
-
-## Parallel sessions and worktrees (decided 2026-12-18)
-
-Each new state gets its own worktree and branch, so sessions do not share files. The main folder stays on `main`.
-
-| Folder (under `00-inbox/`) | Branch | Dev server (`.claude/launch.json`) |
-|---|---|---|
-| `school-finance-atlas` | `main` | `atlas`, port 4321 |
-| `school-finance-atlas-california` | `california` | `atlas-california`, port 4322 |
-| `school-finance-atlas-kansas` | `kansas` | `atlas-kansas`, port 4324 |
-
-- **A state session edits only its own files:** `src/content/states/<state>.md` and `research/<state>/`.
-- **Shared files are edited only in the main folder, after the state is merged:** `CLAUDE.md`, everything in `design-mockups/` (including the draft J builder and snapshots), `src/` templates and styles, `scripts/` and `.claude/`. A state session that needs a shared change notes it in `research/<state>/claims.md`.
-- **Only one session merges into `main`,** and only when the owner says so. Pushing is a separate approval.
-- Start each session in the worktree's own folder. Use that folder's port; port 4321 shows the main folder, not the branch.
-- New worktree: `git worktree add ../school-finance-atlas-<state> -b <state> main`, then `npm ci`, with a new port added to `launch.json` in the main folder first.
-- After a state is merged and added to draft J, its worktree can be removed with `git worktree remove` (owner's approval).
+- **One session takes a state from start to finish,** in this folder, on a branch named for the state. Subagents gather sources, so the packet does not fill the session's context.
+- **No handoff files.** Progress goes in a "Progress" list at the top of `research/<place>/claims.md`. A new session resumes from that and `STATUS.md`. If a session has to be split, split it after the source packet is checked.
+- **Only one session writes in this folder at a time.** Check `git status` and the branch before editing.
+- **Use a worktree only when two states are being built at once:** `git worktree add ../school-finance-atlas-<state> -b <state> main`, then `npm ci`, with its own port in `.claude/launch.json`. That session edits only its own state file and `research/<state>/`. Before removing a worktree, copy its `source-text/` and PDFs here, because Git ignores them.
+- **Owner approval:** commit, merge, push and worktree removal each need the owner's yes. Add files by name.
 
 ## Editorial standards
 
@@ -169,28 +157,21 @@ These are non-negotiable.
 - **Plain declarative sentences.** No adjectives doing the work of evidence.
 - **Every claim has a source.** Prefer primary sources: statutes, bills, court opinions, state agency documents. Secondary sources (ECS, Shanker, Education Law Center, academic work) are allowed for context and must be labeled as such.
 - **Never invent anything.** No citation, case name, year, holding, or dollar figure may be invented. If a fact cannot be verified, leave it out and add it to the state's open-questions list.
+- **Court opinions:** cite the Harvard Caselaw Access Project (HCAP) copy as an authoritative source ("via Harvard Caselaw Access Project" in the source title). Do not flag HCAP quotes for recheck against official reporters. For opinions not in HCAP, cite the court's official copy, labeled primary (owner, 2026-12-18).
+- **Blocked sites:** if a site refuses automated requests, do not work around it. Use the route it offers, or list what is needed for the owner to open by hand. Report it as "blocked, check by hand," not as a dead link.
+- **Revenue shares on every state page (owner, 2026-12-20):** use NCES, not Shanker. Give the state, local and federal amounts and shares for the latest year, in whole dollars, plus the per-student chart. Amounts come from the NCES "Revenues and Expenditures" report (tables 1, 2 and 4); USAFacts uses the same data and prints the shares. `kansas.md` is the model; the chart styles are `.shares` in `site.css`. All seven states have it as of 2026-12-20. Illinois and Washington also keep their state agency's own shares, labeled as a different measure. The Shanker profile stays linked in the facts box.
+- **Dollar amounts (owner, 2026-12-20):** write budget figures in full ($3,917,447,814, not $3,917.4 million).
 - **Cases are described, not applied.** Say what a court held and what changed in funding, in the past tense. Never say what the law requires of a reader.
 - **Every page shows its date.** Each page displays its as-of date and links to its sources.
 - **Site-wide disclaimer.** The site carries this notice: "For general information. Not legal advice. Laws and appropriations change; check the primary sources linked on each page."
 
-## Production workflow (decided 2026-12-17)
+## Production workflow
 
-Order: Illinois first, end to end; then the design pass against the real Illinois content; then the other four states on that design.
+The steps are in `docs/state-workflow.md`: source packet, draft, claim table, lay-reader pass, link check, status.
 
-For each state:
+Judgment stays in the main session: what counts as verified, all page text, diagrams, and design. Subagents fetch and report; they never write state files. Mechanical checks (required fields, section order, no unauthorized `published`) are code that runs on every build, not a model.
 
-1. **Source packet.** The `source-researcher` subagent (Sonnet) gathers primary sources and writes `research/<state>/sources.md`: exact quoted passages, pinpoint citations, URLs, and access dates. It does not draft page text.
-2. **Draft.** The main session (Opus) writes the page only from the source packet. Anything not supported by a quoted passage goes to `open_questions`, not the page.
-3. **Claim table.** The main session writes `research/<state>/claims.md`: each factual sentence on the page, the source passage that supports it, and the verification status. This is what the human reviewer checks.
-4. **Lay-reader pass.** The `lay-reader` subagent (Sonnet) reads the draft as a smart non-specialist and flags jargon, undefined terms, and places it got lost. The main session revises.
-5. **Link check.** The `link-checker` subagent (Haiku) checks every URL in the state file.
-6. **Status.** Set `status: in-review`. Only the owner sets `published` and `reviewed_by`.
-
-Judgment stays in the main session: what counts as verified, all page text, diagrams, and design. Subagents fetch and report; they never write state files.
-
-Mechanical checks (required fields, section order, no unauthorized `published`) are code that runs on every build, not a model.
-
-A shared glossary page defines recurring terms; state pages link to it.
+A shared glossary page will define recurring terms; state pages will link to it.
 
 ## Human review gate
 
@@ -200,9 +181,7 @@ Claude may draft and update state files, but only a human can approve them for p
 - Claude may never set `status: published` and may never fill in `reviewed_by`.
 - The site shows only published pages. Drafts are visible locally for review.
 
-## Recommended stack
-
-Confirm these with the owner at the first session before scaffolding.
+## Stack
 
 - **Astro** static site with content collections. Schema validation enforces the required fields above.
 - **Plain CSS** with an accessible, readable type scale. No heavy UI framework.
@@ -215,15 +194,6 @@ Confirm these with the owner at the first session before scaffolding.
 - **Nightly or weekly check job.** Fetch each state's source URLs, flag dead links and changed pages, and open a GitHub issue per flagged state. It never edits content by itself. Report hosts that refuse automated requests (for example leginfo.legislature.ca.gov and www.cde.ca.gov) as "blocked, check by hand," not as dead links.
 - **Annual review.** Each state gets a review after its legislative session ends. The as-of date drives an "older than 12 months" warning on the page.
 - **Change log page.** Generated from Git history.
-
-## First session in Claude Code
-
-1. Confirm the stack and repository name with the owner.
-2. Create the GitHub repository `jdroseboom/school-finance-atlas` and connect it to this folder.
-3. Scaffold the Astro site, the content schema, the state page template, and the home page.
-4. Create the five pilot state files with `status: draft`. Fill the front matter only from verified primary sources and leave unknown fields empty.
-5. Run the site locally and show the owner the Illinois page.
-6. Deploy to GitHub Pages and confirm the interim address works.
 
 ## Open decisions
 

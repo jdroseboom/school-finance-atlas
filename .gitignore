@@ -6,3 +6,6 @@ dist/
 research/**/*.pdf
 # Saved source texts, used by the quote checks, stay on this computer too
 research/**/source-text/
+# Local working notes and a design skill's output
+notes/
+.taste-skill/

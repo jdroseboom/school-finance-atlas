@@ -1,4 +1,4 @@
-"""usage: python3 -I check-pages.py sources.md source-text  -- does each opinion quote start on the page its label cites?"""
+"""usage: python3 -I scripts/sources/check-pages.py <sources.md> <source-text folder>  (Kansas file names only; adjust the filter for another state) -- does each opinion quote start on the page its label cites?"""
 import re,sys,os
 t=open(sys.argv[1]).read().split('\n'); d=sys.argv[2]; ws=lambda s:re.sub(r'\s+',' ',s).strip()
 def pages(f):

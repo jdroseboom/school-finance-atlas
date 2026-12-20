@@ -11,17 +11,6 @@
         "4321"
       ],
       "port": 4321
-    },
-    {
-      "name": "atlas-california",
-      "runtimeExecutable": "/Users/johnroseboom/.local/bin/node",
-      "runtimeArgs": [
-        "node_modules/astro/bin/astro.mjs",
-        "dev",
-        "--port",
-        "4322"
-      ],
-      "port": 4322
     }
   ]
 }

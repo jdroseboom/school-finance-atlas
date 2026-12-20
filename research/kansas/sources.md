@@ -20,8 +20,8 @@ Compiled by: three source-researcher runs (Part A, formula and current figures; 
 
 ## Verification
 
-- **Quotes:** `node research/kansas/tools/check-quotes.mjs research/kansas/sources.md` compares each blockquote with its source text after collapsing whitespace. Result on 2026-12-19: 776 checked, 0 missing (Part A 179, Part B 180, Part C 396, Part D 21). The script was tested on a copy with two altered quotes and caught both.
-- **Court page numbers:** `python3 -I research/kansas/tools/check-pages.py research/kansas/sources.md research/kansas/source-text` compares each opinion quote with the page cited. 376 match. 5 print as differing because the same opening words also appear on an earlier page; the cited pages were checked and are right. 30 could not be tested by script.
+- **Quotes:** `node scripts/sources/check-quotes.mjs research/kansas/sources.md` compares each blockquote with its source text after collapsing whitespace. Result on 2026-12-19: 776 checked, 0 missing (Part A 179, Part B 180, Part C 396, Part D 21). The script was tested on a copy with two altered quotes and caught both.
+- **Court page numbers:** `python3 -I scripts/sources/check-pages.py research/kansas/sources.md research/kansas/source-text` compares each opinion quote with the page cited. 376 match. 5 print as differing because the same opening words also appear on an earlier page; the cited pages were checked and are right. 30 could not be tested by script.
 
 ---
 

@@ -1,0 +1,42 @@
+# Building a state page
+
+One session does all of this, in the main folder, on a branch named for the state. Record each finished step under "Progress" at the top of `research/<state>/claims.md`.
+
+## 1. Set up
+
+- Check `git status` and that no other session is working in this folder. Create the branch from `main`.
+- Ask the owner any scope questions one at a time, each with a recommendation. Record the answers in `claims.md`.
+- Test the official sites with one plain request each. Note which ones refuse.
+
+## 2. Source packet
+
+- Run `source-researcher` in parts, at the same time: (A) formula and current figures, (B) revenue and reform legislation, (C) court cases. Give each the list of blocked sites and its own output file, `research/<state>/part-a.md` and so on.
+- Join the parts into `research/<state>/sources.md`, with the retrieval notes, cautions and verification at the top. Delete the part files. `research/kansas/sources.md` is the model for layout.
+- Run `node scripts/sources/check-quotes.mjs research/<state>/sources.md`. Fix every MISSING or NO FILE line.
+- Propose which cases get pop-ups and which go on the timeline only. The owner chooses.
+
+## 3. Draft
+
+- Read `src/content/states/illinois.md` in full first, for register.
+- Write `src/content/states/<state>.md` only from the packet, with `packet.mjs list`, `show` and `find`. Anything not supported by a quoted passage goes to `open_questions`.
+- Include a diagram of the mechanism, and the NCES revenue shares with the per-student chart (`kansas.md` is the model).
+
+## 4. Claim table
+
+Write `research/<state>/claims.md`: each factual sentence, the packet section that supports it, and its status. Then run:
+
+`python3 -I scripts/sources/check-page.py src/content/states/<state>.md research/<state>/sources.md`
+
+It lists quotations and figures on the page that are not in the packet's quotes. Explain or fix each one.
+
+## 5. Reviews
+
+- `lay-reader` on the draft. Treat its notes as requests to define terms, not to simplify. Reread `illinois.md` before revising.
+- `link-checker` on the draft. List blocked links for the owner to open by hand.
+- `npm run check`, then the page in a browser at desktop and phone width: diagram, tables, timeline and every pop-up.
+
+## 6. Finish
+
+- Ask the owner about open questions one at a time. Set `status: in-review`.
+- After the owner approves the merge: merge, follow `docs/draft-j.md`, and update `STATUS.md`.
+- Ask before pushing. A push updates the public review copy.

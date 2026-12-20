@@ -1,7 +1,10 @@
-// usage: node check-quotes.mjs <packet.md>
+// usage: node scripts/sources/check-quotes.mjs research/<state>/sources.md [--labels]
+// Reads the saved texts in source-text/ beside the packet.
 // Every blockquote in a "### " source must appear word for word (whitespace collapsed) in that source's File.
-import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
-const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'source-text');
+import fs from 'node:fs'; import path from 'node:path'; 
+if (!process.argv[2]) { console.error('usage: node scripts/sources/check-quotes.mjs research/<state>/sources.md [--labels]'); process.exit(2); }
+const dir = path.join(path.dirname(path.resolve(process.argv[2])), 'source-text');
+if (!fs.existsSync(dir)) { console.error(`No saved source texts at ${dir}; the quotes cannot be rechecked.`); process.exit(2); }
 const ws = s => s.replace(/[\s\u00a0]+/g, ' ').trim();
 const cache = {};
 const load = f => cache[f] ??= ws(fs.readFileSync(path.join(dir, f), 'utf8')
