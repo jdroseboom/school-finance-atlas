@@ -231,4 +231,4 @@ Port 4324, at 1,024, 1,280 and 375 pixels. All 26 pop-ups open, and each same-ye
 | Money section incomplete; find local and federal shares | Added NCES amounts and shares for 2023-24, from the USAFacts page the owner found and the NCES report behind it. Added local and federal paragraphs. Added the state's retirement contributions, the sixth area of state aid, which the first draft omitted. This replaces the decision to use Shanker's state share |
 | Amounts in truncated millions | Budget figures are now whole dollars. The table compares two approved years, because the report prints the 2024-25 actual amounts only in thousands |
 
-**Shared change needed:** `design-mockups/src/extract.mjs` (lines 27 and 86) ends the draft J headline at the first period followed by a space, so "K.S.A." cuts it off. Split only before a capital letter.
+**Shared change needed:** `design-mockups/src/extract.mjs` (lines 27 and 86) ends the draft J headline at the first period followed by a space, so "K.S.A." cuts it off. Split only before a capital letter. Done 2026-12-20; it also repairs New Jersey's headline.

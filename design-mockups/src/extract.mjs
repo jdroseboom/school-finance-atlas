@@ -8,6 +8,9 @@ const home = body(path.join(here, 'home.raw.html'));
 const il = body(path.join(here, 'il.raw.html'));
 const cut = (h, a, b) => { const i = h.indexOf(a); const j = b ? h.indexOf(b, i) : h.length; return h.slice(i, j); };
 
+// A sentence ends before a capital letter, so citations such as "K.S.A. 72-5131" are not cut off.
+const sentenceEnd = /\. (?=[A-Z])/;
+
 export const links = (h, pages = []) => pages.reduce((a, st) => a.replaceAll(`/school-finance-atlas/states/${st}/`, `${st}.html`), h)
   .replace(/\/school-finance-atlas\/countries\/([a-z-]+)\//g, '$1.html')
   .replaceAll('/school-finance-atlas/states/illinois/', 'illinois.html')
@@ -24,7 +27,7 @@ export const footer = cut(home, '<footer');
 export const facts = cut(il, '<dl class="facts">', '</dl>') + '</dl>';
 export const factList = [...facts.matchAll(/<div><dt>(.*?)<\/dt><dd>(.*?)<\/dd><\/div>/g)].map(([, dt, dd]) => ({ dt, dd }));
 export const glance = (cut(il, '<h2 id="at-a-glance">', '<h2 id="how-the-formula-works">').match(/<p>([\s\S]*?)<\/p>/) || [])[1];
-export const first = glance.split('. ')[0] + '.';
+export const first = glance.split(sentenceEnd)[0] + '.';
 export const states = [...statesSec.matchAll(/<a href="([^"]+)"><span class="state-list__name">([^<]+)<\/span>(?:<span class="state-list__type">([^<]+)<\/span>)?<span class="tag">([^<]+)<\/span>/g)]
   .map(([, href, name, type, status]) => ({ href, name, type, status }));
 export const abbr = { California: 'CA', Florida: 'FL', Illinois: 'IL', Kansas: 'KS', 'New Jersey': 'NJ', Texas: 'TX', Washington: 'WA' };
@@ -83,7 +86,7 @@ export function statePage(file, { method = 'how-the-formula-works', map = '<figu
   return {
     rest, facts,
     factList: [...facts.matchAll(/<div><dt>(.*?)<\/dt><dd>(.*?)<\/dd><\/div>/g)].map(([, dt, dd]) => ({ dt, dd })),
-    first: g.split('. ')[0] + '.',
+    first: g.split(sentenceEnd)[0] + '.',
     smallMap: cut(h, map, '</figure>') + '</figure>',
     asOf: asOfOf(h), date: t[2], status: (h.match(/Status: ([a-z-]+)\./) || [])[1],
   };
