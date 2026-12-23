@@ -3,6 +3,8 @@ import { mapStates, borders, VIEWBOX } from '../usmap';
 import { href } from '../lib';
 interface Props { pages: { id: string; abbr: string; status: string }[]; current?: string; compact?: boolean }
 const { current, compact = false } = Astro.props;
+// Hawaii is small islands: the whole inset is its link, and its label sits in the water.
+const INSET = { hawaii: { hit: { x: 208, y: 518, width: 132, height: 90 }, label: [248, 590] } } as Record<string, { hit: Record<string, number>; label: [number, number] }>;
 const byId = new Map(Astro.props.pages.map((p) => [p.id, p]));
 ---
 <figure class:list={["usmap", { "usmap--compact": compact }]}>
@@ -10,10 +12,13 @@ const byId = new Map(Astro.props.pages.map((p) => [p.id, p]));
     <title id="usmap-title">{compact ? "Jump to another state. States with a page are highlighted and link to it." : "Map of the United States. States with a page are highlighted and link to it."}</title>
     {mapStates.map((s) => {
       const p = byId.get(s.slug);
+      const inset = INSET[s.slug];
+      const [x, y] = inset?.label ?? s.centroid;
       return p ? (
         <a href={href(`states/${s.slug}/`)} class:list={["st on", { current: s.slug === current }]} aria-current={s.slug === current ? "page" : undefined} aria-label={`${p.abbr}: ${s.name}${p.status !== "published" ? `, ${p.status}` : ""}`}>
+          {inset && <rect {...inset.hit} fill="transparent" pointer-events="all" />}
           <path d={s.d} />
-          <text x={s.centroid[0]} y={s.centroid[1]} aria-hidden="true">{p.abbr}</text>
+          <text x={x} y={y} class:list={{ off: inset }} aria-hidden="true">{p.abbr}</text>
         </a>
       ) : <path class="st" d={s.d} aria-hidden="true" />;
     })}
