@@ -34,6 +34,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 .usmap a.st path { fill: var(--navy); }
 .usmap a.st:hover path, .usmap a.st:focus-visible path { fill: var(--gold); }
 .usmap text { fill: #fff; font-family: var(--font-sans); font-weight: 700; }
+.usmap text.off { fill: var(--navy); }
 .usmap figcaption { color: var(--ink-muted); font-size: var(--step--1); }
 .usmap a.st.current path { fill: var(--gold); }
 .frmap { justify-self: start; }

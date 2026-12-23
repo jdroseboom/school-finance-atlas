@@ -30,7 +30,7 @@ export const glance = (cut(il, '<h2 id="at-a-glance">', '<h2 id="how-the-formula
 export const first = glance.split(sentenceEnd)[0] + '.';
 export const states = [...statesSec.matchAll(/<a href="([^"]+)"><span class="state-list__name">([^<]+)<\/span>(?:<span class="state-list__type">([^<]+)<\/span>)?<span class="tag">([^<]+)<\/span>/g)]
   .map(([, href, name, type, status]) => ({ href, name, type, status }));
-export const abbr = { California: 'CA', Florida: 'FL', Illinois: 'IL', Kansas: 'KS', 'New Jersey': 'NJ', 'New York': 'NY', 'North Carolina': 'NC', Texas: 'TX', Washington: 'WA' };
+export const abbr = { California: 'CA', Florida: 'FL', Hawaii: 'HI', Illinois: 'IL', Kansas: 'KS', 'New Jersey': 'NJ', 'New York': 'NY', 'North Carolina': 'NC', Texas: 'TX', Washington: 'WA' };
 export const lede = 'Plain-language guides to how each state pays for its public schools: the funding formula, the statute that enacts it, the reform history, and the court cases that shaped it.';
 export const headline = 'The law behind school funding, state by state.';
 const asOfOf = (h) => { const m = h.match(/<time datetime="([\d-]+)">([^<]+)<\/time>/); return `<p class="v-asof">Content as of <time datetime="${m[1]}">${m[2]}</time></p>`; };

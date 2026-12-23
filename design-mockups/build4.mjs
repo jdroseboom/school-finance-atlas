@@ -15,6 +15,7 @@ const CA = X.statePage('ca.raw.html');
 const KS = X.statePage('ks.raw.html');
 const NY = X.statePage('ny.raw.html');
 const NC = X.statePage('nc.raw.html');
+const HI = X.statePage('hi.raw.html');
 const FR = X.statePage('fr.raw.html', { method: 'how-the-money-is-allocated', map: '<figure class="frmap"' });
 const jArticle = (name, P, rest, kind = 'states') => `
 <header class="v-head"><a class="v-brand" href="index.html" rel="home">School Finance Atlas</a>${X.nav}</header>
@@ -72,7 +73,7 @@ const paGraphic = `<figure class="diagram v-pa" aria-labelledby="ebf-eq-cap">
 
 const V = {
   'j-scholarly-swiss': {
-    label: 'J · Scholarly Swiss', round: 'UI/UX Pro Max, round 4', pages: ['washington', 'new-jersey', 'florida', 'texas', 'california', 'kansas', 'new-york', 'north-carolina'],
+    label: 'J · Scholarly Swiss', round: 'UI/UX Pro Max, round 4', pages: ['washington', 'new-jersey', 'florida', 'texas', 'california', 'kansas', 'new-york', 'north-carolina', 'hawaii'],
     more: {
       washington: { title: 'Washington', inner: () => jArticle('Washington', WA, WA.rest) },
       'new-jersey': { title: 'New Jersey', inner: () => jArticle('New Jersey', NJ, NJ.rest) },
@@ -82,6 +83,7 @@ const V = {
       kansas: { title: 'Kansas', inner: () => jArticle('Kansas', KS, KS.rest) },
       'new-york': { title: 'New York', inner: () => jArticle('New York', NY, NY.rest) },
       'north-carolina': { title: 'North Carolina', inner: () => jArticle('North Carolina', NC, NC.rest) },
+      hawaii: { title: 'Hawaii', inner: () => jArticle('Hawaii', HI, HI.rest) },
       france: { title: 'France', inner: () => jArticle('France', FR, FR.rest, 'countries') },
     },
     fonts: 'family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400',
