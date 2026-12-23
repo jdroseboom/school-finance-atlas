@@ -14,6 +14,7 @@ const TX = X.statePage('tx.raw.html');
 const CA = X.statePage('ca.raw.html');
 const KS = X.statePage('ks.raw.html');
 const NY = X.statePage('ny.raw.html');
+const NC = X.statePage('nc.raw.html');
 const FR = X.statePage('fr.raw.html', { method: 'how-the-money-is-allocated', map: '<figure class="frmap"' });
 const jArticle = (name, P, rest, kind = 'states') => `
 <header class="v-head"><a class="v-brand" href="index.html" rel="home">School Finance Atlas</a>${X.nav}</header>
@@ -27,7 +28,7 @@ const jArticle = (name, P, rest, kind = 'states') => `
     <dl>${P.factList.map((f) => `<div><dt>${f.dt}</dt><dd>${f.dd}</dd></div>`).join('')}</dl>
   </aside>
   <div class="v-art__map">${P.smallMap}</div>
-  <div class="v-cite"><p class="v-cite__h">Cite this page</p><p class="v-cite__text">${citeFor(name, name.toLowerCase(), P.date, kind)}</p></div>
+  <div class="v-cite"><p class="v-cite__h">Cite this page</p><p class="v-cite__text">${citeFor(name, name.toLowerCase().replaceAll(' ', '-'), P.date, kind)}</p></div>
 </header>
 ${rest}
 </main>`;
@@ -71,7 +72,7 @@ const paGraphic = `<figure class="diagram v-pa" aria-labelledby="ebf-eq-cap">
 
 const V = {
   'j-scholarly-swiss': {
-    label: 'J · Scholarly Swiss', round: 'UI/UX Pro Max, round 4', pages: ['washington', 'new-jersey', 'florida', 'texas', 'california', 'kansas', 'new-york'],
+    label: 'J · Scholarly Swiss', round: 'UI/UX Pro Max, round 4', pages: ['washington', 'new-jersey', 'florida', 'texas', 'california', 'kansas', 'new-york', 'north-carolina'],
     more: {
       washington: { title: 'Washington', inner: () => jArticle('Washington', WA, WA.rest) },
       'new-jersey': { title: 'New Jersey', inner: () => jArticle('New Jersey', NJ, NJ.rest) },
@@ -80,6 +81,7 @@ const V = {
       california: { title: 'California', inner: () => jArticle('California', CA, CA.rest) },
       kansas: { title: 'Kansas', inner: () => jArticle('Kansas', KS, KS.rest) },
       'new-york': { title: 'New York', inner: () => jArticle('New York', NY, NY.rest) },
+      'north-carolina': { title: 'North Carolina', inner: () => jArticle('North Carolina', NC, NC.rest) },
       france: { title: 'France', inner: () => jArticle('France', FR, FR.rest, 'countries') },
     },
     fonts: 'family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400',
