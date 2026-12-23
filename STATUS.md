@@ -27,8 +27,8 @@ Open questions are in each page's `open_questions`. Owner rulings are in `resear
 3. Kansas: use the task force's own report (due January 11, 2027); check for a special education suit before publication; recheck during the 2027 session.
 4. Texas: check the Midland ISD v. Morath docket; add the 2026-27 special education weights when TEA publishes them.
 5. France: update "What to watch" when the 2027 finance act is promulgated.
-7. New York: check for a ruling on the Maisto remedy (argued September 15, 2026) and recheck the page after the 2027-28 budget, since the 2 percent minimum, high tax aid and academic enhancement aid are written only through 2026-27.
 6. Illinois: add a short subsection on how Chicago raises local school revenue, matching the New York page's Big Five subsection (owner, 2026-12-20; later date).
+7. New York: check for a ruling on the Maisto remedy (argued September 15, 2026) and recheck the page after the 2027-28 budget, since the 2 percent minimum, high tax aid and academic enhancement aid are written only through 2026-27.
 
 ## Review copy
 
@@ -48,7 +48,6 @@ Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ a
 - New Jersey decisions (2026-12-18): six case pop-ups (Robinson I; Abbott II, IV, V, XX, XXI), other rulings on the timeline only; revenue split now uses NCES (see "Revenue shares" in `CLAUDE.md`); SFRA is cited to the session law.
 - **Design:** J · Scholarly Swiss leads (H close behind). J is still a static draft built by `design-mockups/build4.mjs` from dev-server snapshots (`design-mockups/src/*.raw.html`); the live Astro templates are unchanged. The J Percent of Adequacy bullet-chart graphic is to be revisited.
 - **France** (first country outside the United States) is `in-review`, content as of 2026-12-19, and rendered in draft J (`france.html`). It lives in the `countries` collection at `/countries/france/`, and its second heading is "How the money is allocated". All owner decisions are in `research/france/claims.md`. legifrance.gouv.fr and education.gouv.fr refuse automated requests; use the DILA open data, https://echanges.dila.gouv.fr/OPENDATA/.
-
 - **New York** (eighth state, outside the pilot) is `in-review`, content as of 2026-12-20, merged to `main` and rendered in draft J (`new-york.html`). No open questions remain. Decisions (2026-12-20): Foundation Aid in full with a table for the other aids; a Big Five subsection on local revenue; the levy cap in the text and STAR in a box, following Illinois's PTELL box; six case pop-ups (Levittown; CFE I, II and III; Aristy-Farer; Maisto), with R.E.F.I.T., Hussein and the 2021 NYSER stay on the timeline only. Details are in `research/new-york/claims.md`.
 - **New York sites that block automated requests:** www.nycourts.gov and www.budget.ny.gov. The Third Department's own decisions host, decisions.courts.state.ny.us, answers plain requests. The owner downloaded the Division of the Budget's FY 2027 mid-year update by hand. The legislation.nysenate.gov API needs a key; use the www.nysenate.gov law and bill pages. The downloaded PDFs (`research/new-york/dl/`) and `source-text/` are not in the repository.
 - **Dev server:** the site's base path is `/school-finance-atlas/`; a page requested without it returns 404.

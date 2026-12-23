@@ -73,7 +73,7 @@ The five pilot states, all on the same template, are drafted and in review. The 
 | California | Weighted student funding (LCFF) |
 | Washington | A recent adequacy lawsuit that forced new legislation (McCleary). Confirmed as the fifth pilot state 2026-12-18 (Kansas was the alternate; it was added outside the pilot later) |
 
-Kansas and Florida were added outside the pilot, on the same template; see `STATUS.md`. France is the first country page.
+Other states and countries are added on the same template; `STATUS.md` lists them.
 
 Illinois will later link to the Illinois EBF District Explorer, a separate district-level data tool built in another session.
 
@@ -88,7 +88,7 @@ state: Illinois
 abbreviation: IL
 status: draft            # draft | in-review | published
 as_of: 2026-12-17        # date the content was last verified
-reviewed_by: JD Roseboom # human reviewer; required before published
+reviewed_by: ""          # the owner fills this in; required before published
 formula_type: ""         # e.g., evidence-based adequacy, foundation, weighted student funding
 enacting_statute:
   name: ""
@@ -113,7 +113,7 @@ sources:
     accessed: 2026-12-17
 ```
 
-Body sections, in this order:
+Body sections, in this order (country pages use "How the money is allocated" for the second):
 
 1. At a glance (3-4 sentences)
 2. How the formula works
@@ -121,12 +121,12 @@ Body sections, in this order:
 4. Reform history
 5. Key cases
 6. What to watch
-7. Sources
+
+Sources are not a body section; the page template generates them from front matter.
 
 Decided 2026-12-17:
 
 - **Diagrams are allowed** in "How the formula works" and elsewhere. The site is a broad public resource, not only for school finance researchers, so use a diagram wherever it helps a non-specialist follow the mechanism.
-- ~~Each key case gets a short paragraph and a case-table row.~~ Superseded below.
 
 Decided 2026-12-17 (design pass, direction B "Field guide"):
 
@@ -135,7 +135,7 @@ Decided 2026-12-17 (design pass, direction B "Field guide"):
 - **Key cases are pop-ups, not a table.** `key_cases[]` gains `short_name` and `detail`; the body "Key cases" section is a short intro plus a generated list of case buttons.
 - **Every key case must appear on the timeline** (same year). `scripts/check-content.mjs` enforces this.
 - **"On this page" is a sticky dropdown**, not a sidebar.
-- **Sources are generated** from front matter. State files have no "## Sources" body section; secondary sources are tagged.
+- **Secondary sources are tagged** in the generated source list.
 - **Callout boxes** (`<aside class="callout">`) are allowed for side explanations such as Illinois's PTELL box.
 - **To revisit** with the design repos: the formula equation graphic.
 
@@ -159,7 +159,7 @@ These are non-negotiable.
 - **Never invent anything.** No citation, case name, year, holding, or dollar figure may be invented. If a fact cannot be verified, leave it out and add it to the state's open-questions list.
 - **Court opinions:** cite the Harvard Caselaw Access Project (HCAP) copy as an authoritative source ("via Harvard Caselaw Access Project" in the source title). Do not flag HCAP quotes for recheck against official reporters. For opinions not in HCAP, cite the court's official copy, labeled primary (owner, 2026-12-18).
 - **Blocked sites:** if a site refuses automated requests, do not work around it. Use the route it offers, or list what is needed for the owner to open by hand. Report it as "blocked, check by hand," not as a dead link.
-- **Revenue shares on every state page (owner, 2026-12-20):** use NCES, not Shanker. Give the state, local and federal amounts and shares for the latest year, in whole dollars, plus the per-student chart. Amounts come from the NCES "Revenues and Expenditures" report (tables 1, 2 and 4); USAFacts uses the same data and prints the shares. `kansas.md` is the model; the chart styles are `.shares` in `site.css`. All seven states have it as of 2026-12-20. Illinois and Washington also keep their state agency's own shares, labeled as a different measure. The Shanker profile stays linked in the facts box.
+- **Revenue shares on every state page (owner, 2026-12-20):** use NCES, not Shanker. Give the state, local and federal amounts and shares for the latest year, in whole dollars, plus the per-student chart. Amounts come from the NCES "Revenues and Expenditures" report (tables 1, 2 and 4); USAFacts uses the same data and prints the shares. `kansas.md` is the model; the chart styles are `.shares` in `site.css`. Illinois and Washington also keep their state agency's own shares, labeled as a different measure. The Shanker profile stays linked in the facts box.
 - **Dollar amounts (owner, 2026-12-20):** write budget figures in full ($3,917,447,814, not $3,917.4 million).
 - **Cases are described, not applied.** Say what a court held and what changed in funding, in the past tense. Never say what the law requires of a reader.
 - **Every page shows its date.** Each page displays its as-of date and links to its sources.
