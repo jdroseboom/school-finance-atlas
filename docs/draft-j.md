@@ -14,5 +14,5 @@ Run from the main folder, on `main`, with the `atlas` dev server on port 4321.
    - save every other state page again, with the first command in step 1. Each page carries its own small map, so the new state is not a link there until that page is saved again (owner's rule, 2026-12-21)
 3. Run `node design-mockups/build4.mjs`. For a new state, `git diff` on the other state pages should show only the new map link; look into anything else before going on.
 4. For a new state, check that the home page and every other state page in `design-mockups/j-scholarly-swiss/` link to it: `grep -L 'href="<state>.html" class="st on"' design-mockups/j-scholarly-swiss/*.html` should list only the new page itself and `france.html`.
-5. Check the new page, the home page, France and the "Other Countries" menu in a browser.
+5. Check the new page, the home page, France and the "State Guides" and "International Guides" menus in a browser.
 6. Run `npm run build`. It writes the review copy to `dist/review/` and stops if a local address or note is left in.

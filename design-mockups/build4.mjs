@@ -21,7 +21,7 @@ const jArticle = (name, P, rest, kind = 'states') => `
 <header class="v-head"><a class="v-brand" href="index.html" rel="home">School Finance Atlas</a>${X.nav}</header>
 <main id="main" tabindex="-1">
 <header class="v-grid v-art">
-  <p class="v-kicker"><a href="index.html#${kind}">${kind === 'states' ? 'State' : 'Country'} guides</a> / ${name}</p>
+  <p class="v-kicker"><a href="index.html#${kind}">${kind === 'states' ? 'State' : 'International'} guides</a> / ${name}</p>
   <h1>${name}</h1>
   <p class="v-art__sub">${P.first}</p>
   <aside class="v-meta" aria-label="About this page">
@@ -95,19 +95,30 @@ const V = {
   <h1 id="hero-h">${X.headline}</h1>
   <p class="v-lede">${X.lede}</p>
   <div class="v-hero__map">${X.bigMap}
-    <details class="v-countries"><summary>Other Countries</summary><ul><li><a href="france.html">France</a></li></ul></details>
+    <div class="v-drops">
+      <details class="v-drop" id="states" name="guides"><summary>State Guides</summary><ul>${S.map((s) => `<li><a href="${s.href}">${s.name}</a></li>`).join('')}</ul></details>
+      <details class="v-drop" id="countries" name="guides"><summary>International Guides</summary><ul><li><a href="france.html">France</a></li></ul></details>
+    </div>
   </div>
 </section>
-<section id="states" class="v-grid v-toc" aria-labelledby="states-h">
-  <h2 id="states-h">State guides</h2>
-  <ol>${S.map((s) => `<li><a href="${s.href}"><span class="v-toc__ab">${X.abbr[s.name]}</span><span class="v-toc__name">${s.name}</span><span class="v-toc__type">${s.type || 'Formula type not yet recorded'}</span><span class="v-toc__status">${s.status}</span></a></li>`).join('')}</ol>
-</section>
-<section id="countries" class="v-grid v-toc" aria-labelledby="countries-h">
-  <h2 id="countries-h">Country guides</h2>
-  <ol><li><a href="france.html"><span class="v-toc__ab">FR</span><span class="v-toc__name">France</span><span class="v-toc__type">${FR.factList[0].dd}</span><span class="v-toc__status">${FR.status}</span></a></li></ol>
-</section>
 ${X.howSec('v-grid v-how--swiss')}
-</main>`,
+</main>
+<script>
+// Links to #states or #countries open that menu. Escape, or a click elsewhere, closes it.
+const drops = [...document.querySelectorAll('.v-drop')];
+const openFor = (hash) => { const d = drops.find((x) => '#' + x.id === hash); if (d) d.open = true; };
+openFor(location.hash);
+addEventListener('hashchange', () => openFor(location.hash));
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href*="#"]');
+  drops.forEach((d) => { if (!d.contains(e.target)) d.open = false; });
+  if (a) openFor(a.hash);
+});
+document.addEventListener('keydown', (e) => {
+  const d = e.key === 'Escape' && drops.find((x) => x.open);
+  if (d) { d.open = false; d.querySelector('summary').focus(); }
+});
+</script>`,
     il: () => `
 <header class="v-head"><a class="v-brand" href="index.html" rel="home">School Finance Atlas</a>${X.nav}</header>
 <main id="main" tabindex="-1">

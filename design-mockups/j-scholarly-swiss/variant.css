@@ -42,10 +42,13 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 .frmap .inset { stroke: var(--ink-muted); }
 .frmap figcaption { color: var(--ink-muted); }
 
-.v-countries { margin-top: var(--space-s); max-width: 18rem; border: 1px solid var(--ink); background: var(--paper); }
-.v-countries summary { padding: var(--space-2xs) var(--space-xs); color: var(--navy); font-weight: 700; cursor: pointer; }
-.v-countries ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
-.v-countries a { display: block; padding: var(--space-2xs) var(--space-xs); }
+.v-drops { display: flex; flex-wrap: wrap; gap: var(--space-s); margin-top: var(--space-s); align-items: flex-start; }
+.v-drop { position: relative; flex: 1 1 11rem; max-width: 18rem; border: 1px solid var(--ink); background: var(--paper); }
+.v-drop summary { padding: var(--space-2xs) var(--space-xs); color: var(--navy); font-weight: 700; cursor: pointer; white-space: nowrap; }
+.v-drop ul { position: absolute; z-index: 10; top: 100%; left: -1px; right: -1px; list-style: none; margin: 0; padding: 0; border: 1px solid var(--ink); background: var(--paper); }
+.v-drop a { display: block; padding: var(--space-2xs) var(--space-xs); }
+/* Narrow screens: an open menu pushes the page down instead of covering the next one. */
+@media (max-width: 47.99rem) { .v-drop ul { position: static; border-width: 1px 0 0; } }
 
 .v-toc { padding-block: var(--space-l); border-top: 1px solid var(--ink); }
 .v-toc h2, .v-how h2 { grid-column: 1 / 4; font-size: var(--step-2); }
