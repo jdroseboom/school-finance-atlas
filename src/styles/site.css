@@ -101,6 +101,7 @@ main:focus { outline: none; }
 .usmap a.st:focus-visible { outline: none; box-shadow: none; }
 .usmap a.st:focus-visible path { stroke: #fff; stroke-width: 4; }
 .usmap text { fill: var(--green-900); font: 800 15px var(--font-sans); text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.usmap text.off { fill: #fff; } /* label outside the state shape */
 .usmap figcaption { margin-top: var(--space-2xs); font-size: var(--step--1); color: #c6dccf; }
 
 .section { margin-top: var(--space-xl); }
@@ -196,7 +197,7 @@ tbody th { font-weight: 700; }
 @media (min-width: 48rem) { .state-hero__grid { grid-template-columns: 1fr minmax(16rem, 26rem); } }
 .usmap--compact text { font-size: 22px; }
 .usmap a.st.current path { fill: #fff; }
-.usmap a.st.current text { fill: var(--green-900); }
+.usmap a.st.current text:not(.off) { fill: var(--green-900); }
 
 /* State page layout: single column, "On this page" dropdown pinned under the header */
 .state-layout { margin-top: var(--space-l); }
