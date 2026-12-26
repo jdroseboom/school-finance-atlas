@@ -299,4 +299,12 @@ tbody th { font-weight: 700; }
 .frmap .inset { fill: none; stroke: #c6dccf; stroke-opacity: .5; stroke-width: 1; }
 .frmap figcaption { margin-top: var(--space-2xs); font-size: var(--step--1); color: #c6dccf; }
 .frmap figcaption a { color: inherit; }
+/* United Kingdom: a tall map with its labels in the sea. */
+.frmap--uk { max-width: 17rem; }
+.frmap--uk text { fill: #fff; font-family: inherit; font-size: 30px; font-weight: 600; }
+.frmap--uk a .rg { transition: fill .15s; }
+.frmap--uk a:hover .rg, .frmap--uk a:focus-visible .rg, .frmap--uk a.current .rg { fill: #fff; }
+.frmap--uk a:focus-visible { outline: none; box-shadow: none; }
+.frmap--uk a:focus-visible .rg { stroke: #fff; stroke-width: 6; }
+.frmap--uk a:hover text, .frmap--uk a:focus-visible text { text-decoration: underline; }
 @media print { .frmap { display: none; } }

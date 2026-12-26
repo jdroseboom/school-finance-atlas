@@ -17,11 +17,14 @@ const NY = X.statePage('ny.raw.html');
 const NC = X.statePage('nc.raw.html');
 const HI = X.statePage('hi.raw.html');
 const FR = X.statePage('fr.raw.html', { method: 'how-the-money-is-allocated', map: '<figure class="frmap"' });
-const jArticle = (name, P, rest, kind = 'states') => `
+const ukPage = (file) => X.statePage(file, { method: 'how-the-money-is-allocated', map: '<figure class="frmap frmap--uk"' });
+const UK = ukPage('uk.raw.html');
+const NATIONS = [['england', 'England', ukPage('en.raw.html')], ['scotland', 'Scotland', ukPage('sc.raw.html')], ['wales', 'Wales', ukPage('wl.raw.html')], ['northern-ireland', 'Northern Ireland', ukPage('ni.raw.html')]];
+const jArticle = (name, P, rest, kind = 'states', parent = '') => `
 <header class="v-head"><a class="v-brand" href="index.html" rel="home">School Finance Atlas</a>${X.nav}</header>
 <main id="main" tabindex="-1">
 <header class="v-grid v-art">
-  <p class="v-kicker"><a href="index.html#${kind}">${kind === 'states' ? 'State' : 'International'} guides</a> / ${name}</p>
+  <p class="v-kicker"><a href="index.html#${kind}">${kind === 'states' ? 'State' : 'International'} guides</a> / ${parent}${name}</p>
   <h1>${name}</h1>
   <p class="v-art__sub">${P.first}</p>
   <aside class="v-meta" aria-label="About this page">
@@ -85,6 +88,8 @@ const V = {
       'north-carolina': { title: 'North Carolina', inner: () => jArticle('North Carolina', NC, NC.rest) },
       hawaii: { title: 'Hawaii', inner: () => jArticle('Hawaii', HI, HI.rest) },
       france: { title: 'France', inner: () => jArticle('France', FR, FR.rest, 'countries') },
+      'united-kingdom': { title: 'United Kingdom', inner: () => jArticle('United Kingdom', UK, UK.rest, 'countries') },
+      ...Object.fromEntries(NATIONS.map(([slug, name, P]) => [slug, { title: name, inner: () => jArticle(name, P, P.rest, 'countries', '<a href="united-kingdom.html">United Kingdom</a> / ') }])),
     },
     fonts: 'family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400',
     home: () => `
@@ -97,7 +102,7 @@ const V = {
   <div class="v-hero__map">${X.bigMap}
     <div class="v-drops">
       <details class="v-drop" id="states" name="guides"><summary>State Guides</summary><ul>${S.map((s) => `<li><a href="${s.href}">${s.name}</a></li>`).join('')}</ul></details>
-      <details class="v-drop" id="countries" name="guides"><summary>International Guides</summary><ul><li><a href="france.html">France</a></li></ul></details>
+      <details class="v-drop" id="countries" name="guides"><summary>International Guides</summary><ul><li><a href="france.html">France</a></li><li><a href="united-kingdom.html">United Kingdom</a><ul>${NATIONS.map(([slug, name]) => `<li><a href="${slug}.html">${name}</a></li>`).join('')}</ul></li></ul></details>
     </div>
   </div>
 </section>
