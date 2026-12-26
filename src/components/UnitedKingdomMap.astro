@@ -1,0 +1,19 @@
+---
+import { nationPaths, labels, VIEWBOX } from '../ukmap';
+import { visibleCountries, href } from '../lib';
+interface Props { current?: string }
+const { current } = Astro.props;
+const ids = new Set((await visibleCountries()).map((c) => c.id));
+const nations = nationPaths.map((n) => ({ ...n, id: n.name.toLowerCase().replace(' ', '-'), label: labels.find((l) => l.lines.join(' ') === n.name)! }));
+---
+<figure class="frmap frmap--uk">
+  <svg viewBox={VIEWBOX} role="group" aria-label="Map of the United Kingdom. Each nation with a page links to it.">
+    {nations.map((n) => {
+      const shape = <><path class="rg" d={n.d} /><text text-anchor={n.label.anchor} y={n.label.y}>{n.label.lines.map((t, i) => <tspan x={n.label.x} dy={i ? '1.1em' : 0}>{t}</tspan>)}</text></>;
+      return ids.has(n.id)
+        ? <a href={href(`countries/${n.id}/`)} class:list={[{ current: n.id === current }]} aria-current={n.id === current ? 'page' : undefined} aria-label={n.name}>{shape}</a>
+        : shape;
+    })}
+  </svg>
+  <figcaption>{current ? 'Select another nation to open its guide.' : 'Select a nation to open its guide.'} The smallest islands are left out. Source: Office for National Statistics licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v.3.0</a>. Contains OS data © Crown copyright and database right 2025.</figcaption>
+</figure>

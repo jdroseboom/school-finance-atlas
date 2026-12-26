@@ -13,6 +13,7 @@ const sentenceEnd = /\. (?=[A-Z])/;
 
 export const links = (h, pages = []) => pages.reduce((a, st) => a.replaceAll(`/school-finance-atlas/states/${st}/`, `${st}.html`), h)
   .replace(/\/school-finance-atlas\/countries\/([a-z-]+)\//g, '$1.html')
+  .replace(/href="\.\.\/([a-z-]+)\//g, 'href="$1.html')
   .replaceAll('/school-finance-atlas/states/illinois/', 'illinois.html')
   .replace(/\/school-finance-atlas\/states\/[a-z-]+\//g, '#draft')
   .replaceAll('/school-finance-atlas/#', 'index.html#')

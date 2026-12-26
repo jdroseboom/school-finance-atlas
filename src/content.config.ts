@@ -65,7 +65,7 @@ const states = defineCollection({
 
 const countries = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/countries' }),
-  schema: z.object({ country: z.string().min(1), ...pageFields }).refine(reviewedIfPublished, reviewRule),
+  schema: z.object({ country: z.string().min(1), description: z.string().default(''), ...pageFields }).refine(reviewedIfPublished, reviewRule),
 });
 
 export const collections = { states, countries };
