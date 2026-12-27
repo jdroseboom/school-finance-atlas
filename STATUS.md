@@ -43,7 +43,7 @@ Open questions are in each page's `open_questions`. Owner rulings are in `resear
 10. United Kingdom pages: publish all five together, since they link to one another. After December 30, 2026, check the Department for Education's funding service (England). The owner is to save the judgments in KE v Bristol, Hollow v Surrey and Simone v Chancellor before they get pop-ups, and to open the Welsh and Scottish Government pages listed in `research/united-kingdom/claims.md`.
 11. Michigan: before publication, check the Court of Claims and Wayne County dockets for N.W. v. Whitmer; ask the Department of Education what local revenue the Detroit community district receives in 2026-27; update the School Aid Fund figures after the January 2027 revenue conference. The three-year membership rule and several large grants cover 2026-27 only, so recheck the page when the 2027-28 act is signed.
 12. Ohio: check by hand the docket for the EdChoice appeal (Ohio Supreme Court No. 2026-1631) and the 38 codes.ohio.gov links; in January 2027, recheck H.B. 413, S.B. 113 and any other act signed at the end of the 136th General Assembly; recheck the formula when the 2028-29 budget is enacted, since the current sections cover only fiscal years 2026 and 2027.
-13. Acronyms and source labels: bring the other seventeen pages in line with the two rules added to `CLAUDE.md` on 2026-12-27 (spell out acronyms at first use; label sources by agency and date).
+13. Draft J: save every page again so it shows the acronym and source label changes made to the other seventeen pages on 2026-12-27.
 
 ## Review copy
 
