@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All sixteen pages are `in-review`, merged to `main` and rendered in draft J. None is published.
+All seventeen pages are `in-review`, merged to `main` and rendered in draft J. None is published.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -19,6 +19,7 @@ All sixteen pages are `in-review`, merged to `main` and rendered in draft J. Non
 | New York | 2026-12-20 | 0 | yes |
 | North Carolina | 2026-12-23 | 11 | yes |
 | Hawaii | 2026-12-23 | 6 | yes |
+| Michigan | 2026-12-26 | 9 | yes |
 | United Kingdom | 2026-12-23 | 1 | yes |
 | England | 2026-12-23 | 3 | yes |
 | Scotland | 2026-12-23 | 3 | yes |
@@ -39,6 +40,8 @@ Open questions are in each page's `open_questions`. Owner rulings are in `resear
 8. North Carolina: after January 7, 2027, check that the Briner mandate issued, and look for a rehearing petition and a reporter citation; add statewide 2026-27 allotment totals if DPI publishes them on the same basis as 2025-26.
 9. Hawaii: ask the Department of Education's Office of Fiscal Services about the $22,283,773 between its formula budget line and the amount distributed, any Board vote on the 2026-27 weights, and the 70 percent requirement; check the January 2027 recount and the 2027-29 budget.
 10. United Kingdom pages: publish all five together, since they link to one another. After December 30, 2026, check the Department for Education's funding service (England). The owner is to save the judgments in KE v Bristol, Hollow v Surrey and Simone v Chancellor before they get pop-ups, and to open the Welsh and Scottish Government pages listed in `research/united-kingdom/claims.md`.
+11. Michigan: before publication, check the Court of Claims and Wayne County dockets for N.W. v. Whitmer; ask the Department of Education what local revenue the Detroit community district receives in 2026-27; update the School Aid Fund figures after the January 2027 revenue conference. The three-year membership rule and several large grants cover 2026-27 only, so recheck the page when the 2027-28 act is signed.
+12. Map: Michigan's "MI" label sits on the western edge of the Lower Peninsula, partly over Lake Michigan. Moving it means changing the shared `src/components/UsMap.astro`; the owner has not decided.
 
 ## Review copy
 
@@ -64,6 +67,8 @@ Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ a
 - **North Carolina sites that block automated requests:** www.nccourts.gov, www.ncseaa.edu, apps.schools.nc.gov (DPI allotment data) and digital.ncdcr.gov. Do not work around them. Read opinions at appellate.nccourts.org. The owner pasted the Alamance-Burlington allotments by hand; DPI's position amounts there include benefits, so they do not compare with the 2025-26 salary-only totals. `research/north-carolina/source-text/` is not in the repository.
 - **Hawaii** (tenth state, outside the pilot) is `in-review`, content as of 2026-12-23, merged to `main` and rendered in draft J (`hawaii.html`). Decisions (2026-12-23): full treatment for the weighted student formula and principals' control, with special education in the table of money outside the formula; the spelling "Hawaii"; short passages on charter schools and buildings; four case pop-ups (Felix, City and County of Honolulu, Clarabal, McDermott), with Board of Education v. Waihee and N.D. v. Hawaii on the timeline only. On the map, the whole Hawaii inset is the link and its label sits beside the islands. Six open questions. Details are in `research/hawaii/claims.md`.
 - **Hawaii sites:** www.capitol.hawaii.gov is treated as blocked (owner); do not work around it. Read statutes, session laws and bills at data.capitol.hawaii.gov, the Legislature's own data host. law.justia.com also refuses automated requests. The downloaded files (`research/hawaii/dl/`) and `source-text/` are not in the repository.
+- **Michigan** (eleventh state, outside the pilot) is `in-review`, content as of 2026-12-26, merged to `main` and rendered in draft J (`michigan.html`). Decisions (2026-12-26): the foundation allowance, the state and local split, hold harmless and out-of-formula districts, the weighted payment, pupil counts and special education in full, with other grants in a table; short passages on retirement, charter schools, intermediate districts, Detroit and buildings; Clarkston, Birmingham, Baldwin, Covert and Detroit as worked examples; six case pop-ups (Governor v. State Treasurer, Durant 1997, Council of Organizations, Adair 2010, Gary B., and the 2026 Detroit tax ruling), other cases on the timeline only. Nine open questions. Details are in `research/michigan/claims.md`.
+- **Michigan sites that block automated requests:** www.michigan.gov (including the Department of Education and Treasury) and mdoe.state.mi.us; www.mischooldata.org disallows it in robots.txt. Do not work around them. The owner saved the December 21, 2026 state aid payment report by hand. `research/michigan/dl/` and `source-text/` are not in the repository.
 - **United Kingdom** (second country) is five `in-review` pages, content as of 2026-12-23, rendered in draft J: `united-kingdom.html`, `england.html`, `scotland.html`, `wales.html` and `northern-ireland.html`. Decisions (2026-12-23): a UK page with a clickable map, and one page for each nation; 2026-27 figures, in pounds only; case pop-ups for BYL (UK page) and AD v Hackney (England), with three more approved once their judgments are read. Details are in `research/united-kingdom/claims.md`.
 - **United Kingdom sites that block automated requests:** gov.wales, senedd.wales, gov.scot, eani.org.uk, cosla.gov.uk, improvementservice.org.uk, ifs.org.uk and most parliament.uk hosts. The National Archives' case law service and BAILII do not allow them. Do not work around them. `research/united-kingdom/dl/` and `source-text/` are not in the repository.
 - **Dev server:** the site's base path is `/school-finance-atlas/`; a page requested without it returns 404.
@@ -79,3 +84,5 @@ Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ a
 **North Carolina added outside the pilot (owner, 2026-12-23).** North Carolina is the ninth state, on the same template and production workflow. It does not replace a pilot state.
 
 **Hawaii added outside the pilot (owner, 2026-12-23).** Hawaii is the tenth state, on the same template and production workflow. It does not replace a pilot state.
+
+**Michigan added outside the pilot (owner, 2026-12-26).** Michigan is the eleventh state, on the same template and production workflow. It does not replace a pilot state.
