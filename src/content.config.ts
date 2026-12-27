@@ -36,6 +36,7 @@ const pageFields = {
         year: z.union([z.number().int(), z.string()]), // a year, or a label such as "Before 2017"
         event: z.string(),
         detail: z.string().default(''), // pop-up text; inline Markdown
+        case: z.string().default(''), // a key case's short_name: opens that case, whatever the year
         source_url: url,
       }),
     )

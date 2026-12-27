@@ -27,11 +27,17 @@ for (const { f, SECTIONS } of files) {
   if (headings.join('|') !== SECTIONS.join('|')) {
     fail(f, `body sections must be exactly, in order: ${SECTIONS.join(' / ')}. Found: ${headings.join(' / ')}`);
   }
-  // Every key case must also appear on the timeline (same year): the timeline opens its pop-up.
+  // Every key case must also appear on the timeline, by year or by name: the timeline opens its pop-up.
   const block = (name) => fm.match(new RegExp(`^${name}:\\n([\\s\\S]*?)(?=^\\S)`, 'm'))?.[1] ?? '';
-  const caseYears = [...block('key_cases').matchAll(/^    year: (\d{4})$/gm)].map((y) => y[1]);
+  const items = (name) => block(name).split(/^  - /m).slice(1);
+  const field = (item, key) => item.match(new RegExp(`^(?:    )?${key}: "?(.*?)"?$`, 'm'))?.[1] ?? '';
+  const cases = items('key_cases').map((c) => ({ year: field(c, 'year'), name: field(c, 'short_name') }));
+  const events = items('timeline');
+  const named = events.map((e) => field(e, 'case')).filter(Boolean);
+  for (const n of named) if (cases.filter((c) => c.name === n).length !== 1) fail(f, `timeline case "${n}" must match exactly one key case short_name`);
+  for (const e of events) if (field(e, 'case') && field(e, 'detail')) fail(f, `timeline entry for "${field(e, 'case')}" has both case and detail; keep one`);
   const tlYears = new Set([...block('timeline').matchAll(/^  - year: (\d{4})$/gm)].map((y) => y[1]));
-  for (const y of caseYears) if (!tlYears.has(y)) fail(f, `key case from ${y} has no timeline entry for ${y}`);
+  for (const c of cases) if (!tlYears.has(c.year) && !named.includes(c.name)) fail(f, `key case from ${c.year} has no timeline entry for ${c.year}`);
   if (!/^as_of: \d{4}-\d{2}-\d{2}$/m.test(fm)) fail(f, 'as_of must be a YYYY-MM-DD date');
 
   const status = fm.match(/^status: (\S+)/m)?.[1];

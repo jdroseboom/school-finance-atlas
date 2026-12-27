@@ -34,6 +34,8 @@ Page: `src/content/states/montana.md` (in-review) · Source packet: `research/mo
 11. **In-review (2026-12-27):** approved by the owner, who will check some of the hand-check items. Template issues to be discussed before any shared code changes. Commit and merge approved later the same day; push not yet approved.
 12. **Template fixes (2026-12-27):** approved now, in the Montana text only: the state's share of each county mill, the combined elementary and high school levies, and a note on very small districts. The shared code changes (a timeline entry that names its case, an opt-in fixed first column, a county color) wait for their own branch after the Montana merge. That branch compares a build of every page before and after, and adds that check to `docs/state-workflow.md`.
 
+13. **Shared code (2026-12-27):** the owner approved the three changes on the branch `template-fixes`. On this page, the Felchle timeline entry now opens the case itself, the seven-district table keeps its first column in view, and the county levy has its own chart color. A comparison of all 20 pages showed no change on any other page.
+
 ## Found while testing sites (to verify in the packet)
 
 - MCA 20-9-362, enacted by Ch. 424, L. 2025, replaces the district levy that completes the BASE budget with one countywide elementary levy and one countywide high school levy. Guaranteed tax base aid now goes to the county. In OPI's FY 2027 file the district BASE levy columns are zero, and the county file shows the new mills. This is H.B. 156 (2025), effective July 1, 2026, for fiscal years from that date. The owner's lead list did not include this.

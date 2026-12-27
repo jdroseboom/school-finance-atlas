@@ -160,6 +160,10 @@ main:focus { outline: none; }
 
 /* Tables (Markdown tables and the case table) */
 .table-scroll { overflow-x: auto; }
+/* Opt-in: wrap a wide Markdown table in <div class="fixed-first"> to keep its first column in view */
+.fixed-first tbody tr:nth-child(odd) { background: var(--paper); }
+.fixed-first tr > :first-child { position: sticky; left: 0; background: inherit; box-shadow: 1px 0 0 var(--rule); }
+.fixed-first thead tr > :first-child { background: var(--green-800); }
 table { border-collapse: collapse; width: 100%; font-size: var(--step--1); line-height: 1.45; }
 th, td { text-align: left; vertical-align: top; padding: var(--space-2xs) var(--space-xs); border-bottom: 1px solid var(--rule); }
 thead th { background: var(--green-800); color: #fff; font-weight: 700; border-bottom: 0; }
@@ -214,7 +218,7 @@ tbody th { font-weight: 700; }
 .toc li a:hover { text-decoration: underline; }
 
 /* Revenue by source: stacked bars per student. Bar width and segment sizes come from inline styles. */
-.shares { --src-local: #c98500; --src-state: #0a7d4f; --src-federal: #2a78d6; }
+.shares { --src-local: #c98500; --src-state: #0a7d4f; --src-federal: #2a78d6; --src-county: #a3478f; }
 .shares__title { font-weight: 700; }
 .shares__row { margin-top: var(--space-s); }
 .shares__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--space-s); font-size: var(--step--1); }
@@ -227,6 +231,7 @@ tbody th { font-weight: 700; }
 .shares__seg--local, .shares__sw--local { background: var(--src-local); }
 .shares__seg--state, .shares__sw--state { background: var(--src-state); }
 .shares__seg--federal, .shares__sw--federal { background: var(--src-federal); }
+.shares__seg--county, .shares__sw--county { background: var(--src-county); }
 @media (forced-colors: active) { .shares__seg, .shares__sw { forced-color-adjust: none; } }
 
 /* Four-step flow graphic */
