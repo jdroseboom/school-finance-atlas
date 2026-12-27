@@ -101,7 +101,7 @@ Every link was opened with a plain request. All load except one, which is blocke
 
 ## Browser check (2026-12-26)
 
-Port 4321, at 1,280 and 375 pixels. All pop-ups open, and the two 1997 entries and three 2026 entries each open the right one. No page overflow; wide tables scroll inside their own box. On the map, Michigan's two peninsulas are one link. Its "MI" label sits on the western edge of the Lower Peninsula, partly over Lake Michigan. Moving it needs a change to `src/components/UsMap.astro`, which is shared.
+Port 4321, at 1,280 and 375 pixels. All pop-ups open, and the two 1997 entries and three 2026 entries each open the right one. No page overflow; wide tables scroll inside their own box. On the map, Michigan's two peninsulas are one link. Its "MI" label first sat on the western edge of the Lower Peninsula, partly over Lake Michigan. The owner approved moving it (2026-12-26), and it now sits inside the Lower Peninsula (`src/components/UsMap.astro`).
 
 ## Where the template fits poorly
 
