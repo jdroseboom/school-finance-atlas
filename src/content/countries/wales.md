@@ -9,7 +9,7 @@ enacting_statute:
   name: "School Standards and Framework Act 1998"
   citation: "Part II, Chapter IV, as it applies in Wales"
   url: "https://www.legislation.gov.uk/ukpga/1998/31/part/II/chapter/IV"
-current_code_citation: "School Funding (Wales) Regulations 2010, SI 2010/824, as amended"
+current_code_citation: "School Funding (Wales) Regulations 2010, Statutory Instrument 2010/824, as amended"
 key_cases: []
 timeline:
   - year: 1944
@@ -42,7 +42,7 @@ timeline:
     source_url: "https://www.legislation.gov.uk/anaw/2018/2/section/1/enacted"
   - year: 2026
     event: "Wales: new school funding regulations were made, to apply from the 2027-28 financial year."
-    detail: "They come into force on January 31, 2027. They replaced a first version made earlier in 2026 to correct errors in it ([WSI 2026/111](https://www.legislation.gov.uk/wsi/2026/111))."
+    detail: "They come into force on January 31, 2027. They replaced a first version made earlier in 2026 to correct errors in it ([Welsh Statutory Instrument 2026/111](https://www.legislation.gov.uk/wsi/2026/111))."
     source_url: "https://www.legislation.gov.uk/wsi/2026/111"
 sources:
   - title: "Academies Act 2010, s. 1 (statute; primary)"
@@ -167,7 +167,7 @@ In Wales, each of the 22 councils sets its own schools budget and its own formul
 
 ## How the money is allocated
 
-This page covers state-funded schools in Wales for pupils aged about 4 or 5 to 16. It says "state-funded" and not "public" because the American meaning of "public school" does not carry over: some private schools, which charge fees, "are 'public schools'" by name ([Valuation Office Agency manual for England and Wales](https://www.gov.uk/guidance/rating-manual-section-6-part-3-valuation-of-all-property-classes/private-and-independent-schools)). Wales is one of the four nations of the United Kingdom. The others are England, Scotland and Northern Ireland. Each has its own system, and the [United Kingdom page](../united-kingdom/) compares them.
+This page covers state-funded schools in Wales for pupils aged about 4 or 5 to 16. It says "state-funded" and not "public" because the American meaning of "public school" does not carry over: some private schools, which charge fees, "are 'public schools'" by name ([Valuation Office Agency, Rating Manual](https://www.gov.uk/guidance/rating-manual-section-6-part-3-valuation-of-all-property-classes/private-and-independent-schools)). Wales is one of the four nations of the United Kingdom. The others are England, Scotland and Northern Ireland. Each has its own system, and the [United Kingdom page](../united-kingdom/) compares them.
 
 Unless a passage says otherwise, figures are for the 2026-27 financial year, which runs from April 1 to March 31. Amounts are written in full, and many official sources round them, so a figure ending in several zeros is usually a rounded one.
 
@@ -229,7 +229,7 @@ Wales has replaced the special educational needs system with one for **additiona
 
 ## Where the money comes from
 
-**All public education spending.** HM Treasury, the UK finance ministry, counts £6,174,000,000 of public spending on education in Wales in the 2025-26 financial year ([Country and Regional Analysis 2026, table A.13](https://assets.publishing.service.gov.uk/media/6afb14bb9be17c68c69ca90c/CRA_2026_Chapter_A_tables_.xlsx)). That covers everything from early years to colleges, universities and research, so it is much larger than school funding, and it does not show who paid. The [United Kingdom page](../united-kingdom/) gives the same figure for each nation.
+**All public education spending.** His Majesty's (HM) Treasury, the UK finance ministry, counts £6,174,000,000 of public spending on education in Wales in the 2025-26 financial year ([HM Treasury, Country and Regional Analysis 2026, table A.13](https://assets.publishing.service.gov.uk/media/6afb14bb9be17c68c69ca90c/CRA_2026_Chapter_A_tables_.xlsx)). That covers everything from early years to colleges, universities and research, so it is much larger than school funding, and it does not show who paid. The [United Kingdom page](../united-kingdom/) gives the same figure for each nation.
 
 **The UK government's block grant.** Education is **devolved**: it is the responsibility of the Senedd and the Welsh Government, not the UK government. The UK government pays the Welsh Government a block grant from money voted by the UK Parliament ([Government of Wales Act 2006, s. 118](https://www.legislation.gov.uk/ukpga/2006/32/section/118)). The grant is not divided by service, and no part of it is fixed for schools. It changes when the UK government changes planned spending in England, by a rule called the Barnett formula, which the [United Kingdom page](../united-kingdom/) explains.
 
