@@ -18,6 +18,7 @@ const NC = X.statePage('nc.raw.html');
 const HI = X.statePage('hi.raw.html');
 const MI = X.statePage('mi.raw.html');
 const OH = X.statePage('oh.raw.html');
+const MT = X.statePage('mt.raw.html');
 const FR = X.statePage('fr.raw.html', { method: 'how-the-money-is-allocated', map: '<figure class="frmap"' });
 const ukPage = (file) => X.statePage(file, { method: 'how-the-money-is-allocated', map: '<figure class="frmap frmap--uk"' });
 const UK = ukPage('uk.raw.html');
@@ -78,7 +79,7 @@ const paGraphic = `<figure class="diagram v-pa" aria-labelledby="ebf-eq-cap">
 
 const V = {
   'j-scholarly-swiss': {
-    label: 'J · Scholarly Swiss', round: 'UI/UX Pro Max, round 4', pages: ['washington', 'new-jersey', 'florida', 'texas', 'california', 'kansas', 'new-york', 'north-carolina', 'hawaii', 'michigan', 'ohio'],
+    label: 'J · Scholarly Swiss', round: 'UI/UX Pro Max, round 4', pages: ['washington', 'new-jersey', 'florida', 'texas', 'california', 'kansas', 'new-york', 'north-carolina', 'hawaii', 'michigan', 'ohio', 'montana'],
     more: {
       washington: { title: 'Washington', inner: () => jArticle('Washington', WA, WA.rest) },
       'new-jersey': { title: 'New Jersey', inner: () => jArticle('New Jersey', NJ, NJ.rest) },
@@ -91,6 +92,7 @@ const V = {
       hawaii: { title: 'Hawaii', inner: () => jArticle('Hawaii', HI, HI.rest) },
       michigan: { title: 'Michigan', inner: () => jArticle('Michigan', MI, MI.rest) },
       ohio: { title: 'Ohio', inner: () => jArticle('Ohio', OH, OH.rest) },
+      montana: { title: 'Montana', inner: () => jArticle('Montana', MT, MT.rest) },
       france: { title: 'France', inner: () => jArticle('France', FR, FR.rest, 'countries') },
       'united-kingdom': { title: 'United Kingdom', inner: () => jArticle('United Kingdom', UK, UK.rest, 'countries') },
       ...Object.fromEntries(NATIONS.map(([slug, name, P]) => [slug, { title: name, inner: () => jArticle(name, P, P.rest, 'countries', '<a href="united-kingdom.html">United Kingdom</a> / ') }])),

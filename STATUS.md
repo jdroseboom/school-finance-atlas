@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All eighteen pages are `in-review`, merged to `main` and rendered in draft J. None is published.
+All nineteen pages are `in-review`, merged to `main` and rendered in draft J. None is published.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -21,6 +21,7 @@ All eighteen pages are `in-review`, merged to `main` and rendered in draft J. No
 | Hawaii | 2026-12-23 | 6 | yes |
 | Michigan | 2026-12-26 | 9 | yes |
 | Ohio | 2026-12-26 | 7 | yes |
+| Montana | 2026-12-27 | 11 | yes |
 | United Kingdom | 2026-12-23 | 1 | yes |
 | England | 2026-12-23 | 3 | yes |
 | Scotland | 2026-12-23 | 3 | yes |
@@ -43,6 +44,9 @@ Open questions are in each page's `open_questions`. Owner rulings are in `resear
 10. United Kingdom pages: publish all five together, since they link to one another. After December 30, 2026, check the Department for Education's funding service (England). The owner is to save the judgments in KE v Bristol, Hollow v Surrey and Simone v Chancellor before they get pop-ups, and to open the Welsh and Scottish Government pages listed in `research/united-kingdom/claims.md`.
 11. Michigan: before publication, check the Court of Claims and Wayne County dockets for N.W. v. Whitmer; ask the Department of Education what local revenue the Detroit community district receives in 2026-27; update the School Aid Fund figures after the January 2027 revenue conference. The three-year membership rule and several large grants cover 2026-27 only, so recheck the page when the 2027-28 act is signed.
 12. Ohio: check by hand the docket for the EdChoice appeal (Ohio Supreme Court No. 2026-1631) and the 38 codes.ohio.gov links; in January 2027, recheck H.B. 413, S.B. 113 and any other act signed at the end of the 136th General Assembly; recheck the formula when the 2028-29 budget is enacted, since the current sections cover only fiscal years 2026 and 2027.
+13. Montana, by hand (owner): the result of the December 14, 2026 hearing on the Indian education settlement (Cascade County, DDV-21-0398); the December 1, 2026 order upholding S.B. 542 (Gallatin County) and any appeal; any decision in the education savings accounts appeal (Montana Supreme Court, DA 26-0179); any ruling in Felchle (Lewis and Clark County, DDV-2023-425).
+14. Montana, after the 2027 regular session (convenes January 2027): recheck the entitlement amounts and other per-student rates, which the page gives only through FY 2027; H.B. 2 for the 2029 biennium; any change to the countywide BASE levies (H.B. 156), the 95 mills (H.B. 483), property tax rates (H.B. 231, S.B. 542) or the educator payment (H.B. 252); any bill from the School Funding Interim Commission; and the charter, choice school and education savings account laws. Move enacted bills out of "What to watch". Replace the commission's August 13, 2026 draft with its adopted report, and add the December 2026 forecast of revenue from the 95 mills when OPI posts it.
+15. Shared template changes, on their own branch (owner, 2026-12-27): a timeline entry that can name its case, for years with two key cases (Montana, Michigan, North Carolina); a fixed first column for wide tables, turned on page by page; a county color for charts. Build every page before and after and compare them, check pop-ups and tables on older pages including France and Michigan at desktop and phone width, check draft J, and add these checks to `docs/state-workflow.md`.
 
 ## Review copy
 
@@ -72,6 +76,8 @@ Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ a
 - **Michigan sites that block automated requests:** www.michigan.gov (including the Department of Education and Treasury) and mdoe.state.mi.us; www.mischooldata.org disallows it in robots.txt. Do not work around them. The owner saved the December 21, 2026 state aid payment report by hand. `research/michigan/dl/` and `source-text/` are not in the repository.
 - **Ohio** (twelfth state, outside the pilot) is `in-review`, content as of 2026-12-26, merged to `main` and rendered in draft J (`ohio.html`). Decisions (2026-12-26): the formula in full, with smaller grants in a table; full subsections on vouchers, community schools and property tax law; short passages on joint vocational districts, service centers, school district income taxes and buildings; Steubenville, Olentangy, Vinton County, Lancaster, Columbus and Cleveland as worked examples; six case pop-ups (Walter, DeRolph I, Goff, DeRolph IV, Congress of Parents, Columbus v. State), other cases on the timeline only. Seven open questions. Details are in `research/ohio/claims.md`.
 - **Ohio sites that block automated requests:** codes.ohio.gov, www.legislature.ohio.gov, www.ohiosos.gov, www.ohiohouse.gov, www.ohiosenate.gov and ohioauditor.gov; tax, obm, ofcc, budget, governor, data and sboe.ohio.gov returned 404. Do not work around them. Read statutes in the enrolled acts at search-prod.lis.state.oh.us. `research/ohio/dl/` and `source-text/` are not in the repository.
+- **Montana** (thirteenth state, outside the pilot) is `in-review`, content as of 2026-12-27, merged to `main` and rendered in draft J (`montana.html`). Decisions (2026-12-27): the general fund formula in full, with three small payments in a table; subsections on retirement and property tax, with other funds in a table; short passages on charter schools, choice schools and private education; Grant, Billings (both districts), Browning (both districts), Malta and Ennis as worked examples; six case pop-ups (Helena, Columbia Falls, Montana Association of Counties, Espinoza, the education savings accounts case, Felchle), other cases on the timeline only. State money for FY 2026 and FY 2027 cannot be compared, because H.B. 156 moved guaranteed tax base aid from districts to counties. Eleven open questions. Details are in `research/montana/claims.md`.
+- **Montana sites:** sosmt.gov and dojmt.gov refuse automated requests, and the Daily Montanan's robots.txt disallows Claude; do not work around them. All legmt.gov hosts ask for 10 seconds between requests. Read act texts at bearbeta.legmt.gov, but quote current law from mca.legmt.gov, because the acts' extracted text runs struck and inserted words together. `research/montana/dl/` and `source-text/` are not in the repository.
 - **United Kingdom** (second country) is five `in-review` pages, content as of 2026-12-23, rendered in draft J: `united-kingdom.html`, `england.html`, `scotland.html`, `wales.html` and `northern-ireland.html`. Decisions (2026-12-23): a UK page with a clickable map, and one page for each nation; 2026-27 figures, in pounds only; case pop-ups for BYL (UK page) and AD v Hackney (England), with three more approved once their judgments are read. Details are in `research/united-kingdom/claims.md`.
 - **United Kingdom sites that block automated requests:** gov.wales, senedd.wales, gov.scot, eani.org.uk, cosla.gov.uk, improvementservice.org.uk, ifs.org.uk and most parliament.uk hosts. The National Archives' case law service and BAILII do not allow them. Do not work around them. `research/united-kingdom/dl/` and `source-text/` are not in the repository.
 - **Dev server:** the site's base path is `/school-finance-atlas/`; a page requested without it returns 404.
@@ -91,3 +97,5 @@ Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ a
 **Michigan added outside the pilot (owner, 2026-12-26).** Michigan is the eleventh state, on the same template and production workflow. It does not replace a pilot state.
 
 **Ohio added outside the pilot (owner, 2026-12-26).** Ohio is the twelfth state, on the same template and production workflow. It does not replace a pilot state.
+
+**Montana added outside the pilot (owner, 2026-12-27).** Montana is the thirteenth state, on the same template and production workflow. It does not replace a pilot state.
