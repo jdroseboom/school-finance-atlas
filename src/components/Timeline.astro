@@ -1,16 +1,16 @@
 ---
 // Reform timeline. Events with pop-up text are buttons that open a native popover
-// (no script). A case year opens that case's pop-up from the courthouse graphic.
+// (no script). An entry opens the case it names in `case`, or its own detail, or the
+// key case decided that year.
 import { inlineMd } from '../lib';
-interface Event { year: number | string; event: string; detail: string; source_url: string }
-interface Props { events: Event[]; caseIdByYear: Map<number, string> }
-const { events, caseIdByYear } = Astro.props;
+interface Event { year: number | string; event: string; detail: string; case: string; source_url: string }
+interface Props { events: Event[]; caseIds: Map<number | string, string> } // keyed by year and by short_name
+const { events, caseIds } = Astro.props;
 ---
 <ol class="tl">
   {events.map((e, i) => {
     const id = `tl-${i}`;
-    const caseId = typeof e.year === 'number' ? caseIdByYear.get(e.year) : undefined;
-    const target = e.detail ? id : caseId;
+    const target = e.detail ? id : caseIds.get(e.case || e.year);
     return (
       <li class:list={['tl__item', { 'tl__item--open': !!target }]}>
         <span class="tl__year">{e.year}</span>

@@ -27,7 +27,7 @@ const sections = html.split(/(?=<h2 id=")/).filter((s) => s.trim()).map((s) => (
   html: s.replace(/<table>/g, '<div class="table-scroll" role="region" aria-label="Table" tabindex="0"><table>').replace(/<\/table>/g, '</table></div>'),
 }));
 const caseId = (c: { year: number; name: string }) => `case-${c.year}-${c.name.toLowerCase().replace(/[^a-z]+/g, '-').slice(0, 24)}`;
-const caseIdByYear = new Map(d.key_cases.map((c) => [c.year, caseId(c)]));
+const caseIds = new Map<number | string, string>(d.key_cases.flatMap((c) => [[c.year, caseId(c)], [c.short_name, caseId(c)]]));
 const toc = [...sections.filter((s) => s.id).map((s) => ({ slug: s.id, text: s.text })), { slug: 'sources', text: 'Sources' }];
 const isSecondary = (t: string) => /secondary/i.test(t);
 ---
@@ -85,7 +85,7 @@ const isSecondary = (t: string) => /secondary/i.test(t);
         {sections.map((s) => (
           <>
             <Fragment set:html={s.html} />
-            {s.id === 'reform-history' && d.timeline.length > 0 && <Timeline events={d.timeline} caseIdByYear={caseIdByYear} />}
+            {s.id === 'reform-history' && d.timeline.length > 0 && <Timeline events={d.timeline} caseIds={caseIds} />}
             {s.id === 'key-cases' && d.key_cases.length > 0 && <CaseList cases={d.key_cases} idOf={caseId} />}
           </>
         ))}

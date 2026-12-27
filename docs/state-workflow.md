@@ -21,6 +21,12 @@ One session does all of this, in the main folder, on a branch named for the stat
 - Write `src/content/states/<state>.md` only from the packet, with `packet.mjs list`, `show` and `find`. Anything not supported by a quoted passage goes to `open_questions`.
 - Include a diagram of the mechanism, and the NCES revenue shares with the per-student chart (`kansas.md` is the model).
 
+Optional page features:
+
+- **Two key cases in one year, or a dated label:** give the timeline entry `case: "<short_name>"` and no `detail`. It opens that case's pop-up whatever the year says. An entry without it opens its own `detail`, or the case decided that year.
+- **A table wider than the page:** put `<div class="fixed-first">` and `</div>` around the Markdown table, with a blank line inside each. The first column stays in view while the rest scrolls.
+- **County money in a chart:** use `shares__seg--county` and `shares__sw--county`. Do not reuse the federal color.
+
 ## 4. Claim table
 
 Write `research/<state>/claims.md`: each factual sentence, the packet section that supports it, and its status. Then run:
@@ -41,3 +47,13 @@ It lists quotations and figures on the page that are not in the packet's quotes.
 - After the owner approves the merge: merge, follow `docs/draft-j.md`, and update `STATUS.md`.
 - Ask before pushing. A push updates the public review copy.
 - Write the prompt for the next state's session (owner, 2026-12-26). Its first line tells the owner where to start the session: "Start this session in `/Users/johnroseboom/Desktop/Claude/00-inbox/school-finance-atlas`." The project's agents (`source-researcher`, `lay-reader`, `link-checker`) load only when a session starts in that folder.
+
+## Changing shared code
+
+Shared code is anything in `src/` outside `src/content/`, plus `scripts/check-content.mjs`. A change there can reach every page, so it needs the owner's approval and its own branch (owner, 2026-12-27).
+
+1. Before the change, with the dev server on port 4321: `node scripts/snapshot-pages.mjs <folder>/before`.
+2. Make new features opt-in, so that existing pages keep their output.
+3. After the change: `node scripts/snapshot-pages.mjs <folder>/after`, then `diff -r <folder>/before <folder>/after`. Only the pages meant to change should differ. The snapshots leave out styles, so read any stylesheet change line by line.
+4. If `src/styles/site.css` changed, copy it to `design-mockups/site.css`. Rebuild draft J and check that only the intended pages changed there too.
+5. In a browser, check every pop-up on every page, and tables and charts on a few older pages including France and Michigan, at desktop and phone width.
