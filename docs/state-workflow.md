@@ -40,3 +40,4 @@ It lists quotations and figures on the page that are not in the packet's quotes.
 - Ask the owner about open questions one at a time. Set `status: in-review`.
 - After the owner approves the merge: merge, follow `docs/draft-j.md`, and update `STATUS.md`.
 - Ask before pushing. A push updates the public review copy.
+- Write the prompt for the next state's session (owner, 2026-12-26). Its first line tells the owner where to start the session: "Start this session in `/Users/johnroseboom/Desktop/Claude/00-inbox/school-finance-atlas`." The project's agents (`source-researcher`, `lay-reader`, `link-checker`) load only when a session starts in that folder.
