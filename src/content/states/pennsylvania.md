@@ -410,7 +410,19 @@ Students are average daily membership, explained in Step 2, for one year. The fo
 
 The School Code gives every district "an amount equal to the school district's basic education funding allocation for the 2022-2023 school year" ([School Code, § 2502.56(b)(1)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). The code names each school year one year earlier than the fiscal year in which the department pays the money, so the department calls this the 2023-24 allocation ([PDE, July 2026, basic education funding](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20estimated%20basic%20education%20funding.xlsx)). This page uses the department's fiscal years.
 
-That amount does not fall when a district loses students or its property values rise. The practice is called **hold harmless**, meaning that a district is protected from losing money it already receives. From the early 1990s the legislature paid each district what it had received the year before and added money through supplements ([Basic Education Funding Commission, 2015](https://www.houseappropriations.com/files/Documents/ED_BEFC_Final_Report_061815.pdf)). When it adopted the weighted formula in 2016, it applied the formula only to money added after 2014-15 ([House Appropriations Committee, October 2020](https://www.houseappropriations.com/files/Documents/BEF_Primer_102820.pdf)). In 2024 it moved the starting point. The full 2023-24 allocation, including the $1,991,032,243 that the formula had distributed that year, became the new base ([PDE, May 2024](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/historical-files-and-reports/basic-education/finances%20bef%202023-24.xlsx); [School Code, § 2502.56(b)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
+That amount does not fall when a district loses students or its property values rise. The practice is called **hold harmless**, meaning that a district is protected from losing money it already receives.
+
+<details class="more">
+<summary>How the base came about</summary>
+
+From the early 1990s the legislature paid each district what it had received the year before and added money through supplements ([Basic Education Funding Commission, 2015](https://www.houseappropriations.com/files/Documents/ED_BEFC_Final_Report_061815.pdf)). When it adopted the weighted formula in 2016, it applied the formula only to money added after 2014-15 ([House Appropriations Committee, October 2020](https://www.houseappropriations.com/files/Documents/BEF_Primer_102820.pdf)). In 2024 it moved the starting point. The full 2023-24 allocation, including the $1,991,032,243 that the formula had distributed that year, became the new base ([PDE, May 2024](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/historical-files-and-reports/basic-education/finances%20bef%202023-24.xlsx); [School Code, § 2502.56(b)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
+
+</details>
+
+The code has since added three permanent supplements to the base, $73,000,000 in all.
+
+<details class="more">
+<summary>The three supplements, and who received them</summary>
 
 The code has since added three supplements to the base, and each one is permanent ([School Code, § 2502.56(c), (c.1), (c.2)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)):
 
@@ -422,7 +434,9 @@ The code has since added three supplements to the base, and each one is permanen
 
 The code does not name the districts in the last two rows. It describes each one by its class of county, a narrow range of student membership, and its spending in 2021-22. It gives no reason for the amounts. The department's files show which districts qualified ([PDE, April 2026](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/historical-files-and-reports/basic-education/finances%20bef%202025-26.xlsx); [PDE, July 2026, basic education funding](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20estimated%20basic%20education%20funding.xlsx)).
 
-Together the base amounts for 2026-27 come to $7,937,970,736.46.
+</details>
+
+Together the base amounts for 2026-27 come to $7,937,970,736.46, not counting the $8,000,000 supplement added in 2026.
 
 ### Step 2: The student-weighted formula
 
@@ -445,9 +459,14 @@ The money left after the base and the supplements is divided among all 500 distr
 | **Charter school students:** residents in charter and cyber charter schools | 0.2 |
 | **Sparsity and size:** for small districts with few students per square mile | Varies |
 
+<details class="more">
+<summary>Where the poverty and income data come from, and how the sparsity and size adjustment works</summary>
+
 Poverty shares, household income and the number of households are averages of the three most recent five-year estimates from the American Community Survey, which the U.S. Census Bureau conducts. In 2026-27, 49 districts receive the concentrated poverty weight.
 
 The **sparsity and size adjustment** compares each district with the state on two measures: students per square mile, which counts for 40 percent, and total students, which counts for 60 percent. On each measure the result is higher the further a district falls below the state average, and the two are combined into one number, the sparsity and size ratio. Districts are ranked by the ratio, and those above the 70th percentile, 150 districts, receive the adjustment. The formula finds how far the district's ratio exceeds the ratio at the 70th percentile, in percent, and multiplies that by 0.7 and by the total of the rows above it in the table ([School Code, § 2502.56(d)(1)(vii), (e)(8)-(10)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). Kane Area's adjustment adds 119 weighted students to its 994.
+
+</details>
 
 **Median household income index.** The formula divides the state's median household income by the district's ([School Code, § 2502.56(e)(5)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). The state figure is $75,741. Reading's is $44,181, so its index is 1.71. Lower Merion's is $165,332, so its index is 0.46.
 
@@ -486,7 +505,14 @@ The base decides most of the total. The Atlas calculated what each district woul
 
 The **Ready to Learn Block Grant** is a state payment for academic programs. In 2023-24 it paid $292,404,652 to school districts and charter schools ([PDE, 2025-26, Ready to Learn history](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/historical-files-and-reports/ready-to-learn-block-grant---pa-accountability-grants/rtl-pag%202004-05%20to%202025-26.xlsx)). In 2024 the legislature added two payments to it. The first is the **adequacy supplement**, for districts whose spending was below a target. The second is the **tax equity supplement**, for districts with the highest local tax rates. Act 55 of 2024 created both ([School Code, § 2599.6(a.6), (a.7)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). What a district receives in one year is added to its grant for every later year, so the grant grows with each payment.
 
-**The adequacy target.** The code multiplies $14,120 by the district's weighted students. The count uses the weights in Step 2 and adds weights for students with disabilities, by the cost of serving them: 0.64, 4.03 and 9.37 for the three cost categories explained in Step 4 ([School Code, § 2599.6(e)(2), (f)(1)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). The approach follows a January 2024 report by the Basic Education Funding Commission, a group of legislators and administration officials. The commission identified districts that met state graduation and test standards and found that the median one spent $13,704 per weighted student ([Basic Education Funding Commission, January 2024](https://www.pahouse.com/files/Documents/2024-01-11_023404__MajorityReport.pdf)). The code uses $14,120 and does not explain the difference. The commission still found a larger gap, $5.4 billion. One difference is how each counted students in poverty. The commission used the number of low-income students that districts report. The code uses Census Bureau estimates.
+**The adequacy target.** The code multiplies $14,120 by the district's weighted students. The count uses the weights in Step 2 and adds weights for students with disabilities, by the cost of serving them: 0.64, 4.03 and 9.37 for the three cost categories explained in Step 4 ([School Code, § 2599.6(e)(2), (f)(1)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
+
+<details class="more">
+<summary>Where the target came from</summary>
+
+The approach follows a January 2024 report by the Basic Education Funding Commission, a group of legislators and administration officials. The commission identified districts that met state graduation and test standards and found that the median one spent $13,704 per weighted student ([Basic Education Funding Commission, January 2024](https://www.pahouse.com/files/Documents/2024-01-11_023404__MajorityReport.pdf)). The code uses $14,120 and does not explain the difference. The commission still found a larger total gap, $5.4 billion, than the $4,820,151,870 that results from the code. One difference is how each counted students in poverty. The commission used the number of low-income students that districts report. The code uses Census Bureau estimates.
+
+</details>
 
 <figure class="diagram" aria-labelledby="pa-adq-cap">
 <p class="eq"><span class="eq__op" aria-hidden="true">(</span><span class="eq__box eq__box--target">$14,120 × weighted students</span><span class="eq__op">−</span><span class="eq__box">Spending in 2021-22</span><span class="eq__op" aria-hidden="true">)</span><span class="eq__op">+</span><span class="eq__box">Poverty adjustment, if any</span><span class="eq__op">=</span><span class="eq__box eq__box--result">Adequacy gap</span></p>
@@ -495,9 +521,19 @@ The **Ready to Learn Block Grant** is a state payment for academic programs. In 
 
 **The data do not change.** The calculation uses data available on June 1, 2023, with corrections ([School Code, § 2599.6(e)(1)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). Spending is from 2021-22. A district's gap therefore does not shrink when its spending rises, or grow when it gains students. It is a fixed measure that the state is paying down.
 
-**The poverty adjustment.** The code adds a fixed amount to the gaps of 11 districts, $128,000,000 in all. As with the supplements in Step 1, it describes the districts without naming them ([School Code, § 2599.6(f)(4)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). The department's file shows that they are Lancaster ($24,000,000), Scranton ($20,000,000), Wilkes-Barre Area ($19,200,000), Norristown Area ($17,600,000), Bristol Township ($14,400,000), Southeast Delco ($10,000,000), William Penn ($9,600,000), Wilson Area ($4,800,000), Woodland Hills ($4,000,000), Interboro ($2,400,000) and Steelton-Highspire ($2,000,000) ([PDE, July 2026, Ready to Learn](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20ready%20to%20learn%20block%20grant.xlsx)).
+**The poverty adjustment.** The code adds a fixed amount to the gaps of 11 districts, $128,000,000 in all.
 
-**The payment.** All 364 districts with a gap share $526,440,000 in proportion to their gaps, so each receives 10.9 percent of its gap in 2026-27 ([School Code, § 2599.6(a.6)(3)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.); [PDE, July 2026, Ready to Learn](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20ready%20to%20learn%20block%20grant.xlsx)). The gaps add up to $4,820,151,870. This is the third yearly payment:
+<details class="more">
+<summary>The 11 districts that receive the poverty adjustment</summary>
+
+The code describes the districts that receive the poverty adjustment without naming them ([School Code, § 2599.6(f)(4)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). The department's file shows that they are Lancaster ($24,000,000), Scranton ($20,000,000), Wilkes-Barre Area ($19,200,000), Norristown Area ($17,600,000), Bristol Township ($14,400,000), Southeast Delco ($10,000,000), William Penn ($9,600,000), Wilson Area ($4,800,000), Woodland Hills ($4,000,000), Interboro ($2,400,000) and Steelton-Highspire ($2,000,000) ([PDE, July 2026, Ready to Learn](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20ready%20to%20learn%20block%20grant.xlsx)).
+
+</details>
+
+**The payment.** All 364 districts with a gap share $526,440,000 in proportion to their gaps, so each receives 10.9 percent of its gap in 2026-27 ([School Code, § 2599.6(a.6)(3)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.); [PDE, July 2026, Ready to Learn](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20ready%20to%20learn%20block%20grant.xlsx)). The gaps add up to $4,820,151,870. This is the third yearly payment.
+
+<details class="more">
+<summary>The amounts in each of the three years</summary>
 
 | Fiscal year | Foundation amount, carried from the year before | New adequacy supplement | New tax equity supplement | Act that set the new amounts |
 |---|---|---|---|---|
@@ -505,21 +541,44 @@ The **Ready to Learn Block Grant** is a state payment for academic programs. In 
 | 2025-26 | $818,262,347 | $526,440,000 | $32,202,000 | Act 47 of 2025 |
 | 2026-27 | $1,383,402,000 | $526,440,000 | $32,202,000 | Act 20 of 2026 |
 
-Sources: [School Code, § 2599.6(a.6), (a.7)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.) for the supplements; [PDE, 2025-26, Ready to Learn history](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/historical-files-and-reports/ready-to-learn-block-grant---pa-accountability-grants/rtl-pag%202004-05%20to%202025-26.xlsx) and [PDE, July 2026, Ready to Learn](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20ready%20to%20learn%20block%20grant.xlsx) for the foundation amounts. A small minimum supplement, described below, is not shown.
+Sources: [School Code, § 2599.6(a.6), (a.7)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.) for the supplements; [PDE, 2025-26, Ready to Learn history](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/historical-files-and-reports/ready-to-learn-block-grant---pa-accountability-grants/rtl-pag%202004-05%20to%202025-26.xlsx) and [PDE, July 2026, Ready to Learn](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20ready%20to%20learn%20block%20grant.xlsx) for the foundation amounts. A foundation amount is what a district's grant carries over from earlier years. A small minimum supplement is not shown.
+
+</details>
 
 The three adequacy payments add up to $1,546,678,000, or 32 percent of the total gap. The code sets an amount for each year and no date for paying the rest. Staff of the House Appropriations Committee's majority describe the legislature as following a nine-year timeline ([House Appropriations Committee, December 2025](https://www.houseappropriations.com/files/Documents/2025_26%20Budget%20In%20Depth%202.pdf), a secondary source).
 
+<details class="more">
+<summary>A local share that applied in 2024-25 only</summary>
+
 In 2024-25 the code first subtracted a **local share** from the gaps of districts with low local tax rates. It was the added revenue they would have raised at a higher rate set by the code. Act 47 of 2025 ended that subtraction from 2025-26 ([School Code, § 2599.6(f)(1)(iv), (f)(3)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
 
-**Each payment continues.** A district's new supplements become part of its **foundation amount** the next year, and the foundation may not fall below the year before ([School Code, § 2599.6(a.5)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). In 2026-27 the grant has four parts: $1,383,402,000 for foundation amounts, $526,440,000 for the new adequacy supplement, $32,202,000 for the new tax equity supplement, and $6,437,000 for a minimum supplement. The minimum brings each district's new money up to at least $50,000, and 136 districts receive it ([School Code, § 2599.6(a.9)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.); [PDE, July 2026, Ready to Learn](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20ready%20to%20learn%20block%20grant.xlsx)). Charter schools, described below, receive foundation amounts only.
+</details>
+
+**The minimum.** A minimum supplement brings each district's new money up to at least $50,000.
+
+**Each payment continues.** A district's new supplements become part of its **foundation amount** the next year, and the foundation may not fall below the year before ([School Code, § 2599.6(a.5)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
+
+<details class="more">
+<summary>The four parts of the 2026-27 grant</summary>
+
+In 2026-27 the grant has four parts: $1,383,402,000 for foundation amounts, $526,440,000 for the new adequacy supplement, $32,202,000 for the new tax equity supplement, and $6,437,000 for a minimum supplement. The minimum brings each district's new money up to at least $50,000, and 136 districts receive it ([School Code, § 2599.6(a.9)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.); [PDE, July 2026, Ready to Learn](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20ready%20to%20learn%20block%20grant.xlsx)). Charter schools, described below, receive foundation amounts only.
+
+</details>
 
 **Tax equity.** The department calculates each district's **local effort rate**: local tax revenue divided by the total of property value and residents' personal income. The 50 districts above the 90th percentile, a rate of about 1.92 percent, qualify. A district's tax equity gap is the amount it raises above that rate. If its local capacity is above the median, the gap is reduced by the percentage above the median. The gaps total $257,616,005, and the $32,202,000 is shared in proportion, so each district receives 12.5 percent of its gap in 2026-27 ([School Code, § 2599.6(e)(3), (g)(1)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). 
 
 **Conditions on the money.**
 
+The money must go to uses listed in the code. A district may decline it. A district that takes an adequacy or tax equity supplement may not ask the state for an exception to its property tax limit through 2027-28.
+
+<details class="more">
+<summary>What the money may pay for, and the steps a district must take</summary>
+
 - Foundation and adequacy money must establish, maintain or expand programs on a list in the code. It may also pay increased charter school tuition. Districts report each year on its use ([School Code, § 2599.6(b), (c), (d)(2)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
 - To take tax equity money, a school board must pass a resolution. The money may hold down property tax rates, increase the homestead tax reduction or rebates for older residents, replace revenue lost in property assessment appeals, or reduce debt ([School Code, § 2599.6(g)(3)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
 - A district that takes either supplement may not ask the state for an exception to its property tax limit for 2025-26, 2026-27 or 2027-28. A district may decline the money ([School Code, § 2599.6(a.8)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). The limit is described under "Limits on school property taxes."
+
+</details>
 
 <div class="fixed-first">
 
@@ -567,6 +626,9 @@ Small, spread-out districts receive a sparsity and size adjustment like the one 
 <figcaption id="pa-sef-cap">Each district receives the same share of the formula money as its score is of all districts' scores added together (School Code, § 2509.5(bbb)(1)).</figcaption>
 </figure>
 
+<details class="more">
+<summary>How the three measures of local taxes differ</summary>
+
 The formulas on this page use three measures of local taxes. They are easy to confuse:
 
 | Measure | Local taxes are divided by | Used for |
@@ -574,6 +636,8 @@ The formulas on this page use three measures of local taxes. They are easy to co
 | Local effort | Total household income | Basic education formula (Step 2) |
 | Local effort rate | Property value plus personal income | Tax equity supplement (Step 3) |
 | Equalized mills | Property value | Special education formula (Step 4) |
+
+</details>
 
 <div class="fixed-first">
 
@@ -592,7 +656,14 @@ The formulas on this page use three measures of local taxes. They are easy to co
 
 Source: [PDE, July 2026, special education](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20estimated%20special%20education%20funding.xlsx), rounded.
 
-School districts receive $1,461,785,843 of the $1,581,815,000 appropriation. Most of the rest, $86,693,860, goes to intermediate units, the regional agencies described below. A **contingency fund** of $15,762,520 helps with students whose costs are $75,000 or more. For costs up to $100,000, the state pays part of what other state aid leaves unpaid, based on the aid ratio. For costs above $100,000, it pays all of that unpaid part. The fund has a fixed amount, and the department approves requests ([School Code, § 2509.8(f)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.); [PDE, July 2026, special education](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20estimated%20special%20education%20funding.xlsx)). A separate $5,000,000 is set aside for such costs in Philadelphia charter schools ([School Code, § 2509.8(h)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
+School districts receive $1,461,785,843 of the $1,581,815,000 appropriation. The rest goes mainly to regional agencies and to a fund for students with very high costs.
+
+<details class="more">
+<summary>Regional agencies, and the fund for very high costs</summary>
+
+Most of the special education money that does not go to districts, $86,693,860, goes to intermediate units, which are regional agencies. A **contingency fund** of $15,762,520 helps with students whose costs are $75,000 or more. For costs up to $100,000, the state pays part of what other state aid leaves unpaid, based on the aid ratio. For costs above $100,000, it pays all of that unpaid part. The fund has a fixed amount, and the department approves requests ([School Code, § 2509.8(f)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.); [PDE, July 2026, special education](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20estimated%20special%20education%20funding.xlsx)). A separate $5,000,000 is set aside for such costs in Philadelphia charter schools ([School Code, § 2509.8(h)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
+
+</details>
 
 ### The three payments together
 
@@ -607,17 +678,23 @@ School districts receive $1,461,785,843 of the $1,581,815,000 appropriation. Mos
 
 The Atlas added the department's amounts and divided by membership. Other state payments, listed next, are not included.
 
-<aside class="callout" aria-labelledby="pa-check-h">
-<h3 id="pa-check-h">How closely the Atlas could rebuild these amounts</h3>
+<details class="more">
+<summary>How closely the Atlas could rebuild these amounts, and where the department differs from the code</summary>
 
 <p>The Atlas recalculated the 2026-27 payments for all 500 districts from the text of the School Code and the data the department publishes. The basic education formula amounts came within 1 percent in 497 of the 499 districts that could be compared, with a median difference of $41. All 364 adequacy payments came within $1. Of the 50 tax equity payments, 45 came within 1 percent.</p>
 
 <p>For special education, 459 of 499 formula amounts came within 1 percent. The rest differ because the department's file uses a slightly higher 70th percentile for equalized mills than its own published rates produce. With the department's equalized millage multipliers, every district matched.</p>
 
 <p>Two of the department's statements differ from the code. The code defines the basic education formula money as what remains of the appropriation after the base and supplements, which is $374,473,264. The department's July 2026 estimate divides $375,000,000, or $526,736 more. The department's special education notes also give the sparsity and size factor as 0.7. The code sets it at 0.5, and the department's own amounts use 0.5.</p>
-</aside>
+
+</details>
 
 ### Other state payments
+
+The state also pays part of the cost of retirement, Social Security, transportation, career and technical education, buildings, school safety and preschool. The largest of these is retirement, at $3,361,000,000 ([PDE, July 2026, enacted budget](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20pde%20enacted%20budget%20final.xlsx)).
+
+<details class="more">
+<summary>Ten other payments, and how each is divided</summary>
 
 | Payment | 2026-27 amount | How it is divided |
 |---|---|---|
@@ -634,13 +711,20 @@ The Atlas added the department's amounts and divided by membership. Other state 
 
 Source of the amounts: [PDE, July 2026, enacted budget](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/education-budget/2026-27%20pde%20enacted%20budget%20final.xlsx).
 
+</details>
+
 ### Charter school tuition
 
 A **charter school** is a public school run independently of the school district. A **cyber charter school** teaches mainly online. Apart from grants, the state does not pay either one directly. The district where a student lives pays tuition for each student who enrolls, based on that district's own spending ([School Code, §§ 1725-A, 1725.1-A](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). The same student therefore brings a charter school a different amount depending on the home district.
 
 In return, the district counts the student in its own membership and receives state aid for that student, including the 0.2 weight in Step 2 ([School Code, §§ 1725-A(a)(5), 2502.56(d)(1)(vi)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). Until 2011-12 the state also reimbursed part of districts' tuition costs. It did so again in 2024-25, with $100,000,000 for cyber charter tuition only, and ended that payment in 2025-26 ([House Appropriations Committee, September 2024](https://www.houseappropriations.com/files/Documents/2024_%2025%20Budget%20In%20Depth.pdf); [December 2025](https://www.houseappropriations.com/files/Documents/2025_26%20Budget%20In%20Depth%202.pdf), secondary sources).
 
-**The rates.** Act 47 of 2025 separated the cyber charter rate from the rate for other charter schools, beginning in 2025-26 ([School Code, § 1725.1-A(e), (f)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)):
+**The rates.** Act 47 of 2025 separated the cyber charter rate from the rate for other charter schools, beginning in 2025-26 ([School Code, § 1725.1-A(e), (f)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
+
+For a student without a disability, the rate starts from the home district's budgeted spending per student and subtracts certain costs. More is subtracted for a cyber charter school. The rate for a student with a disability is higher.
+
+<details class="more">
+<summary>How each rate is calculated, the 16 percent assumption, and a rule for Pittsburgh</summary>
 
 | Student | Charter school with a building | Cyber charter school |
 |---|---|---|
@@ -648,6 +732,8 @@ In return, the district counts the student in its own membership and receives st
 | **With a disability** | The rate for a student without a disability, plus the district's special education spending divided by 16 percent of its total membership | The lesser of two amounts: the rate for a student without a disability at a charter school with a building, plus special education spending divided by the actual number of special education students; or the cyber charter rate for a student without a disability, times 1.89 |
 
 The **16 percent assumption** comes from the older special education system in Step 4. Where more than 16 percent of a district's students receive special education, dividing by 16 percent gives a higher rate than dividing by the actual number would. The assumption still applies to charter schools with buildings ([School Code, § 1725-A(a)(3)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.); [PDE, 2026, tuition form](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/charter-schools/charter-school-funding/pde-363%202026.xlsx)). One more rule applies to Pittsburgh, the district in the legal class called "first class A": its cyber charter rate is reduced if spending per weighted student is above the state median ([School Code, §§ 202, 1725.1-A(e)(2)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
+
+</details>
 
 <div class="fixed-first">
 
@@ -664,11 +750,16 @@ The **16 percent assumption** comes from the older special education system in S
 
 Source: [PDE, December 2026](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/charter-schools/charter-school-funding/csfunding%20selexp%202026-2027.xlsx).
 
-William Penn's regular cyber charter rate is higher than its rate for charter schools with buildings. More spending is subtracted for the cyber rate, but the remainder is divided by fewer students.
+William Penn's regular cyber charter rate is higher than its rate for charter schools with buildings. More spending is subtracted for the cyber rate, but the remainder is divided by fewer students, because cyber charter students are left out of the count.
 
 **The total.** In 2024-25, before the new cyber charter rates, districts paid $3,263,200,837 in charter tuition, of which $1,277,267,939 went to cyber charter schools ([PDE, 2024-25 financial reports, tuition](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/summary-of-afr-data/afr-data-detailed/finances%20afr%20tuitionsched%201516-2425.xlsx)). Philadelphia paid $1,508,442,712, or 46 percent of the state total. In October 2025, 104,700 students attended charter schools with buildings and 69,317 attended cyber charter schools ([PDE, 2025-26, charter enrollment](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/charter-schools/enrollment-data/pennsylvania%20charter%20school%20enrollment%202025-2026.xlsx)).
 
+<details class="more">
+<summary>How tuition is paid, and a rule on truancy</summary>
+
 **Payment.** Districts pay in 12 monthly installments. If a district does not pay, the state deducts the amount from the district's state aid and sends it to the school ([School Code, § 1725-A(a)(5)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)). A 2026 amendment bars a cyber charter school from enrolling, or being paid for, a student who is habitually truant that school year unless a judge approves the transfer ([PDE, October 2026](https://www.pa.gov/agencies/education/programs-and-services/schools/school-services/school-code-implementation-guide)).
+
+</details>
 
 ### Tax credit scholarships
 
@@ -677,7 +768,12 @@ Two programs support private schools through the tax system. Businesses that giv
 - **The Educational Improvement Tax Credit (EITC)** is capped at $590,000,000 a year. At least $375,000,000 is for scholarship organizations. The rest supports programs in public schools, preschool scholarships and added scholarships for students at economically disadvantaged schools.
 - **The Opportunity Scholarship Tax Credit (OSTC)** is capped at $90,000,000. It is for students who live in the attendance area of a public school ranked in the lowest 15 percent on state tests ([Department of Community and Economic Development (DCED), opportunity scholarships](https://dced.pa.gov/programs/opportunity-scholarship-tax-credit-program-ostc/)).
 
+<details class="more">
+<summary>Credit rates, income limits and the effect on state revenue</summary>
+
 A business may claim 75 percent of its gift, or 90 percent if it commits for two years. A household qualifies for a scholarship with income up to $122,322, plus $21,531 for each dependent ([DCED, educational improvement credits](https://dced.pa.gov/programs/educational-improvement-tax-credit-program-eitc/)). The credits reduce state tax revenue. They do not reduce a district's formula aid.
+
+</details>
 
 ### Intermediate units
 
@@ -729,7 +825,14 @@ School districts reported $21,270,468,858 in local revenue for 2024-25. The tax 
 
 The Taxpayer Relief Act, Act 1 of the 2006 special session, limits how much a school board may raise a tax rate without asking voters. It does not apply to Philadelphia ([Taxpayer Relief Act, §§ 302, 333](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=2006&SessInd=1&ActNum=0001.); [PDE, February 2026, exception guidelines](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/referendumexceptions/proptax%20referendum%20exception%20guidelines.pdf)).
 
-**The index.** A board may raise its rate by up to a percentage called the **index**. The base index is the average of two percentages: the growth in the statewide average weekly wage and the growth in a federal index of school employment costs. It is 3.5 percent for 2026-27 ([PDE, September 2026](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/act1index/ssact1%20baseindexhistory%202027-28.pdf)). The act says the wage figure is calculated "for the preceding calendar year." The department measures it over 36 months, because a 2011 act changed how the state calculates the average weekly wage ([Taxpayer Relief Act, § 302](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=2006&SessInd=1&ActNum=0001.); [PDE, February 2026, exception guidelines](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/referendumexceptions/proptax%20referendum%20exception%20guidelines.pdf)).
+**The index.** A board may raise its rate by up to a percentage called the **index**. The base index is the average of two percentages: the growth in the statewide average weekly wage and the growth in a federal index of school employment costs. It is 3.5 percent for 2026-27 ([PDE, September 2026](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/act1index/ssact1%20baseindexhistory%202027-28.pdf)).
+
+<details class="more">
+<summary>How the wage figure is measured</summary>
+
+The act says the wage figure is calculated "for the preceding calendar year." The department measures it over 36 months, because a 2011 act changed how the state calculates the average weekly wage ([Taxpayer Relief Act, § 302](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=2006&SessInd=1&ActNum=0001.); [PDE, February 2026, exception guidelines](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/referendumexceptions/proptax%20referendum%20exception%20guidelines.pdf)).
+
+</details>
 
 A district with an aid ratio above 0.4 has a higher limit: the base index times the sum of 0.75 and its aid ratio. Districts with less property value and income per student may therefore raise their rates faster:
 
@@ -744,18 +847,26 @@ A district with an aid ratio above 0.4 has a higher limit: the base index times 
 
 Source: [PDE, September 2026, adjusted index history](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/act1index/ssact1%20adjindexhistory%202027-28.xlsx).
 
-**Going above the index.** A board has two ways to do so:
+**Going above the index.** A board has two ways to do so. The second is closed through 2027-28 to a district that takes an adequacy or tax equity supplement:
 
 - **A vote.** The increase goes to voters at the election just before the fiscal year begins. If they reject it, the board may still raise the rate up to the index ([Taxpayer Relief Act, § 333(c), (d)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=2006&SessInd=1&ActNum=0001.)). A school tax that did not exist in 2005-06 also needs voter approval.
 - **An exception approved by the department.** The act allows exceptions for four kinds of cost. Two are special education and retirement contributions, when they grow faster than the index. The others are debt approved by voters and some construction debt from before the act ([PDE, February 2026, exception guidelines](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/referendumexceptions/proptax%20referendum%20exception%20guidelines.pdf)).
 
+<details class="more">
+<summary>How often exceptions are used</summary>
+
 Exceptions were once common. For 2011-12 the department approved them in 228 districts. For 2026-27 it approved 10, worth $23,140,163. Nine were for special education and one was for voter-approved debt. That year 464 districts passed resolutions to stay within their index, and 12 adopted rates above it ([PDE, April 2026](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/referendumexceptions/2026-27%20report%20on%20referendum%20exceptions.pdf)). Districts that received an adequacy or tax equity supplement could not apply.
+
+</details>
 
 **Relief for homeowners.** The same act uses state gaming revenue to reduce homeowners' school taxes. The state certified $1,025,000,000 for 2026-27 ([Secretary of the Budget, April 2026](https://www.pa.gov/content/dam/copapwp-pagov/en/budget/documents/publications-and-reports/property-tax-relief/2026-27%20property%20tax%20relief%20certification.pdf)). Each district receives an allocation and uses it for a **homestead exclusion**, which lowers the taxable value of a resident's main home, and a **farmstead exclusion** for farm buildings. In Philadelphia the money lowers the city's wage tax instead ([PDE, property tax relief](https://www.pa.gov/agencies/education/programs-and-services/schools/grants-and-funding/property-tax-relief)).
 
 ### Philadelphia's local taxes
 
-The School Code places a district with a population of 1,000,000 or more in the first class, and Philadelphia is the only one ([School Code, § 202](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.); [PDE, February 2026, exception guidelines](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/referendumexceptions/proptax%20referendum%20exception%20guidelines.pdf)). Its board of education does not set taxes on its own authority. City Council must first authorize them, or state law must provide them ([DCED, November 2022](https://dced.pa.gov/download/Taxation%20Manual/?wpdmdl=56385); [School District of Philadelphia, April 2024](https://cdn.philasd.org/offices/budget/FY25_Consolidated_Budget_Book_Final.pdf)). These were the main ones in 2024-25:
+The School Code places a district with a population of 1,000,000 or more in the first class, and Philadelphia is the only one ([School Code, § 202](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.); [PDE, February 2026, exception guidelines](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/referendumexceptions/proptax%20referendum%20exception%20guidelines.pdf)). Its board of education does not set taxes on its own authority. City Council must first authorize them, or state law must provide them ([DCED, November 2022](https://dced.pa.gov/download/Taxation%20Manual/?wpdmdl=56385); [School District of Philadelphia, April 2024](https://cdn.philasd.org/offices/budget/FY25_Consolidated_Budget_Book_Final.pdf)). Philadelphia has six main school taxes. The real estate tax is the largest, at $1,092,410,359 in 2024-25.
+
+<details class="more">
+<summary>The six taxes and what each raised</summary>
 
 | Tax | 2024-25 amount |
 |---|---|
@@ -767,6 +878,8 @@ The School Code places a district with a population of 1,000,000 or more in the 
 | Cigarette tax | $58,438,131 |
 
 Sources: [PDE, 2024-25 financial reports, local revenue](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/grants-and-funding/school-finances/summary-of-afr-data/afr-data-detailed/finances%20afr%20localrev%201516-2425.xlsx) for amounts; [School District of Philadelphia, April 2024](https://cdn.philasd.org/offices/budget/FY25_Consolidated_Budget_Book_Final.pdf) for descriptions.
+
+</details>
 
 ### Pensions
 
@@ -793,7 +906,13 @@ The Pennsylvania Constitution says that the General Assembly "shall provide for 
 - **The bar on property tax exceptions.** Districts that take an adequacy or tax equity supplement may not seek an exception through 2027-28. Act 20 of 2026 amended this rule ([School Code, § 2599.6(a.8)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
 - **The 2027-28 index.** The base index is 3.6 percent ([PDE, September 2026](https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/schools/property-tax-relief/act1index/ssact1%20baseindexhistory%202027-28.pdf)). Boards must decide before the fiscal year begins whether to stay within it.
 - **Cyber charter tuition.** The 2025-26 rate change does not appear yet in the state's yearly financial reports, which run through 2024-25. In February 2026 the governor proposed a further change that he estimated would save districts $75 million a year ([Governor's Executive Budget, February 2026](https://www.pa.gov/content/dam/copapwp-pagov/en/budget/documents/publications-and-reports/commonwealthbudget/2026-27-budget-documents/2026-27%20budget%20document.web.v.3.pdf)). The rate section of the code has not been amended since November 2025.
+
+<details class="more">
+<summary>Commissions, the new session, Philadelphia's budget and assessment appeals</summary>
+
 - **The funding commissions.** The code requires the basic education and special education commissions to meet again every five years and report on their formulas ([School Code, §§ 122(k), 123(k)](https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.)).
 - **The new legislative session.** Bills that did not pass by the end of the 2025-26 session must start again in the next one ([Spotlight PA, October 2026](https://www.witf.org/2026/10/27/as-pennsylvanias-legislature-wraps-up-its-session-many-bipartisan-bills-are-poised-to-fail/), a secondary source).
 - **Philadelphia's budget.** The district reported a $300 million structural deficit, a yearly gap between continuing costs and revenue, in March 2026 and planned to cut $225 million in operating costs in 2026-27 ([School District of Philadelphia, March 2026](https://www.philasd.org/blog/2026/03/13/26budgetupdate/)). A tax on ride-hailing trips that supports the district is set to expire on December 31, 2027 ([School District of Philadelphia, April 2024](https://cdn.philasd.org/offices/budget/FY25_Consolidated_Budget_Book_Final.pdf)).
 - **Assessment appeals.** The *Downingtown* case returned to the Commonwealth Court in May 2026 for the issues that remain.
+
+</details>

@@ -18,6 +18,7 @@ Page: `src/content/states/montana.md` (in-review) · Source packet: `research/mo
 - 2026-12-27: part B (revenue, legislation, other funds, choice, commission) finished and read by the main session. Parts A to D joined into `sources.md`: 533 quotes matched, 0 missing. Key cases put to the owner.
 - 2026-12-27: six key cases chosen (decision 10). Page drafted. Packet gained D12 to D15 (four short passages); 545 quotes matched, 0 missing. Lay-reader notes applied. Page read in a browser at desktop and phone width.
 - **Check by hand (owner):** the final approval of the Indian education settlement (Cascade County, DDV-21-0398, hearing December 14, 2026); the S.B. 542 order (Gallatin County, December 1, 2026) and any appeal; any decision in DA 26-0179.
+- 2026-12-27: finer rules folded on branch `fold-long-pages`: about 4,900 of 8,100 words show, in 22 fold-outs; nothing cut. Lay-reader notes applied; figures checked against the packet before and after. Committed to that branch; not merged.
 
 ## Owner decisions
 
