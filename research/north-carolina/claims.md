@@ -12,6 +12,7 @@ Page: `src/content/states/north-carolina.md` (in-review) · Source packet: `rese
 - 2026-12-23: owner approved all six pop-ups and the timeline-only, text-only and left-off lists.
 - 2026-12-23: part D extended (D5 to D19). Page drafted from the packet and compared line by line with it; claim table below.
 - 2026-12-23: lay-reader review done and its points fixed; all 93 links returned 200; every pop-up, diagram and table checked in the browser at desktop and phone width.
+- 2026-12-27: finer rules folded on branch `fold-long-pages`: about 4,300 of 9,100 words show, in 25 fold-outs; nothing cut. Lay-reader notes applied; figures checked against the packet before and after. Committed to that branch; not merged.
 
 ## Owner decisions
 

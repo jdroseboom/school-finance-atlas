@@ -370,6 +370,11 @@ Montana counts students by **average number belonging**, or **ANB**. For each di
 
 The budget uses the current ANB or the average of three years, whichever is greater ([MCA 20-9-306(17)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0060/0200-0090-0030-0060.html), [20-9-311](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0110/0200-0090-0030-0110.html)). A district losing students is therefore funded on a higher count for a time.
 
+Students with fewer than 720 hours of instruction in a year count as part of a student.
+
+<details class="more">
+<summary>Part-time students, and students who are not counted</summary>
+
 A student's hours of instruction decide how much of a student is counted ([MCA 20-9-311(4)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0110/0200-0090-0030-0110.html)):
 
 | Hours of instruction in a year | Counted as |
@@ -389,11 +394,20 @@ The law has exceptions ([MCA 20-9-311(4)-(7)](https://mca.legmt.gov/bills/mca/ti
 - Students who are 19 or older by September 10 are left out, except some students with significant disabilities who are under 21.
 - Students at a school that has lost its accreditation are left out.
 
+</details>
+
+Some schools far from others are counted separately, and each gets a basic entitlement of its own.
+
+<details class="more">
+<summary>Grades 7 and 8, separate schools, and enrollment growth during the year</summary>
+
 **Grades 7 and 8.** When a district has an accredited middle school, junior high, or program for grades 7 and 8, those students are funded at the high school rate. The elementary district still receives the money ([MCA 20-9-306(6), (17)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0060/0200-0090-0030-0060.html)).
 
 **Separate budget units.** The students of a district are normally counted together. A school is counted separately, and gets a basic entitlement of its own, if it is more than 20 miles from the district's other schools and from any city or town in the district, or if OPI agrees that roads, mountains or other barriers would make travel a hardship. Districts that merge keep separate counts for three years, and then a declining share of the extra basic entitlement for three more ([MCA 20-9-311(7)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0110/0200-0090-0030-0110.html)). In Browning Elementary, for example, the school at Babb has 21 ANB and is a separate budget unit. In Malta K-12, the school at Loring is one, with 8 ANB ([OPI, March 2026](https://opi.mt.gov/_docs/folder/folder3/FY2027_PreliminaryBudgetDataSheets.pdf)).
 
 **Growth during the year.** The state makes a separate payment to districts with a significant increase in enrollment, based on the October count ([OPI, December 2025, p. 30](https://opifiles.mt.gov/portals/182/Page%20Files/School%20Finance/00.School%20Finance%20Home%20Page/School%20Finance%20Information/Understanding%20Montana%20School%20Finance%20FY2026.pdf)). ANB may also be raised when a school opens, or when a nearby school closes and its students are expected to enroll ([MCA 20-9-313](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0130/0200-0090-0030-0130.html)).
+
+</details>
 
 ### Step 2: Calculate the two entitlements
 
@@ -416,7 +430,14 @@ A K-12 district, or an elementary district with an accredited middle school, rec
 
 Both parts give smaller districts more for each student. The fixed amount is spread over fewer students, and the per-ANB rate starts higher. The difference can be large. Grant Elementary, with 7 ANB, receives $15,627 in total entitlements for each ANB. Billings Elementary, with 11,382 ANB, receives $7,040.
 
-**Inflation.** When OPI prepares its budget, it calculates an inflation factor from the average change in the consumer price index over three years. The base budget that OPI prepares for the legislature includes that factor, up to 3 percent a year. OPI or the governor may recommend a different amount, and the legislature may adopt one ([MCA 20-9-326](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0260/0200-0090-0030-0260.html)). The new amounts take effect only when the legislature writes them into law, as H.B. 15 did in 2025.
+**Inflation.** OPI calculates an inflation factor of up to 3 percent a year for its budget request. The amounts change only when the legislature writes new ones into law.
+
+<details class="more">
+<summary>How inflation enters the budget</summary>
+
+When OPI prepares its budget, it calculates an inflation factor from the average change in the consumer price index over three years. The base budget that OPI prepares for the legislature includes that factor, up to 3 percent a year. OPI or the governor may recommend a different amount, and the legislature may adopt one ([MCA 20-9-326](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0260/0200-0090-0030-0260.html)). The new amounts take effect only when the legislature writes them into law, as H.B. 15 did in 2025.
+
+</details>
 
 ### Step 3: Add the state payments
 
@@ -429,11 +450,23 @@ The Student and Teacher Advancement for Results and Success (STARS) Act, H.B. 25
 - The district's lowest salary for a full-time beginning teacher must be at least 11 times the payment. In FY 2027 that is 11 times $3,896, or $42,856.
 - That salary must also be at least a set percentage of the district's average teacher pay in the prior year: 62 percent in FY 2026, 64 percent in FY 2027, 66 percent in FY 2028, 68 percent in FY 2029, and 70 percent from FY 2030.
 
+In FY 2027 the double payment is $7,792 for each FTE. Twelve districts receive only the single payment ([OPI, Quality Educator entitlements, FY 2027](https://opifiles.mt.gov/portals/182/Page%20Files/School%20Finance/11.State%20School%20Payments/Entitlements/Quality%20Educator/FY2027%20Quality%20Educator%20Component.pdf)).
+
+<details class="more">
+<summary>Rules for keeping the double payment and for shared employees</summary>
+
 A district that qualifies keeps the double payment until it misses the goal for two years in a row ([MCA 20-9-306(18)(b)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0060/0200-0090-0030-0060.html)). The sections that create the payment do not say how the district must spend it. In FY 2027 the double payment is $7,792 for each FTE. Twelve districts have not met the goal and receive the single payment, $3,896 ([OPI, Quality Educator entitlements, FY 2027](https://opifiles.mt.gov/portals/182/Page%20Files/School%20Finance/11.State%20School%20Payments/Entitlements/Quality%20Educator/FY2027%20Quality%20Educator%20Component.pdf)).
 
 From FY 2027, districts that share an employee may each count that person as a full FTE, if each employs the person for at least one-third of full time ([MCA 20-9-383](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0830/0200-0090-0030-0830.html)).
 
-**Special education.** The state sets a total for special education by multiplying $320.98 in FY 2027 ($311.63 in FY 2026) by the ANB of the whole state, or keeps the prior year's total if that is greater ([MCA 20-9-306(19)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0060/0200-0090-0030-0060.html)). The total is then divided into four parts ([MCA 20-9-321(4)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0210/0200-0090-0030-0210.html)):
+</details>
+
+**Special education.** The state sets a total for special education by multiplying $320.98 in FY 2027 ($311.63 in FY 2026) by the ANB of the whole state, or keeps the prior year's total if that is greater ([MCA 20-9-306(19)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0060/0200-0090-0030-0060.html)). The total is then divided into four parts ([MCA 20-9-321(4)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0210/0200-0090-0030-0210.html)).
+
+Two block grants, for instruction (52.5 percent) and for related services (17.5 percent), are divided by the number of all students, not by how many have disabilities. A third part, 25 percent, repays part of high costs. The last 5 percent goes to special education cooperatives, groups of districts that provide services together.
+
+<details class="more">
+<summary>The four parts, with rates and an example</summary>
 
 | Part | Share of the total | How it is distributed |
 |---|---|---|
@@ -446,17 +479,33 @@ Source for the rates: [OPI, Special Education Summary, September 2026](https://o
 
 The first two parts depend on how many students a district has in all, not on how many have disabilities. Only the third responds to a district's actual costs. A district must spend at least one local dollar for every $3 of block grant ([MCA 20-9-321(6)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0210/0200-0090-0030-0210.html)). A **special education cooperative** is a group of districts that provide services together. In FY 2027 Billings Elementary receives $2,542,254 in block grants and $1,311,421 in reimbursement, against reported costs of $14,364,008 ([OPI, Special Education Summary, September 2026](https://opifiles.mt.gov/portals/182/Page%20Files/School%20Finance/11.State%20School%20Payments/Entitlements/Special%20Education/FY2027%20Special%20Education%20Summary.pdf)).
 
-**Indian education for all.** The constitution commits the state to preserving the cultural integrity of American Indians. This payment supports that commitment in every district. It is $26.13 for each ANB in FY 2027 ($25.37 in FY 2026), and at least $100 for each district. The district may spend it only on a program of American Indian studies, on materials, and on training teachers to use them. It must report its spending each year. If it does not report, the state withholds the payment until it does, and if it cannot show that the money was properly spent, the state subtracts that amount the next year ([MCA 20-9-306(16)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0060/0200-0090-0030-0060.html), [20-9-329](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0290/0200-0090-0030-0290.html)).
+</details>
+
+**Indian education for all.** The constitution commits the state to preserving the cultural integrity of American Indians. This payment supports that commitment in every district. It is $26.13 for each ANB in FY 2027 ($25.37 in FY 2026), and at least $100 for each district.
+
+<details class="more">
+<summary>How the money may be used, and reporting</summary>
+
+The district may spend it only on a program of American Indian studies, on materials, and on training teachers to use them. It must report its spending each year. If it does not report, the state withholds the payment until it does, and if it cannot show that the money was properly spent, the state subtracts that amount the next year ([MCA 20-9-306(16)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0060/0200-0090-0030-0060.html), [20-9-329](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0290/0200-0090-0030-0290.html)).
+
+</details>
 
 **American Indian achievement gap payment.** The state pays $256 in FY 2027 ($249 in FY 2026) for each American Indian student enrolled in October of the prior year. Its stated purpose is to close the achievement gap between American Indian students and other students. The law does not list how it must be spent ([MCA 20-9-306(12)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0060/0200-0090-0030-0060.html), [20-9-330](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0300/0200-0090-0030-0300.html)). It totals $5,104,384 for 19,939 students in FY 2027 ([OPI, American Indian Achievement Gap entitlements, FY 2027](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/11.State%20School%20Payments/Entitlements/Student%20Achievement%20GAP/FY2027%20Student%20Achievement%20Gap.pdf)).
 
-Three smaller components work as follows.
+Three smaller payments support at-risk students, student data systems and, from FY 2028, districts whose graduates earned college or career credits.
+
+<details class="more">
+<summary>The three smaller payments</summary>
+
+Each payment is calculated in its own way.
 
 | Payment | How it is calculated | Amount |
 |---|---|---|
 | **At-risk student payment** ([MCA 20-9-328](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0280/0200-0090-0030-0280.html)) | The legislature sets a total. OPI divides it the same way as federal Title I money, which goes to schools with students from low-income families | $6,591,732 statewide in FY 2027 ([OPI, At-Risk entitlements](https://opifiles.mt.gov/portals/182/Page%20Files/School%20Finance/11.State%20School%20Payments/Entitlements/At%20Risk/FY2027%20At%20Risk.pdf)) |
 | **Data-for-achievement payment** ([MCA 20-9-325](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0250/0200-0090-0030-0250.html)) | An amount for each ANB, to be spent on student data systems | $25.02 for each ANB in FY 2027 ($24.29 in FY 2026) |
 | **Future ready payment** ([MCA 20-9-381](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0810/0200-0090-0030-0810.html)) | An amount for each graduate who earned college credits, equivalent career and technical credits, or an associate degree while in high school | Begins in FY 2028: 10, 20 or 30 percent of the top per-ANB rate, depending on the credits earned |
+
+</details>
 
 ### Step 4: Set the budget range
 
@@ -469,9 +518,16 @@ The entitlements and payments set two limits for each district ([MCA 20-9-306(3)
 | Special education payment | 140% | 175% to 200% |
 | Added limit for high housing costs | None | For some districts |
 
+Both limits count more for special education than the state pays, so some of that cost must come from local money. The percentage in the maximum depends on what the district spent two years earlier. A district that meets the starting pay goal may have a higher maximum if home values in its county are high.
+
+<details class="more">
+<summary>How special education and housing costs change the limits</summary>
+
 **Special education in the two limits.** The state pays 100 percent of the special education payment. The BASE budget counts it at 140 percent, so the other 40 percent must come from the local side of the BASE budget (Step 5). For the maximum, the percentage is the district's special education spending two years earlier divided by its state payment that year. The result may not be less than 175 or more than 200 percent.
 
 **Housing costs.** The STARS Act raises the maximum for a district that meets the starting pay goal and lies in a county where the median home value is more than 105 percent of the statewide figure. The increase is the percentage by which the county's median is higher than the statewide figure, divided by 60. In OPI's example, a county whose median is 300 percent higher adds 5 percent to the maximum ([OPI, STARS Act Guidance, May 2025, p. 3](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/01.Accounting/Guidance%20and%20Manuals/Program%20Guidance/STARS%20Act%20Guidance.pdf)). The increase is 0.76 percent for Grant Elementary and 3.49 percent for Ennis K-12. The district may use the added room only to help employees with housing. The state does not pay for it. In Ennis it adds $160,904 to the maximum.
+
+</details>
 
 **What a district may adopt.** The elected school board, called the trustees, must adopt a general fund budget at least equal to the BASE budget. The most it may adopt is the greater of ([MCA 20-9-308(1)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0080/0200-0090-0030-0080.html)):
 
@@ -534,9 +590,18 @@ This is new. Through FY 2026 each district levied its own tax for its BASE budge
 <figcaption id="mt-gtb-cap">How a county's levy is calculated (MCA 20-9-362(5)). More state aid for each mill means fewer mills.</figcaption>
 </figure>
 
+For FY 2027 the state guarantees 2.99 times the statewide average ratio ([OPI, General Fund GTB Subsidy, April 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/04.County/Information/General%20Fund%20Guaranteed%20Tax%20Base%20Subsidy/FY2027%20General%20Fund%20Guaranteed%20Tax%20Base%20Subsidy.pdf)).
+
+<details class="more">
+<summary>How the guarantee is calculated, with Yellowstone County as an example</summary>
+
 For FY 2027 the guarantee is 2.99 times the statewide average. OPI calls 2.99 the **multiplier**. For elementary districts, statewide taxable value of $4,672,982,353 divided by a budget area of $290,931,236 is $16.06, and 2.99 times that is $48.03. For high school districts the guarantee is $85.82 ([OPI, General Fund GTB Subsidy, April 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/04.County/Information/General%20Fund%20Guaranteed%20Tax%20Base%20Subsidy/FY2027%20General%20Fund%20Guaranteed%20Tax%20Base%20Subsidy.pdf)). Both use figures from the year before.
 
-Yellowstone County's elementary districts show how the aid is calculated. Their budget area is $44,173,890. At the guaranteed ratio, the county would have $2,121,671,937 of taxable value. It has $420,942,495. The difference, divided by 1,000, is $1,700,729 of state aid for each mill. The table shows the counties of the seven example districts.
+Yellowstone County's elementary districts show how the aid is calculated. Their budget area is $44,173,890. At the guaranteed ratio, the county would have $2,121,671,937 of taxable value. It has $420,942,495. The difference, divided by 1,000, is $1,700,729 of state aid for each mill.
+
+</details>
+
+The table shows the counties of the seven example districts.
 
 | County | One mill raises | Elementary: state aid for each mill (state share) | Elementary mills | High school: state aid for each mill (state share) | High school mills |
 |---|---|---|---|---|---|
@@ -550,15 +615,25 @@ Sources: value of a mill and state aid, [OPI, General Fund GTB Subsidy, April 20
 
 The aid brings rates close together among counties below the guarantee. Four of the five counties in the table levy between 19 and 21 mills for elementary districts, although a mill in Yellowstone County raises about 29 times what it raises in Phillips County. Madison County is above the guarantee. It receives no aid and needs about one-fifth as many mills.
 
+State funding in district budgets looks smaller in FY 2027 than in FY 2026 because GTB aid now goes to counties instead of districts. That change is not a cut.
+
+<details class="more">
+<summary>How the guarantee is set and adjusted, and comparing FY 2026 with FY 2027</summary>
+
 **How the first-year guarantee was set.** H.B. 156 told OPI to set the guarantee for FY 2027 so that statewide GTB aid would equal 1.03 times the FY 2026 amount ([H.B. 156, section 25(2)](https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=156)). Districts budgeted $295,693,218 of GTB aid in FY 2026 ([OPI, October 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/School%20Budget%20and%20Expenditure%20Data/Budget/FY%202027%20Budget.xlsx)). A separate section has OPI adjust the guarantee each year so that reappraisal, the state's periodic update of property values, does not raise school property taxes statewide ([MCA 20-9-365](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0650/0200-0090-0030-0650.html)). No source the Atlas found shows how much of the 2.99 comes from each rule.
 
 **Comparing FY 2026 with FY 2027.** GTB aid now goes to counties instead of districts. OPI's summary of district budgets therefore shows state funding of $1,006,941,278 in FY 2026 and $724,315,353 in FY 2027. The second figure leaves out GTB aid, which OPI now records as county revenue. The two figures do not cover the same money, and the difference is not a cut ([OPI, October 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/School%20Budget%20and%20Expenditure%20Data/Budget/FY%202027%20Budget.xlsx)).
 
-**Exceptions**
+</details>
+
+<details class="more">
+<summary>Exceptions: very small schools, districts in two counties, and aid that runs short</summary>
 
 - **Very small schools.** An elementary school with nine or fewer ANB for two years in a row must be approved as **isolated**, because of distance, roads or other hardship, to keep full funding. If it is not, the state pays only half of its direct state aid and the district pays the other half with a levy of its own. An elementary district below 10 ANB for two years, or a high school district below 25, must apply ([MCA 20-9-302](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0020/0200-0090-0030-0020.html), [20-9-303](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0030/0200-0090-0030-0030.html)). In FY 2027 two districts, Malmborg Elementary and North Harlem Colony Elementary, are paying this share, $47,400 in all ([OPI, October 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/School%20Budget%20and%20Expenditure%20Data/Budget/FY%202027%20Budget.xlsx)).
 - **Districts in more than one county.** The requirement is divided among the counties by where the students live ([MCA 20-9-362(3)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0620/0200-0090-0030-0620.html)).
 - **Aid that runs short.** If the money appropriated does not cover the aid the law requires, OPI must ask the legislature, through the governor's budget office, for more money in the second year of the two-year budget ([MCA 20-9-351](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0510/0200-0090-0030-0510.html)).
+
+</details>
 
 ### Step 6: Budget above the BASE budget
 
@@ -581,9 +656,14 @@ The part of a budget above the BASE budget is paid by an **over-BASE levy** on p
 | Grant Elementary | $271,936 | $8,000 | 4.20 |
 | Ennis K-12 | $1,275,615 | $975,836 | 1.65 |
 
-Source: [OPI, October 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/School%20Budget%20and%20Expenditure%20Data/Budget/FY%202027%20Budget.xlsx). Taxable value for each ANB is the Atlas's division. Taxable value is a small percentage of market value, as explained below.
+Source: [OPI, October 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/School%20Budget%20and%20Expenditure%20Data/Budget/FY%202027%20Budget.xlsx). Taxable value for each ANB is the Atlas's division. Taxable value is a small percentage of market value, as explained under "Property taxes."
+
+<details class="more">
+<summary>Adding elementary and high school levies</summary>
 
 **Adding the two levies.** Property that lies in both an elementary and a high school district pays both districts' levies, so the two rates must be added before they are compared with a K-12 district's rate. Property in both Billings districts pays 85.94 over-BASE mills (62.19 plus 23.75). Property in both Browning districts pays 30.42, because the high school district has no over-BASE levy. The boundaries do not match exactly. Billings High School has $347,088,570 of taxable value and Billings Elementary has $268,954,047, so some property in the high school district lies in a different elementary district and pays that district's levy instead.
+
+</details>
 
 Malta and Ennis are both K-12 districts of about 500 ANB, and both budget at their maximum. They raise nearly the same amount above the BASE budget. Malta levies 122.69 mills to do so, and Ennis levies 1.65. Statewide, over-BASE levies total $216,289,385 in FY 2027. Of the 387 districts, 46 have none (Atlas count from [OPI, October 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/School%20Budget%20and%20Expenditure%20Data/Budget/FY%202027%20Budget.xlsx)).
 
@@ -627,17 +707,36 @@ Malta and Ennis are both K-12 districts of about 500 ANB, and both budget at the
 <figcaption id="mt-seven-cap">Adopted budget divided by average number belonging (ANB). "State payments" is direct state aid and the payments in Step 3. "County levy and state GTB aid" is the money from the countywide levy, including guaranteed tax base (GTB) aid. OPI does not separate the two for each district. "District levy and other revenue" is the over-BASE levy and other district money (<a href="https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/School%20Budget%20and%20Expenditure%20Data/Budget/FY%202027%20Budget.xlsx">OPI, October 2026</a>). Parts may not add to the total because of rounding.</figcaption>
 </figure>
 
+<details class="more">
+<summary>Reading figures for very small districts, and limits on savings</summary>
+
 **Reading figures for very small districts.** In a very small district, fixed amounts are divided among few students, so amounts for each student are large and can change sharply when a few students arrive or leave. Grant Elementary's figures are divided by 7 ANB.
 
 **Limits on savings.** A district may hold a general fund reserve of up to 10 percent of its next budget, or $10,000 if that is more. Any other money left at the end of the year must be used to lower the next year's property taxes. The amount used this way may not exceed 15 percent of the district's maximum budget, and anything above that goes to the state ([MCA 20-9-104](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0010/section_0040/0200-0090-0010-0040.html)). A district may keep oil and natural gas taxes up to 130 percent of its maximum budget, with an increase for some fast-growing districts ([MCA 20-9-310](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0100/0200-0090-0030-0100.html)).
 
+</details>
+
 ### Charter schools, choice schools and private education
 
-**Public charter schools.** H.B. 549 of 2023 allows charter schools approved by the Board of Public Education. A charter school may be run by an existing school board or by a separate charter school district with its own board ([MCA 20-6-803](https://mca.legmt.gov/bills/mca/title_0200/chapter_0060/part_0080/section_0030/0200-0060-0080-0030.html)). The state board's March 2026 list has 24 approved schools, each under an existing school district ([Board of Public Education, March 2026](https://bpe.mt.gov/List-of-Approved-Public-Charter-Schools.pdf)). A charter school run by a school board is a budget unit of that district. After its first year it brings in per-ANB money at the usual rates. It gets a basic entitlement of its own only if it has more than 70 ANB in elementary grades, 20 in middle grades, or 40 in high school ([MCA 20-6-812](https://mca.legmt.gov/bills/mca/title_0200/chapter_0060/part_0080/section_0120/0200-0060-0080-0120.html)). In FY 2027 Billings High School has three charter schools, and two are large enough to have their own basic entitlement ([OPI, March 2026](https://opi.mt.gov/_docs/folder/folder3/FY2027_PreliminaryBudgetDataSheets.pdf)). A separate charter school district would receive state money equal to a BASE budget, with no countywide or district levy, and could not levy taxes itself.
+**Public charter schools.** H.B. 549 of 2023 allows charter schools approved by the Board of Public Education. A charter school may be run by an existing school board or by a separate charter school district with its own board ([MCA 20-6-803](https://mca.legmt.gov/bills/mca/title_0200/chapter_0060/part_0080/section_0030/0200-0060-0080-0030.html)). The state board's March 2026 list has 24 approved schools, each under an existing school district ([Board of Public Education, March 2026](https://bpe.mt.gov/List-of-Approved-Public-Charter-Schools.pdf)). A charter school run by a school board is a budget unit of that district.
+
+<details class="more">
+<summary>How charter schools are funded</summary>
+
+After its first year, a charter school run by a school board brings in per-ANB money at the usual rates. It gets a basic entitlement of its own only if it has more than 70 ANB in elementary grades, 20 in middle grades, or 40 in high school ([MCA 20-6-812](https://mca.legmt.gov/bills/mca/title_0200/chapter_0060/part_0080/section_0120/0200-0060-0080-0120.html)). In FY 2027 Billings High School has three charter schools, and two are large enough to have their own basic entitlement ([OPI, March 2026](https://opi.mt.gov/_docs/folder/folder3/FY2027_PreliminaryBudgetDataSheets.pdf)). A separate charter school district would receive state money equal to a BASE budget, with no countywide or district levy, and could not levy taxes itself.
+
+</details>
 
 **Community choice schools.** H.B. 562 of 2023 allows schools overseen by a separate state commission. The law would keep each student in the count of the home district and move part of the home district's state aid to the choice school ([MCA 20-11-124](https://mca.legmt.gov/bills/mca/title_0200/chapter_0110/part_0010/section_0240/0200-0110-0010-0240.html)). A court has blocked the act's main sections since September 2023, and none of these schools has been approved ([Board of Public Education](https://bpe.mt.gov/INTRODUCTION-CHOICE-SCHOOLS)). The Felchle case below explains the ruling.
 
-**Tax credits.** Montana gives an income tax credit equal to the full amount of a donation, up to $200,000, to an organization that pays for private school scholarships. A matching credit covers donations to innovative programs in public school districts. Each credit has a statewide cap: $7,200,000 for 2026 and $8,640,000 for 2027. The cap rises 20 percent after any year in which at least 80 percent of it is claimed. The scholarship credit ends on December 31, 2029 ([MCA 15-30-3111](https://mca.legmt.gov/bills/mca/title_0150/chapter_0300/part_0310/section_0110/0150-0300-0310-0110.html); [Department of Revenue, December 2026](https://revenuefiles.mt.gov/files/Forms/Tax-Credits-for-Qualified-Education-Contributions.pdf)). The Espinoza case below concerns an earlier version.
+**Tax credits.** Montana gives an income tax credit equal to the full amount of a donation, up to $200,000, to an organization that pays for private school scholarships. A matching credit covers donations to innovative programs in public school districts.
+
+<details class="more">
+<summary>Caps on the credits, and when they end</summary>
+
+Each credit has a statewide cap: $7,200,000 for 2026 and $8,640,000 for 2027. The cap rises 20 percent after any year in which at least 80 percent of it is claimed. The scholarship credit ends on December 31, 2029 ([MCA 15-30-3111](https://mca.legmt.gov/bills/mca/title_0150/chapter_0300/part_0310/section_0110/0150-0300-0310-0110.html); [Department of Revenue, December 2026](https://revenuefiles.mt.gov/files/Forms/Tax-Credits-for-Qualified-Education-Contributions.pdf)). The Espinoza case below concerns an earlier version.
+
+</details>
 
 **Education savings accounts.** H.B. 393 of 2023 let families of students with disabilities who leave public school be repaid for education costs. The student stays in the home district's count, and the district sends an amount based on its formula funding to the state ([MCA 20-7-1709](https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0170/section_0090/0200-0070-0170-0090.html)). A court struck down the program in December 2025. The ruling took effect after June 30, 2026 and is on appeal. The case is described below.
 
@@ -673,7 +772,12 @@ Montana received $16,813 per student in 2023-24, compared with $21,065 nationall
 
 ### State money
 
-State aid for the formula comes from three places, used in this order:
+State aid for the formula comes from three places, used in order.
+
+The sources are income from school trust lands, the statewide school property tax and the state general fund. The budget act provides $1,094,947,576 for K-12 BASE aid in FY 2027, before adjustments for other bills ([H.B. 2, section E](https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=2)).
+
+<details class="more">
+<summary>The three sources, and the amounts in the budget act</summary>
 
 1. **The guarantee account.** It holds income from school trust lands and the permanent school fund. The constitution sends 95 percent of that income to school districts each year ([Montana Constitution, art. X, § 5](https://mca.legmt.gov/bills/mca/title_0000/article_0100/part_0010/section_0050/0000-0100-0010-0050.html)). The law spends the account without a separate vote of the legislature ([MCA 20-9-622](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0060/section_0220/0200-0090-0060-0220.html)). The Legislative Fiscal Division (LFD), the legislature's budget staff, counts $118,610,870 from it for the two years 2026 and 2027 ([LFD, 2025](https://archive.legmt.gov/content/Publications/fiscal/2027-Biennium/Budget-and-Revenue/Fiscal-Reports/Section-E-FR-27Bi.pdf)).
 2. **The school equalization and property tax reduction account.** It holds the money from the 95 mills described below, about $500,000,000 a year ([MCA 20-9-336](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0360/0200-0090-0030-0360.html); [LFD, 2025](https://archive.legmt.gov/content/Publications/fiscal/2027-Biennium/Budget-and-Revenue/Fiscal-Reports/Section-E-FR-27Bi.pdf)). Before H.B. 587 of 2023 this money went into the state general fund ([LFD, July 2023](https://archive.legmt.gov/content/Publications/fiscal/2025-Biennium/MARA/95-mills-Reappraisal-Effects-MARA-August-2023.pdf)).
@@ -688,6 +792,8 @@ The budget act for 2026 and 2027, H.B. 2 of 2025, prints these amounts for K-12 
 | **Total** | **$1,029,386,349** | **$1,094,947,576** |
 
 The guarantee account is not in this table. The act also says to change these amounts if certain other bills passed. For example, H.B. 483 lowers the FY 2027 general fund amount by $30,651,425, and H.B. 252 raises it by $3,446,012 ([H.B. 2, section E](https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=2)). The table is therefore the starting point and not the final appropriation.
+
+</details>
 
 ### Property taxes
 
@@ -704,8 +810,10 @@ A property owner may pay these levies for schools. The first four are set by sta
 | Over-BASE levy ([MCA 20-9-308](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0080/0200-0090-0030-0080.html)) | District | Varies by district | For most increases |
 | Levies for other district funds, such as buildings, debt and tuition | District | Varies by district | Depends on the fund |
 
-<aside class="callout" aria-labelledby="mills-h">
-<h3 id="mills-h">The 95 mills and the 2023 dispute</h3>
+The first three levies add up to 95 mills. They are the same in every county, and the state spends the money through the formula.
+
+<details class="more">
+<summary>How the 95 mills work, the 2023 dispute, and the 2025 change</summary>
 
 <p><strong>What they are.</strong> The first three levies add up to 95 mills. They are the same in every county, and the money goes to the state, which spends it through the formula. What a district receives does not depend on what the mills raise there.</p>
 
@@ -714,9 +822,13 @@ A property owner may pay these levies for schools. The first four are set by sta
 <p><strong>The law now.</strong> H.B. 483 of 2025 set the 33, 22 and 40 mills as fixed amounts and took them, and school district levies, out of the limit on growth (<a href="https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0658.pdf">chapter 658, Laws of 2025</a>; <a href="https://mca.legmt.gov/bills/mca/title_0150/chapter_0100/part_0040/section_0200/0150-0100-0040-0200.html">MCA 15-10-420(5)</a>). When property values rise, 95 mills now raise more.</p>
 
 <p><strong>Where growth goes.</strong> From FY 2027, OPI must forecast each December what the 95 mills will raise. If the forecast is higher than the year before, half of the first 5 percent of growth, and all growth above that, must go to lowering local school taxes the next year. The money first raises GTB aid for county retirement levies. Any left over raises the share of the two entitlements counted in the BASE budget, now 80 percent, and GTB aid for the countywide levies that support it. If the forecast falls by more than $2 million, the aid is cut (<a href="https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0360/0200-0090-0030-0360.html">MCA 20-9-336(3)</a>). LFD expects the second use, for BASE budgets, to receive money for the first time in 2028 or 2029 (<a href="https://static.legmt.gov/Divisions/LFD/Budget/Outlook/2029-Biennium/2029Bi-Outlook-IBC-E-Summary-June2026.pdf">LFD, June 2026</a>).</p>
-</aside>
 
-**The 2025 rate changes.** H.B. 231 and Senate Bill (S.B.) 542 set residential rates that rise with a home's value. In 2025 the same steps applied to every home. From 2026 the lower steps apply only to homes that qualify as an owner's primary home or a long-term rental.
+</details>
+
+**The 2025 rate changes.** H.B. 231 and Senate Bill (S.B.) 542 set residential rates that rise in steps with a home's value. In 2025 the same steps applied to every home. From 2026 the lower steps apply only to homes that qualify as an owner's primary home or a long-term rental.
+
+<details class="more">
+<summary>Tax rates by type of property, 2025 and 2026</summary>
 
 | Homes | Tax year 2025 ([Department of Revenue, 2025](https://revenue.mt.gov/property/property-tax-changes/2025-property-tax-information)) | Tax year 2026 ([Department of Revenue, 2026](https://revenue.mt.gov/property/property-tax-changes/2026-property-tax-information)) |
 |---|---|---|
@@ -726,6 +838,8 @@ A property owner may pay these levies for schools. The first four are set by sta
 
 Each rate applies only to the part of the value in its range. The 2026 steps are tied to the median home value ([MCA 15-6-134](https://mca.legmt.gov/bills/mca/title_0150/chapter_0060/part_0010/section_0340/0150-0060-0010-0340.html)). For commercial property the rates were 1.40 and 1.89 percent in 2025 and are 1.50 and 1.90 percent in 2026.
 
+</details>
+
 Neither act caps or changes school district levies. The acts affect schools through taxable value, which sets what each mill raises, how much the 95 mills bring in, and which counties qualify for GTB aid.
 
 ### Retirement
@@ -734,11 +848,23 @@ Districts pay their employer contributions for the teachers' and public employee
 
 The money comes from a **countywide retirement levy**, one for elementary districts and one for high school districts. The county adds up what its districts need, subtracts other revenue, and sets the mills. There is no vote.
 
-The state adds GTB aid here too, by a different measure. It guarantees each county 189 percent of the statewide average value of a mill for each ANB ([MCA 20-9-366(5)(b)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0660/0200-0090-0030-0660.html), [20-9-368](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0680/0200-0090-0030-0680.html)). For FY 2027 the guaranteed value is $81.55 for each elementary ANB. A mill in Yellowstone County raises $24.52 for each elementary ANB, so the state adds $57.03. In Madison County a mill raises $819.83, so the state adds nothing ([OPI, Retirement GTB Subsidy, April 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/04.County/Information/Retirement%20Guaranteed%20Tax%20Base%20Subsidy/FY2027%20Retirement%20Guaranteed%20Tax%20Base%20Subsidy.pdf)). In FY 2027 Yellowstone County levies 14.33 mills for elementary retirement and 7.72 for high school. Madison County levies 0.60 and 2.25 ([OPI, county mills, FY 2027](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/County%20and%20Statewide%20Data/County%20FP%209/FY2027%20FP9.xlsx)).
+The state adds GTB aid here too, by a different measure. Counties with low property values receive it.
+
+<details class="more">
+<summary>How the aid for retirement is calculated</summary>
+
+For retirement, the state guarantees each county 189 percent of the statewide average value of a mill for each ANB ([MCA 20-9-366(5)(b)](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0660/0200-0090-0030-0660.html), [20-9-368](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0030/section_0680/0200-0090-0030-0680.html)). For FY 2027 the guaranteed value is $81.55 for each elementary ANB. A mill in Yellowstone County raises $24.52 for each elementary ANB, so the state adds $57.03. In Madison County a mill raises $819.83, so the state adds nothing ([OPI, Retirement GTB Subsidy, April 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/04.County/Information/Retirement%20Guaranteed%20Tax%20Base%20Subsidy/FY2027%20Retirement%20Guaranteed%20Tax%20Base%20Subsidy.pdf)). In FY 2027 Yellowstone County levies 14.33 mills for elementary retirement and 7.72 for high school. Madison County levies 0.60 and 2.25 ([OPI, county mills, FY 2027](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/County%20and%20Statewide%20Data/County%20FP%209/FY2027%20FP9.xlsx)).
 
 Districts budgeted $232,694,643 for retirement in FY 2027, up from $222,752,389 in FY 2026 ([OPI, October 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/School%20Budget%20and%20Expenditure%20Data/Budget/FY%202027%20Budget.xlsx)).
 
+</details>
+
 ### Other funds
+
+Transportation, bus replacement, buildings, debt, technology, tuition and adult education each have a separate fund. Voters must approve levies for buildings and technology, and most debt.
+
+<details class="more">
+<summary>Seven other funds: who pays and whether voters decide</summary>
 
 Each of these funds has its own budget and its own rules. The amounts are statewide budgets for FY 2027, which include reserves and money saved from earlier years ([OPI, October 2026](https://opifiles.mt.gov/Portals/182/Page%20Files/School%20Finance/07.OPI%20Financial%20Data%20Files/School%20Budget%20and%20Expenditure%20Data/Budget/FY%202027%20Budget.xlsx)).
 
@@ -754,7 +880,16 @@ Each of these funds has its own budget and its own rules. The amounts are statew
 
 "No" means that the law cited sets no vote. The elected trustees or county commissioners decide.
 
-**Bond elections.** A district needs voter approval to issue bonds, with some exceptions listed in [MCA 20-9-421](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0040/section_0210/0200-0090-0040-0210.html). The share of voters who take part decides what a bond needs to pass. If 40 percent or more vote, a majority is enough. If more than 30 but less than 40 percent vote, it needs 60 percent. At 30 percent or less, it fails. A majority is enough at any turnout if the vote is held together with a mail ballot election, a primary or a general election ([MCA 20-9-428](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0040/section_0280/0200-0090-0040-0280.html)).
+</details>
+
+**Bond elections.** A district needs voter approval to issue bonds, with some exceptions listed in [MCA 20-9-421](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0040/section_0210/0200-0090-0040-0210.html).
+
+<details class="more">
+<summary>How turnout decides a bond election</summary>
+
+The share of voters who take part decides what a bond needs to pass. If 40 percent or more vote, a majority is enough. If more than 30 but less than 40 percent vote, it needs 60 percent. At 30 percent or less, it fails. A majority is enough at any turnout if the vote is held together with a mail ballot election, a primary or a general election ([MCA 20-9-428](https://mca.legmt.gov/bills/mca/title_0200/chapter_0090/part_0040/section_0280/0200-0090-0040-0280.html)).
+
+</details>
 
 ## Reform history
 
@@ -771,8 +906,14 @@ The Legislature meets in regular session from January 4, 2027. The bills below h
 - **Inflation adjustments for FY 2028 and FY 2029.** The formula's amounts stay at the FY 2027 level until a new act changes them. H.B. 15 would set the next amounts. The governor's budget includes increases of 2.93 percent and 2.99 percent ([Governor's budget, section E](https://gov.mt.gov/_docs/budget_budget2029/SectionE.pdf)). H.B. 79, from the School Funding Interim Commission, would change how inflation is calculated.
 - **The commission's other bills.** They would create a program for extraordinary special education costs (H.B. 31), raise the special education total (S.B. 27), revise the at-risk payment (S.B. 67), add funding for students learning English (H.B. 30), fund grade 6 at the high school rate (H.B. 161), raise the minimum Indian education for all payment (S.B. 48), support instructional materials (H.B. 78), revise facilities laws (H.B. 138), and change how often the commission meets (H.B. 29).
 - **The adequacy finding.** The commission found that BASE-level funding "is not adequate" under the constitution. It put the "BASE funding gap" at about $433 million for FY 2026 and, after counting other revenue, a "net shortfall of $213 million" ([draft finding, August 2026](https://docs.legmt.gov/download-ticket?ticketId=f86a85bb-5f12-48c7-a7e6-74687b417e81)). Those are the commission's words and estimates, from a finding that carried 12-8 ([minutes, August 13, 2026](https://docs.legmt.gov/download-ticket?ticketId=f6bc46ee-d725-4a28-b820-cff18dc40f3a)). They do not bind the legislature.
+
+<details class="more">
+<summary>Other bills, budget requests, the future ready payment and pending cases</summary>
+
 - **The countywide levy.** A bill draft would end it and return to district levies. S.B. 44 would revise the rates for school transportation and the multiplier that sets GTB aid.
 - **Growth from the 95 mills.** The governor's budget assumes that the new rules on growth will add $54.4 million in FY 2028 and $67.6 million in FY 2029 to state equalization aid ([Governor's budget, section E](https://gov.mt.gov/_docs/budget_budget2029/SectionE.pdf)).
 - **This year's budget.** The governor's budget office lists a request for $21.25 million more for BASE aid in FY 2027, citing changes in taxable values and other local revenue ([Office of Budget and Program Planning](https://gov.mt.gov/_docs/budget_budget2029/OBPPREF.pdf)).
 - **Future ready payment.** The first payments are due in FY 2028.
 - **Pending court cases.** The appeal on education savings accounts, the community choice schools case, the challenges to S.B. 542, and the final hearing on the Indian education settlement, which was set for December 14, 2026.
+
+</details>

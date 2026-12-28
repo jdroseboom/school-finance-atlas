@@ -531,11 +531,25 @@ The legislature amends the State School Aid Act each year and sets that year's a
 - 90 percent of the count for the current school year, taken on the first Wednesday in October
 - 10 percent of the supplemental count from the preceding school year, taken on the second Wednesday in February
 
-**Three-year average.** For 2026-27 only, every district is paid for the greater of that figure or the average of its membership over three fiscal years, the current one and the two before it. The rule benefits districts whose enrollment has fallen. In other years it applies to a district that has fewer than 1,550 pupils, has 4.5 or fewer pupils per square mile, and does not receive a payment for small, isolated districts under section 22d(2). It also applies to a district that has a plan to eliminate a deficit and meets narrow population limits ([sec. 6(4)(x)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1606)). The legislature provided $130,000,000 from an enrollment stabilization fund and $56,100,000 from the School Aid Fund, the state's main fund for schools, toward the one-year change ([sec. 22b(1)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1622b); [House Fiscal Agency (HFA), enacted 2026-27 budget, item 2](https://www.house.mi.gov/hfa/PDF/Summaries/26h5630_SchAid_Enacted.pdf)).
+**Three-year average.** For 2026-27 only, every district is paid for the greater of that figure or the average of its membership over three fiscal years, the current one and the two before it. The rule benefits districts whose enrollment has fallen.
+
+<details class="more">
+<summary>The three-year average in other years, and how the 2026-27 rule is paid for</summary>
+
+In other years the three-year average applies to a district that has fewer than 1,550 pupils, has 4.5 or fewer pupils per square mile, and does not receive a payment for small, isolated districts under section 22d(2). It also applies to a district that has a plan to eliminate a deficit and meets narrow population limits ([sec. 6(4)(x)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1606)). The legislature provided $130,000,000 from an enrollment stabilization fund and $56,100,000 from the School Aid Fund, the state's main fund for schools, toward the one-year change ([sec. 22b(1)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1622b); [House Fiscal Agency (HFA), enacted 2026-27 budget, item 2](https://www.house.mi.gov/hfa/PDF/Summaries/26h5630_SchAid_Enacted.pdf)).
+
+</details>
+
+The district that educates a pupil counts that pupil. A pupil who lives in another district usually needs that district's approval or an exception.
+
+<details class="more">
+<summary>Pupils from other districts, and other counting rules</summary>
 
 **Where a pupil is counted.** A pupil is counted by the district that educates the pupil. If the pupil lives in another district, that district must approve, unless an exception applies. Without approval or an exception, no district may count the pupil ([sec. 6(4)(b)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1606)). Two exceptions are the schools of choice programs, under which a district enrolls pupils from other districts in the same intermediate district or a neighboring one ([sec. 105](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1705); [sec. 105c](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1705c)). An intermediate district is a regional agency that serves several local districts. Charter schools count their own pupils. Intermediate districts count the special education pupils they educate ([sec. 6(4)(c), (g)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1606)).
 
 **Other counting rules.** A pupil must be under 20 years old on September 1. A special education pupil without a high school diploma may be under 26. A nonpublic school pupil who takes classes part-time in a public school counts as no more than 0.75. A new district or charter school is counted under separate rules for its first two years, and so are pupils in a grade the district did not offer the year before ([sec. 6(4)(i), (l), (s), (ii)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1606)).
+
+</details>
 
 The calculation in Steps 2 and 3 uses only general education membership. The foundation allowance for special education membership is paid under section 51e, described below ([sec. 20(10)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620)).
 
@@ -551,20 +565,32 @@ The **foundation allowance** is an amount per pupil for a district's general ope
 
 Source for the number of districts: [SFA, December 2026, slide 19](https://sfa.senate.michigan.gov/media/lcwh22hb/dck12_schoolfundingbasics.pdf). The count excludes charter schools.
 
-**Hold harmless districts** are those with an allowance above the target, because they had high state and local revenue before Proposal A ([HFA, November 2026, p. 2](https://www.house.mi.gov/hfa/PDF/FiscalSnapshot/SchAid_Foundation_Allowance_Nov2026.pdf)). The act does not use the term in section 20. Their allowances still differ from one another, up to $14,135 in 2026-27 ([SFA, allowance history](https://sfa.senate.michigan.gov/media/wppoj1yj/dck12_basicfoundationhistory.pdf)). No district has been below the target since 2021-22, when the legislature raised the minimum allowance to the target ([SFA, December 2026](https://sfa.senate.michigan.gov/media/lcwh22hb/dck12_schoolfundingbasics.pdf)).
+**Hold harmless districts** are those with an allowance above the target, because they had high state and local revenue before Proposal A ([House Fiscal Agency (HFA), November 2026, p. 2](https://www.house.mi.gov/hfa/PDF/FiscalSnapshot/SchAid_Foundation_Allowance_Nov2026.pdf)). The act does not use the term in section 20. Their allowances still differ from one another, up to $14,135 in 2026-27 ([SFA, allowance history](https://sfa.senate.michigan.gov/media/wppoj1yj/dck12_basicfoundationhistory.pdf)). No district has been below the target since 2021-22, when the legislature raised the minimum allowance to the target ([SFA, December 2026](https://sfa.senate.michigan.gov/media/lcwh22hb/dck12_schoolfundingbasics.pdf)).
 
-Four special rules also apply:
+Special rules apply to districts held back by a tax limit, pupils in choice programs, consolidated districts and charter schools. Charter schools are paid the target, $10,300 ([sec. 20(6)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620)).
+
+<details class="more">
+<summary>Four special rules for setting the allowance</summary>
+
+Four special rules apply:
 
 - **A supplement for districts held back by a tax limit.** State law limits how fast an above-target district's combined revenue per pupil may grow. Where that limit keeps a district from receiving the target's full dollar increase, section 20m pays the difference between the target's growth since 2020-21 and the growth in the district's own allowance ([sec. 20m(2), (5)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620m)).
 - **Schools of choice.** The payment for a pupil who enrolls under a choice program is based on the lesser of two allowances, that of the district where the pupil lives and that of the district that educates the pupil ([sec. 20(5)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620)).
 - **Consolidated districts.** The new district's allowance is the average of the old districts' allowances, weighted by pupils, plus $100. It may not exceed the highest of them ([sec. 20(8)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620)).
 - **Charter schools.** Charter schools, including those that teach online, are paid the target, $10,300 ([sec. 20(6)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620)).
 
+</details>
+
 ### Step 3: The local and state portions
 
-**The local portion.** School districts levy a tax for operations on property other than primary homes, with voter approval. The rate is stated in **mills**. One mill is $1 of tax for each $1,000 of taxable value ([Michigan Legislature, Michigan Taxpayer's Guide, 2025](https://www.legislature.mi.gov/publications/TaxpayerGuide.pdf)). The limit is 18 mills or the number the district levied in 1993, whichever is less ([MCL 380.1211(1), (5)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1211)).
+**The local portion.** School districts levy a tax for operations on property other than primary homes, with voter approval. The rate is stated in **mills**. One mill is $1 of tax for each $1,000 of taxable value ([Michigan Legislature, Michigan Taxpayer's Guide, 2025](https://www.legislature.mi.gov/publications/TaxpayerGuide.pdf)). Taxable value is at most half of market value ([art. IX, § 3](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IX-3)). The limit is 18 mills or the number the district levied in 1993, whichever is less ([MCL 380.1211(1), (5)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1211)).
 
-State agencies call the property that pays this tax **non-homestead** property. It includes businesses, rental housing and vacation homes ([SFA, December 2026, slide 8](https://sfa.senate.michigan.gov/media/lcwh22hb/dck12_schoolfundingbasics.pdf)). The law exempts primary homes, qualified farm and forest property, supportive housing, property occupied by a charter school, and industrial personal property, which is movable property such as equipment. Commercial personal property is exempt from 12 of the mills, so it pays up to 6 ([MCL 380.1211(1), (4)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1211); [MCL 211.7cc(1)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-211-7cc)).
+State agencies call the property that pays this tax **non-homestead** property. It includes businesses, rental housing and vacation homes ([SFA, December 2026, slide 8](https://sfa.senate.michigan.gov/media/lcwh22hb/dck12_schoolfundingbasics.pdf)). The department calculates what this tax raises for each general education pupil. It uses the district's certified mills, which are 18 or its 1993-94 operating rate, whichever is less.
+
+<details class="more">
+<summary>Exempt property, and the three-part calculation</summary>
+
+The law exempts primary homes, qualified farm and forest property, supportive housing, property occupied by a charter school, and industrial personal property, which is movable property such as equipment. Commercial personal property is exempt from 12 of the mills, so it pays up to 6 ([MCL 380.1211(1), (4)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1211); [MCL 211.7cc(1)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-211-7cc)).
 
 The department calculates the local portion per pupil in three parts ([sec. 20(14)(a), (e), (m)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620)):
 
@@ -572,16 +598,25 @@ The department calculates the local portion per pupil in three parts ([sec. 20(1
 2. Subtract the revenue captured by local development authorities under tax increment financing laws, which redirect taxes on new property value to development projects.
 3. Divide by the district's general education membership.
 
+</details>
+
 The calculation uses certified mills and not the rate a district actually levies. If the state constitution requires a district's rate to be reduced, a step known as a Headlee rollback, the state portion is still calculated as if that had not happened ([sec. 20(4)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620)). Whether the voters or a rollback lowers a district's rate, the state does not make up the lost revenue.
 
-**The state portion.** The state pays the difference between the local portion and the district's allowance or the target, whichever is less. For a district that qualifies for the section 20m supplement, the supplement is also subtracted here and paid separately ([sec. 20(4)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620)).
+**The state portion.** The state pays the difference between the local portion and the district's allowance or the target, whichever is less. State law limits how fast revenue per pupil may grow in districts above the target. Some districts held back by that limit receive a supplement under section 20m. For them, the supplement is also subtracted here and paid separately ([sec. 20(4)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620)).
 
 <figure class="diagram" aria-labelledby="mi-eq-cap">
 <p class="eq"><span class="eq__box eq__box--target">Foundation allowance or target, whichever is less</span><span class="eq__op">−</span><span class="eq__box">Local portion per pupil</span><span class="eq__op">=</span><span class="eq__box eq__box--result">State portion per pupil</span></p>
 <figcaption id="mi-eq-cap">The state portion is multiplied by general education membership. If the local portion is larger than the allowance or target, the state portion is zero (sec. 20(4)).</figcaption>
 </figure>
 
-**Hold harmless mills.** The state pays nothing toward the part of an allowance above the target. A district whose 1994-95 allowance was more than $6,500 may raise that part itself through **hold harmless mills**. These are levied first on homes and the other exempt classes of property and then, if that is not enough, on all property. The number of mills may not exceed the number the state certified for 1994. It is reduced when needed to keep the growth in the district's combined state and local revenue per pupil within the target's dollar increase or inflation, whichever is less ([MCL 380.1211(1)-(3)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1211)).
+**Hold harmless mills.** The state pays nothing toward the part of an allowance above the target. A district whose 1994-95 allowance was more than $6,500 may raise that part itself, within limits, through **hold harmless mills**. These are levied first on homes and the other exempt classes of property and then, if that is not enough, on all property.
+
+<details class="more">
+<summary>The two limits on hold harmless mills</summary>
+
+The number of mills may not exceed the number the state certified for 1994. It is reduced when needed to keep the growth in the district's combined state and local revenue per pupil within the target's dollar increase or inflation, whichever is less ([MCL 380.1211(1)-(3)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1211)).
+
+</details>
 
 **Out-of-formula districts** are those whose local revenue per pupil is greater than their allowance. They receive no state portion and may keep the local revenue above the allowance ([HFA, November 2026, p. 2](https://www.house.mi.gov/hfa/PDF/FiscalSnapshot/SchAid_Foundation_Allowance_Nov2026.pdf)). They still receive the weighted payment in Step 4, special education payments and other grants.
 
@@ -626,6 +661,11 @@ Sources: [Michigan Department of Education, December 2026, pp. 743, 1091, 1124, 
 
 Clarkston and Baldwin have the same allowance. Clarkston's non-homestead property raises $1,310.80 per pupil, and the state pays the other $8,989.20. Baldwin's raises $19,459.48 per pupil, and the state pays nothing toward its allowance. Birmingham's local and state portions add to $10,300. HFA lists 4.6 hold harmless mills, the tax on homes and other exempt property described above, for the remaining $3,755. Covert's allowance is above the target, but its 18 mills already raise more than the allowance, and HFA lists no hold harmless mills for it ([HFA, November 2026, p. 2](https://www.house.mi.gov/hfa/PDF/FiscalSnapshot/SchAid_Foundation_Allowance_Nov2026.pdf)). Birmingham and Covert are paid for their three-year average membership. Without that rule Covert would be paid for 291.09 pupils and not 308.77 ([Michigan Department of Education, December 2026, p. 1428](https://www.michigan.gov/mde/-/media/Project/Websites/mde/OFM/State-Aid/State-Aid-Payment-Information-Page/All-FY2027-December-2026.pdf)).
 
+The state portion reaches a district as two payments. One meets a guarantee that Proposal A added to the state constitution, and it must be paid in full. The other, the discretionary payment under section 22b, may be reduced if state revenue falls short. So may the weighted payment in Step 4.
+
+<details class="more">
+<summary>Why there are two payments, conditions on them, and what happens when revenue falls short</summary>
+
 **Why the state portion arrives as two payments.** Proposal A added a guarantee to the state constitution. A district's state and local operating revenue per pupil may not fall below its 1994-95 amount, unless the district levies a lower operating rate than it did in 1994 ([art. IX, § 11](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IX-11)). The act separates the money that meets this guarantee from the rest:
 
 - **The Proposal A obligation payment** (section 22a) covers the state's part of the 1994-95 amount. It is the district's 1994-95 allowance, counted up to $6,500, minus current local revenue per pupil. A district that was above $6,500 may receive more if its hold harmless mills no longer raise the difference. The appropriation is up to $3,562,000,000 ([sec. 22a(1), (2)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1622a)).
@@ -636,6 +676,8 @@ For Clarkston, the state portion is $79,181,008.63 for the year, and the foundat
 The difference matters if state revenue falls short. Section 22a, court-ordered special education payments and some others must then be paid in full. Section 22b, including the weighted payment, is not on that list. There is one exception. For a district that began operating after 1994-95, the act protects a base amount of the section 22b payment, up to $5,500 per pupil. The remaining payments to districts are cut by an equal dollar amount per pupil ([sec. 296(2), (3)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1896)).
 
 A district must also meet conditions to receive section 22b money. It must report data to the state and comply with named sections of the Revised School Code, the state's main education law ([sec. 22b(3)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1622b)). If a recipient claims in a legal challenge that the act does not meet a constitutional funding requirement, the state budget director may set aside money from this section to pay the claim ([sec. 22b(8)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1622b)).
+
+</details>
 
 ### Step 4: The weighted payment
 
@@ -665,34 +707,65 @@ The weighted payment is new in 2026-27. The act assigns each eligible pupil a **
 | 73 to 84 | 0.2296 to 0.2546 | $2,364.88 to $2,622.38 | 0.42 to 0.47 |
 | 85 or higher | 0.2569 | $2,646.07 | 0.47 |
 
-In both tables the amount per pupil is the weight multiplied by $10,300. The number of disadvantaged pupils is normally the count reported the previous fall. The act uses other counts for a new district, for a district that has recently entered the community eligibility program for school meals, and for a district that made a large reporting error ([sec. 6(21)(b)(i)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1606)).
+In both tables the amount per pupil is the weight multiplied by $10,300.
+
+<details class="more">
+<summary>How disadvantaged pupils are counted</summary>
+
+The number of disadvantaged pupils is normally the count reported the previous fall. The act uses other counts for a new district, for a district that has recently entered the community eligibility program for school meals, and for a district that made a large reporting error ([sec. 6(21)(b)(i)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1606)).
+
+</details>
 
 The appropriation is up to $1,627,665,100. If it is too small, payments are reduced ([sec. 22b(4)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1622b); [sec. 296](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1896)).
 
 **An example.** The Atlas also examined the Detroit Public Schools Community District. The payment report lists weighted payments of $107,284,188.18 for economically disadvantaged pupils and $7,308,734.77 for English language learners, a total of $114,592,922.95 for the year ([Michigan Department of Education, December 2026, p. 1499](https://www.michigan.gov/mde/-/media/Project/Websites/mde/OFM/State-Aid/State-Aid-Payment-Information-Page/All-FY2027-December-2026.pdf)). Divided by $10,300, these amounts equal 10,415.94 and 709.59 weighted pupils. The report does not print the district's opportunity index score or the weight applied.
 
-**What the money may be used for.** Public Act 22 of 2026 sets the rules ([MCL 380.1280h](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1280h)). A district that receives the payment must:
+**What the money may be used for.** Public Act 22 of 2026 sets the rules ([MCL 380.1280h](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1280h)). A district must spend it on the pupils it is paid for and report to the department.
+
+<details class="more">
+<summary>The rules for using the weighted payment</summary>
+
+A district that receives the payment must:
 
 - use the money to support the pupils it is paid for, and spend no more than 2 percent on the cost of administering these rules
 - run a multi-tiered system of supports, which gives pupils different levels of help based on need, in every grade from kindergarten through 12 that it operates
 - give English language learners direct instruction in English for at least the number of minutes per week that the department sets, and test them each year
 - report to the department, allow audits, repay spending that an audit disallows, and send parents information each year
 
-**What it replaced.** Through 2025-26 the state paid separate grants for the same two groups, the At-Risk grant (section 31a) and the English language learner grant (section 41). Their appropriations were $1,293,655,000 and $62,732,600 ([PA 15 of 2025](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2025-PA-0015.htm)). The weighted payment combined them and raised each by 20 percent ([HFA, enacted 2026-27 budget, item 3](https://www.house.mi.gov/hfa/PDF/Summaries/26h5630_SchAid_Enacted.pdf)). The weights in the new law look lower than the old At-Risk rates, which were 35 to 47 percent of the target. The state did not pay the old rates in full. It reduced payments to fit the appropriation, a step called proration ([HFA, At-Risk Funding, February 2026](https://www.house.mi.gov/hfa/PDF/Alpha/Fiscal_Brief_At_Risk_Funding_FY%202025-26_Update_Feb2026.pdf)). The two sets of percentages are therefore not directly comparable. Section 41 is repealed. Section 31a now pays only for school health centers and for hearing, vision and dental screening ([PA 25, enacting sec. 2](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0025.htm); [sec. 31a](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1631a)).
+</details>
+
+**What it replaced.** Through 2025-26 the state paid separate grants for the same two groups, the At-Risk grant (section 31a) and the English language learner grant (section 41). Their appropriations were $1,293,655,000 and $62,732,600 ([PA 15 of 2025](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2025-PA-0015.htm)). The weighted payment combined them and raised each by 20 percent ([HFA, enacted 2026-27 budget, item 3](https://www.house.mi.gov/hfa/PDF/Summaries/26h5630_SchAid_Enacted.pdf)).
+
+<details class="more">
+<summary>How the new weights compare with the old grant rates of 35 to 47 percent</summary>
+
+The weights in the new law look lower than the old At-Risk rates, which were 35 to 47 percent of the target. The state did not pay the old rates in full. It reduced payments to fit the appropriation, a step called proration ([HFA, At-Risk Funding, February 2026](https://www.house.mi.gov/hfa/PDF/Alpha/Fiscal_Brief_At_Risk_Funding_FY%202025-26_Update_Feb2026.pdf)). The two sets of percentages are therefore not directly comparable. Section 41 is repealed. Section 31a now pays only for school health centers and for hearing, vision and dental screening ([PA 25, enacting sec. 2](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0025.htm); [sec. 31a](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1631a)).
+
+</details>
 
 ### Special education
 
 The state pays for special education in two main ways, and a third source is local.
 
-**The foundation allowance.** Under section 51e, the state pays 100 percent of the foundation allowance, up to the target, for each full-time equated special education pupil. No local portion is subtracted ([sec. 51e](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1651e)). In districts this money is part of the section 22b payment.
+**The foundation allowance.** Under section 51e, the state pays 100 percent of the foundation allowance, up to the target, for each full-time equated special education pupil. No local portion is subtracted ([sec. 51e](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1651e)). In districts this money is part of the discretionary payment under section 22b.
 
-**A percentage of costs.** The state also reimburses 28.6138 percent of approved special education costs and 70.4165 percent of approved special education transportation costs. The percentages come from the *Durant* litigation. They are the shares the state must maintain under the Headlee Amendment, a 1978 change to the constitution that bars the state from reducing its share of the cost of activities it requires of local governments ([sec. 51c](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1651c); [art. IX, § 29](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IX-29)). Section 51c pays districts, and section 51a(2) pays intermediate districts ([sec. 51a(2), (12)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1651a)).
+**A percentage of costs.** The state also reimburses 28.6138 percent of approved special education costs and 70.4165 percent of approved special education transportation costs. The percentages come from the *Durant* litigation. They are the shares the state must maintain under the Headlee Amendment, a 1978 change to the constitution that bars the state from reducing its share of the cost of activities it requires of local governments ([sec. 51c](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1651c); [art. IX, § 29](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IX-29)). Section 51c pays districts, and section 51a(2) pays intermediate districts, regional agencies that each serve several local districts ([sec. 51a(2), (12)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1651a)).
 
-For example, the report lists Detroit's approved costs as $172,015,487 for programs and $21,059,657 for transportation. Applying the two percentages gives $64,049,640.79, the amount of its section 51c payment ([Michigan Department of Education, December 2026, p. 1499](https://www.michigan.gov/mde/-/media/Project/Websites/mde/OFM/State-Aid/State-Aid-Payment-Information-Page/All-FY2027-December-2026.pdf)).
+<details class="more">
+<summary>Detroit as an example, and how the two special education payments were separated</summary>
+
+For example, the department's December 2026 payment report lists Detroit's approved costs as $172,015,487 for programs and $21,059,657 for transportation. Applying the two percentages, 28.6138 and 70.4165, gives $64,049,640.79, the amount of its section 51c payment ([Michigan Department of Education, December 2026, p. 1499](https://www.michigan.gov/mde/-/media/Project/Websites/mde/OFM/State-Aid/State-Aid-Payment-Information-Page/All-FY2027-December-2026.pdf)).
 
 Before 2022-23 the foundation allowance for a special education pupil was counted toward the required percentages. A district received added money only if the percentage of the pupil's costs was more than the allowance. The legislature separated the two payments in stages, completed in 2023-24 ([HFA, special education, November 2026, p. 2](https://www.house.mi.gov/hfa/PDF/FiscalSnapshot/SchAid_Special_Education_Nov2026.pdf)).
 
+</details>
+
 **Local taxes.** Intermediate districts levy property taxes for special education. The rate may not exceed 1.75 times the rate authorized in 1993 ([MCL 380.1724a](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1724a)). HFA estimates that these taxes will raise about $1,600,000,000 in 2026-27 ([HFA, special education, November 2026, p. 1](https://www.house.mi.gov/hfa/PDF/FiscalSnapshot/SchAid_Special_Education_Nov2026.pdf)). The state adds money where a tax raises less per pupil, under section 56.
+
+In all, the act provides $2,264,337,500 of state money for special education in 2026-27 ([section 51a(1)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1651a)).
+
+<details class="more">
+<summary>The eight state payments for special education</summary>
 
 | Section | State special education money, 2026-27 | Amount |
 |---|---|---|
@@ -708,6 +781,8 @@ Before 2022-23 the foundation allowance for a special education pupil was counte
 
 The amounts are estimates or upper limits. If a payment under section 51a(2) falls short of the required percentages, the department pays the difference in the next fiscal year ([sec. 51a(3)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1651a)).
 
+</details>
+
 Costs above these payments and federal aid are paid from local taxes and districts' general funds. HFA reported that uncompensated special education costs were $679,400,000 statewide in 2024-25, rounded to the nearest $100,000 ([HFA, special education, November 2026, p. 1](https://www.house.mi.gov/hfa/PDF/FiscalSnapshot/SchAid_Special_Education_Nov2026.pdf)).
 
 ### Charter schools
@@ -716,19 +791,27 @@ SFA counted 288 charter schools in 2025-26, with more than 155,000 pupils, about
 
 Charter schools that teach online, called cyber schools, receive the same $10,300 ([sec. 20(6)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620); [MCL 380.553a](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-553a)). Statewide bodies that issue charters may have no more than 15 cyber school contracts among them ([MCL 380.552(2)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-552)).
 
-<aside class="callout" aria-labelledby="mi-det-h">
-<h3 id="mi-det-h">Detroit: two districts, one territory</h3>
+A 2016 law divided Detroit's school system into a new district that runs the schools and an old one that repays debt. The new district could not levy the operating tax, so the state paid its full allowance. Beginning in 2026-27 the state subtracts a local portion for it, as it does for other districts, although the new district's board authorized its own levy to begin in July 2027 ([BridgeDetroit](https://www.bridgedetroit.com/old-detroit-school-district-pays-off-decade-long-operating-debt-as-board-transfers-millage-remaining-liability/), secondary source).
+
+<details class="more">
+<summary>Detroit: the 2016 division, the 2026-27 change, the court ruling and the new tax</summary>
 
 <p><strong>The 2016 division.</strong> A 2016 law created a new district, the Detroit Public Schools Community District, to run the city's schools. The old district remained only to collect taxes and repay its debt (<a href="https://www.legislature.mi.gov/documents/2015-2016/publicact/htm/2016-PA-0192.htm">PA 192 of 2016</a>; <a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-12b">MCL 380.12b</a>). While the old district could levy the operating tax, the new one could not (<a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-386">MCL 380.386</a>). The new district therefore had no local portion, and the state paid its full foundation allowance (<a href="https://www.courts.michigan.gov/4a6644/siteassets/case-documents/uploads/opinions/final/coa/20260624_c379565_33_379565.opn.pdf">Court of Appeals, June 24, 2026, pp. 2-3</a>).</p>
 
 <p><strong>The change in 2026-27.</strong> The act treats the old district's operating debt as repaid and ends the special calculation (<a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620">sec. 20(4)</a>; <a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1622a">sec. 22a(2)(a)</a>; <a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1622b">sec. 22b(2)</a>). The state now subtracts a local portion for the new district, as it does for others. The December 2026 payment report counts $131,223,562 of local revenue, or $2,865.22 per general education pupil, and a state portion of $7,434.78 (<a href="https://www.michigan.gov/mde/-/media/Project/Websites/mde/OFM/State-Aid/State-Aid-Payment-Information-Page/All-FY2027-December-2026.pdf">Michigan Department of Education, December 2026, p. 1499</a>). The report shows the amount the formula counts. It does not show what the district has collected. The Atlas found no source that says how much local revenue the district will receive in 2026-27.</p>
 
 <p><strong>The tax.</strong> In June 2026 the Court of Appeals held that the old district could not keep levying the operating tax once it repaid a state emergency loan. In August 2026 voters approved an operating tax for the new district (<a href="https://www.chalkbeat.org/detroit/2026/08/04/dpscd-operating-millage-proposal-raises-critical-revenue-for-students/">Chalkbeat Detroit</a>, secondary source). In November the superintendent announced that the operating debt was paid off, and the board authorized a levy to begin in July 2027. The old district still owed $1,500,000,000 for buildings, rounded, as of July 2026 (<a href="https://www.bridgedetroit.com/old-detroit-school-district-pays-off-decade-long-operating-debt-as-board-transfers-millage-remaining-liability/">BridgeDetroit</a>, secondary source).</p>
-</aside>
+
+</details>
 
 ### Other grants
 
-A **categorical** grant is money set aside for a stated purpose. The table lists the other grants and allocations of state money in the act that are $10,000,000 or more for 2026-27. "One year" means that the act provides all or most of the amount for 2026-27 only. Payments for retirement, intermediate district operations and school debt are described in the next section.
+A **categorical** grant is money set aside for a stated purpose. The largest for 2026-27 are Great Start Readiness, a program for 4-year-olds, at $730,356,100; school safety and mental health, at $310,000,000; and free breakfast and lunch for all pupils, at $202,000,000 ([PA 25 of 2026](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0025.htm)).
+
+<details class="more">
+<summary>Every other state grant of $10,000,000 or more</summary>
+
+The table lists the other grants and allocations of state money in the act that are $10,000,000 or more for 2026-27. "One year" means that the act provides all or most of the amount for 2026-27 only. Payments for retirement, intermediate district operations and school debt are described in the next section.
 
 | Section | Purpose | State amount | One year |
 |---|---|---|---|
@@ -769,6 +852,8 @@ A **categorical** grant is money set aside for a stated purpose. The table lists
 
 Source: [PA 25 of 2026](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0025.htm), by section. Most amounts are upper limits. Where a section draws on more than one state fund, the table shows the total. Amounts are not actual spending.
 
+</details>
+
 ## Where the money comes from
 
 The Michigan Constitution requires the legislature to "maintain and support a system of free public elementary and secondary schools" ([art. VIII, § 2](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-VIII-2)). Most state money for schools comes from the School Aid Fund.
@@ -801,7 +886,12 @@ Michigan received $21,318 per student in 2023-24, compared with $21,065 national
 <figcaption id="shares-cap">Revenue from each source divided by the number of students (<a href="https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf">NCES, tables 1 and 4</a>; <a href="https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/michigan/">USAFacts</a>, a secondary source, uses the same data).</figcaption>
 </figure>
 
-**The School Aid Fund.** The constitution limits this fund to "aid to school districts, higher education, and school employees' retirement systems." It dedicates to the fund 60 percent of sales tax collected at the original 4 percent rate and all of the revenue from the 2 percentage points added to the sales and use taxes by Proposal A ([art. IX, § 8](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IX-8); [art. IX, § 11](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IX-11)). Statutes add other taxes. SFA's estimates for 2026-27, from May 2026, are:
+**The School Aid Fund.** The constitution limits this fund to "aid to school districts, higher education, and school employees' retirement systems." It dedicates to the fund 60 percent of sales tax collected at the original 4 percent rate and all of the revenue from the 2 percentage points added to the sales and use taxes by Proposal A ([art. IX, § 8](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IX-8); [art. IX, § 11](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IX-11)). Statutes add other taxes. The largest sources in 2026-27 are the sales tax, at an estimated 40.6 percent, the income tax, at 23.3 percent, and the State Education Tax on property, at 16.4 percent ([SFA, School Aid Fund revenue sources](https://sfa.senate.michigan.gov/media/35tfivax/dck12_revsourcessaf.pdf)).
+
+<details class="more">
+<summary>Estimated revenue from each source</summary>
+
+SFA's estimates for 2026-27, from May 2026, are:
 
 | Source | Estimated 2026-27 revenue | Share |
 |---|---|---|
@@ -816,6 +906,8 @@ Michigan received $21,318 per student in 2023-24, compared with $21,065 national
 | **Total** | **$19,603,100,000** | |
 
 Source: [SFA, School Aid Fund revenue sources](https://sfa.senate.michigan.gov/media/35tfivax/dck12_revsourcessaf.pdf), which rounds to the nearest $100,000.
+
+</details>
 
 For 2026-27 the legislature appropriated $18,856,252,300 from the fund for schools, and smaller amounts from the state general fund and several smaller funds. The act estimates total state spending on school aid at $19,390,174,600 ([PA 25, sec. 11 and enacting sec. 1](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0025.htm)).
 
@@ -840,15 +932,25 @@ Note: sinking fund taxes approved before March 29, 2017 may be up to 5 mills for
 
 Of these taxes, only the school operating tax is counted in the local portion in Step 3. The others do not reduce a district's foundation allowance payment. The State Education Tax is state revenue and is part of what pays for state aid.
 
-<aside class="callout" aria-labelledby="mi-tax-h">
-<h3 id="mi-tax-h">Two limits on property tax growth</h3>
+The state constitution and state law limit how fast taxable value may grow, and a rule called the Headlee rollback can lower a district's tax rate.
+
+<details class="more">
+<summary>How the two limits on property tax growth work</summary>
 
 <p><strong>The taxable value cap.</strong> School taxes are charged on taxable value and not market value. Since 1995 a property's taxable value may rise each year by no more than inflation or 5 percent, whichever is less, apart from additions. When the property is sold, its taxable value is reset to its state equalized valuation, an assessed value equal to half of market value (<a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-IX-3">art. IX, § 3</a>; <a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-211-27a">MCL 211.27a(2), (3)</a>; <a href="https://sfa.senate.michigan.gov/media/lcwh22hb/dck12_schoolfundingbasics.pdf">SFA, December 2026, slides 4, 8</a>).</p>
 
 <p><strong>The Headlee rollback.</strong> When the total taxable value of a district, not counting new construction, grows faster than inflation, the district's maximum tax rate is reduced (<a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-211-34d">MCL 211.34d(7), (8)</a>). A district's 18 voted mills can fall below 18 in this way. The state portion is calculated as if they had not (<a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1620">sec. 20(4)</a>).</p>
-</aside>
 
-**Federal money.** The act appropriates all federal money that becomes available, but for 2026-27 it lists many federal grants at $100 each. The listed federal total is $418,269,900, which is 82.6 percent less than the year before. The change is in how the budget lists the grants. It is not a measure of the federal aid that districts will receive ([PA 25, sec. 11(1)](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0025.htm); [HFA, enacted 2026-27 budget, p. 1 and item 45](https://www.house.mi.gov/hfa/PDF/Summaries/26h5630_SchAid_Enacted.pdf)). For special education alone, HFA expects federal money of about $500,000,000 ([HFA, special education, November 2026, p. 1](https://www.house.mi.gov/hfa/PDF/FiscalSnapshot/SchAid_Special_Education_Nov2026.pdf)).
+</details>
+
+**Federal money.** The act appropriates all federal money that becomes available, but for 2026-27 it lists many federal grants at $100 each.
+
+<details class="more">
+<summary>Why the act shows 82.6 percent less federal money than the year before</summary>
+
+The listed federal total is $418,269,900, which is 82.6 percent less than the year before. The change is in how the budget lists the grants. It is not a measure of the federal aid that districts will receive ([PA 25, sec. 11(1)](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0025.htm); [HFA, enacted 2026-27 budget, p. 1 and item 45](https://www.house.mi.gov/hfa/PDF/Summaries/26h5630_SchAid_Enacted.pdf)). For special education alone, HFA expects federal money of about $500,000,000 ([HFA, special education, November 2026, p. 1](https://www.house.mi.gov/hfa/PDF/FiscalSnapshot/SchAid_Special_Education_Nov2026.pdf)).
+
+</details>
 
 ### School employee retirement
 
@@ -889,6 +991,12 @@ No Michigan Supreme Court decision in force orders the state to provide an adequ
 - **Growth of the weights.** The legislature stated its intent to raise the Step 4 weights every year until they reach the levels in the tables. The act sets no schedule, and a statement of intent does not appropriate money ([sec. 6(21)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1606)).
 - **A weighted formula for special education.** The act states the legislature's intent to begin a weighted special education formula in the fiscal year ending September 30, 2028. The listed weights range from 1.1 to 3.8, depending on the disability. The act does not say whether they would replace or be added to the foundation allowance ([PA 25, sec. 51i](https://www.legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0025.htm)).
 - **January 2027 revenue conference.** State law requires a conference on revenue estimates each January and May. The January 2027 conference will update the School Aid Fund estimates used for the 2027-28 budget ([MCL 18.1367b](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-18-1367b); [HFA, May 2026 agreement](https://www.house.mi.gov/hfa/PDF/RevenueForecast/CREC_Memo_Final_Summary_May2026.pdf)).
+
+<details class="more">
+<summary>A pending suit over Detroit funding, conditions on safety money, and a possible tax measure</summary>
+
 - **A pending funding suit.** *N.W. v. Whitmer*, filed on behalf of Detroit students in April 2026, asks for more state funding for the Detroit district and relief from debt ([Chalkbeat Detroit](https://www.chalkbeat.org/detroit/2026/05/05/dpscd-should-get-increased-funding-according-to-lawsuit-against-michigan/), secondary source). It was open in the Court of Claims on December 26, 2026, with no ruling on its merits posted ([court record](https://www.courts.michigan.gov/case-search/?searchQuery=26-000076)). A related complaint was filed in Wayne County Circuit Court in August 2026 ([Harvard Youth Law Lab](https://ylab.law.harvard.edu/michigan/), secondary source). The Atlas searched the state courts' online records for other suits over adequacy, equity or special education funding and found none open. Those records cover the Supreme Court, Court of Appeals and Court of Claims. Trial court and federal dockets were not searched.
 - **Conditions on safety money.** A federal suit challenges the requirement that districts waive legal privileges to receive section 31aa money. It was pending when last reported ([Thrun Law Firm](https://www.thrunlaw.com/news/section-31aa-update-the-saga-continues/), secondary source). The 2026 act narrowed the requirement ([sec. 31aa(6)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1631aa)).
 - **A possible tax measure.** In March 2026 the campaign for a ballot measure to raise taxes on high incomes for schools suspended its effort. It said it would aim for the 2028 ballot ([Bridge Michigan](https://bridgemi.com/michigan-education-watch/group-halts-tax-the-rich-ballot-effort-to-raise-funds-for-michigan-schools), secondary source).
+
+</details>
