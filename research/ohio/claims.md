@@ -13,6 +13,7 @@ Page: `src/content/states/ohio.md` (not started) · Source packet: `research/ohi
 - 2026-12-26: part B (revenue, property tax, side topics) finished and read by the main session. Parts A to D joined into `sources.md`: 477 quotes, 0 missing. Part D holds the main session's additions and controls where parts differ.
 - 2026-12-26: part B's researcher sent a county election board's site one more request, with a changed address and agent name, after it had refused the first. That breaks the blocked-site rule. It stopped there, and nothing from that site was obtained or used.
 - 2026-12-26: the fiscal year 2023 phase-in for disadvantaged pupil aid was 33.33 percent, not H.B. 110's 14 percent: H.B. 45 (134th General Assembly, signed January 6, 2023) changed it.
+- 2026-12-27: finer rules folded on branch `ohio-fold` (owner: "Fold Ohio next"; show before committing). About 5,000 words show, down from 8,938. Old and new text compared: no rule, figure or link dropped. The district chart now comes before its table. A shorter six-district funding table shows, with every line in a fold-out. Figure and content checks pass; a lay-reader read the page with the fold-outs closed, and the notes were applied.
 
 ## Acts that change H.B. 96's school funding law
 

@@ -375,7 +375,12 @@ These steps apply to the state's city, local and exempted village school distric
 
 Ohio counts students by **average daily membership**, or **ADM**. Each district reports its enrollment to the department as of the last day of October, March and June ([R.C. 3317.03(A)](https://codes.ohio.gov/ohio-revised-code/section-3317.03)). The formula uses two versions of the count.
 
-**Enrolled average daily membership (enrolled ADM)** is the number of students a district educates, whether or not they live there. The department starts with the students in kindergarten through grade 12 who live in the district and are served by it. It then makes these adjustments ([R.C. 3317.02(K)](https://codes.ohio.gov/ohio-revised-code/section-3317.02); [3317.03(A)](https://codes.ohio.gov/ohio-revised-code/section-3317.03)):
+**Enrolled average daily membership (enrolled ADM)** is the number of students a district educates, whether or not they live there. It leaves out residents who attend a community school, another district, or a private school on a state scholarship.
+
+<details class="more">
+<summary>How the count is adjusted, and how it worked before 2022</summary>
+
+The department starts with the students in kindergarten through grade 12 who live in the district and are served by it. It then makes these adjustments ([R.C. 3317.02(K)](https://codes.ohio.gov/ohio-revised-code/section-3317.02); [3317.03(A)](https://codes.ohio.gov/ohio-revised-code/section-3317.03)):
 
 - It adds students who come from other districts under **open enrollment**, a policy that lets a district accept students who live elsewhere.
 - It does not count residents who attend a community school, a science, technology, engineering and mathematics (STEM) school, or another district through open enrollment.
@@ -384,15 +389,27 @@ Ohio counts students by **average daily membership**, or **ADM**. Each district 
 
 Before fiscal year 2022, the state counted many of these students in the district where they lived and then deducted money from that district to pay the school they attended ([Congress of Parents, ¶ 56](https://static.case.law/ohio-st-3d/111/html/0568-01.html)). Since September 30, 2021, the state has paid community schools and scholarships directly ([H.B. 110](https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hb110/07_EN/pdf/)).
 
+</details>
+
 **Base cost enrolled average daily membership (base cost enrolled ADM)** is used to price the base cost and measure local capacity. It is the greater of the district's enrolled ADM for the year before or its average for the three years before ([R.C. 3317.02(C)](https://codes.ohio.gov/ohio-revised-code/section-3317.02)). A district that is losing students is therefore priced on a higher count for a time. The state's payment in Step 3 is still multiplied by current enrolled ADM. In Vinton County Local, for example, the three-year average is 1,545.62 students and current enrolled ADM is 1,419.46 ([ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel)).
 
+<details class="more">
+<summary>Students counted twice, or not at all</summary>
+
 No student counts as more than one, except that a student with a disability or in career-technical education is also counted in a separate total used for that aid. The count leaves out students who have graduated, who are not Ohio residents, or who are 22 or older, except certain veterans. It also leaves out a student who missed a required state test the year before without an excuse ([R.C. 3317.03(C), (E)](https://codes.ohio.gov/ohio-revised-code/section-3317.03)). The director of the department may order a district's count corrected ([R.C. 3317.03(K)](https://codes.ohio.gov/ohio-revised-code/section-3317.03)).
+
+</details>
 
 ### Step 2: Price the base cost
 
 The **base cost** is the formula's estimate of what it costs, in state and local money together, "to educate a typically developing student" ([Legislative Service Commission (LSC) Greenbook](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf)). LSC is the staff agency that serves the General Assembly. The law does not set one amount per student. It lists positions and costs, funds each by a ratio or an amount per student, and adds them for each district ([R.C. 3317.011](https://codes.ohio.gov/ohio-revised-code/section-3317.011)).
 
-The base cost has five components. "Students" in this table means base cost enrolled average daily membership.
+The base cost has five components: teachers, student support, district leadership, building leadership and operations, and athletics. For teachers, the law funds one for every 20 students in kindergarten, 23 in grades 1 to 3, 25 in grades 4 to 8 and 27 in grades 9 to 12. It adds special teachers for subjects such as art, music and physical education.
+
+<details class="more">
+<summary>What the law funds in each component</summary>
+
+"Students" in this table means base cost enrolled average daily membership.
 
 | Component | What the law funds |
 |---|---|
@@ -402,7 +419,16 @@ The base cost has five components. "Students" in this table means base cost enro
 | **Building leadership and operations** ([R.C. 3317.011(G)](https://codes.ohio.gov/ohio-revised-code/section-3317.011)) | One building leader for every 450 students. One clerical position for every 400 students, with at least one and at most three per building. Building operations at the statewide average number of square feet per student times the average cost per square foot |
 | **Athletics** ([R.C. 3317.011(H)](https://codes.ohio.gov/ohio-revised-code/section-3317.011)) | Statewide average spending per student on athletics, for a district that belongs to an athletic association or fields teams in at least three sports |
 
-**Salaries.** Most positions are priced at the statewide average salary for that job, plus 16 percent for benefits and a fixed amount for health insurance. The law sets the superintendent and treasurer amounts itself. The superintendent is priced at $160,000 in a district with more than 4,000 students and at $80,000 in a district with fewer than 500. The treasurer is priced at $130,000 and $60,000. Amounts for districts in between rise in a straight line. Benefits and insurance are added to each. The amounts for other administrators and building leaders are scaled to the superintendent's ([R.C. 3317.011(F), (G)](https://codes.ohio.gov/ohio-revised-code/section-3317.011)).
+</details>
+
+**Salaries.** Most positions are priced at the statewide average salary for that job, plus 16 percent for benefits and a fixed amount for health insurance.
+
+<details class="more">
+<summary>How administrators are priced</summary>
+
+The law sets the superintendent and treasurer amounts itself. The superintendent is priced at $160,000 in a district with more than 4,000 students and at $80,000 in a district with fewer than 500. The treasurer is priced at $130,000 and $60,000. Amounts for districts in between rise in a straight line. Benefits and insurance are added to each. The amounts for other administrators and building leaders are scaled to the superintendent's ([R.C. 3317.011(F), (G)](https://codes.ohio.gov/ohio-revised-code/section-3317.011)).
+
+</details>
 
 **The year of the prices.** H.B. 96 uses fiscal year 2022 data for salaries, benefits, insurance and spending per student in both fiscal years 2026 and 2027. Student counts and property values are more recent ([R.C. 3317.011(B)](https://codes.ohio.gov/ohio-revised-code/section-3317.011)). For fiscal year 2027 the average teacher costs $96,058.46: a salary of $68,022.22, benefits at 16 percent, and $17,152.68 for insurance ([ODEW, September 2026](https://education.ohio.gov/getattachment/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/FY27-SFPR-Funding-Line-by-Line-Explanation-9-23-2026.pdf.aspx?lang=en-US); [ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel)).
 
@@ -430,7 +456,12 @@ The law also uses a **statewide average base cost per pupil** to price special e
 | **Income:** total federal adjusted gross income of residents. The lesser of the three-year average or the latest year | 20 percent |
 | **Median income:** the median income of residents multiplied by the number of tax returns | 20 percent |
 
-The weighted total is multiplied by a **local capacity percentage** of up to 2.5 percent. The percentage depends on the district's **median income ratio**: its median income divided by the median for all districts, which is $54,182 for fiscal year 2027 ([ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel)):
+The weighted total is multiplied by a **local capacity percentage** of up to 2.5 percent. It is lower for a district whose residents have lower incomes.
+
+<details class="more">
+<summary>How the local capacity percentage is set</summary>
+
+The percentage depends on the district's **median income ratio**: its median income divided by the median for all districts, which is $54,182 for fiscal year 2027 ([ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel)):
 
 | District's median income ratio | Local capacity percentage |
 |---|---|
@@ -439,6 +470,8 @@ The weighted total is multiplied by a **local capacity percentage** of up to 2.5
 | 1.0 or lower | 2.25 percent times the district's ratio |
 
 Two districts with equal property and income per student can therefore have different local capacities if their median incomes differ.
+
+</details>
 
 **The state share** is the base cost per student minus local capacity per student. If local capacity is more than 90 percent of the base cost, the state pays 10 percent of the base cost. The result is multiplied by current enrolled ADM ([R.C. 3317.017(B)](https://codes.ohio.gov/ohio-revised-code/section-3317.017)).
 
@@ -449,22 +482,7 @@ Two districts with equal property and income per student can therefore have diff
 
 The **state share percentage** is the state share per student divided by the base cost per student. It may not be less than 10 percent ([R.C. 3317.017(C)](https://codes.ohio.gov/ohio-revised-code/section-3317.017)). The formula uses it again to divide the cost of special education, English learner, gifted and career-technical aid between the state and the district. It describes these calculations only. It is not the share of a district's total revenue that comes from the state.
 
-**Six districts.** The figures below are from the department's payment reports of December 18, 2026. They are calculations made during the year, and the department recalculates them as counts change. The Atlas rebuilt all 609 districts' payments from the statute and the data in those reports. Total formula funding came within $1 of the department's figure in 597 districts and within $2 in these six.
-
-| Fiscal year 2027 | Steubenville City | Olentangy Local | Vinton County Local | Lancaster City | Columbus City | Cleveland Municipal |
-|---|---|---|---|---|---|---|
-| Enrolled average daily membership (ADM) | 2,418.43 | 23,054.23 | 1,419.46 | 5,659.60 | 41,438.07 | 28,538.62 |
-| Taxable property per student | $90,774 | $305,559 | $354,728 | $261,840 | $404,994 | $229,710 |
-| Median income | $37,896.50 | $105,581 | $47,007 | $49,371 | $44,865 | $36,959 |
-| Local capacity percentage | 1.57% | 2.50% | 1.95% | 2.05% | 1.86% | 1.53% |
-| Base cost per student | $8,216.39 | $8,046.10 | $8,168.53 | $8,214.74 | $8,115.40 | $8,133.54 |
-| Local capacity per student | $1,505.54 | $7,782.34 | $5,521.38 | $4,978.60 | $7,145.68 | $3,409.22 |
-| State share per student | $6,710.85 | $804.61 | $2,647.15 | $3,236.14 | $969.72 | $4,724.32 |
-| State share percentage | 81.7% | 10.0% | 32.4% | 39.4% | 11.9% | 58.1% |
-
-Source: [ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel). Property is the value the formula uses, divided by base cost enrolled ADM.
-
-Olentangy's local capacity is 97 percent of its base cost, so the 10 percent minimum sets its state share. Of the 609 districts, 142 are at the minimum. Property alone does not decide the result. Vinton County's taxable property per student is higher than Olentangy's, but its median income is less than half of Olentangy's, which lowers its local capacity percentage.
+**Six districts.** The figures below are from the department's payment reports of December 18, 2026. They are calculations made during the year, and the department recalculates them as counts change. The Atlas rebuilt all 609 districts' payments from the statute and the data in those reports. As a check on this page's account of the formula, the rebuilt totals came within $1 of the department's in 597 districts and within $2 in these six.
 
 <figure class="diagram shares" aria-labelledby="oh-six-cap">
 <p class="shares__title">How the base cost per student is divided, fiscal year 2027</p>
@@ -501,14 +519,41 @@ Olentangy's local capacity is 97 percent of its base cost, so the 10 percent min
 <figcaption id="oh-six-cap">The state share of each district's base cost per student, and the remainder left to local sources (<a href="https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel">ODEW, December 2026</a>). Other state aid is not included.</figcaption>
 </figure>
 
+Olentangy's local capacity is $7,782.34 per student, or 97 percent of its base cost. Subtracting it would leave less than 10 percent, so the minimum applies. The state pays $804.61, and the remainder is $7,241.49. Of the 609 districts, 142 are at the minimum. Property alone does not decide the result. Vinton County has more taxable property per student than Olentangy, $354,728 against $305,559. Its median income is less than half of Olentangy's, $47,007 against $105,581, which lowers its local capacity percentage.
+
+<details class="more">
+<summary>The six districts: property, income and state share</summary>
+
+| Fiscal year 2027 | Steubenville City | Olentangy Local | Vinton County Local | Lancaster City | Columbus City | Cleveland Municipal |
+|---|---|---|---|---|---|---|
+| Enrolled average daily membership (ADM) | 2,418.43 | 23,054.23 | 1,419.46 | 5,659.60 | 41,438.07 | 28,538.62 |
+| Taxable property per student | $90,774 | $305,559 | $354,728 | $261,840 | $404,994 | $229,710 |
+| Median income | $37,896.50 | $105,581 | $47,007 | $49,371 | $44,865 | $36,959 |
+| Local capacity percentage | 1.57% | 2.50% | 1.95% | 2.05% | 1.86% | 1.53% |
+| Base cost per student | $8,216.39 | $8,046.10 | $8,168.53 | $8,214.74 | $8,115.40 | $8,133.54 |
+| Local capacity per student | $1,505.54 | $7,782.34 | $5,521.38 | $4,978.60 | $7,145.68 | $3,409.22 |
+| State share per student | $6,710.85 | $804.61 | $2,647.15 | $3,236.14 | $969.72 | $4,724.32 |
+| State share percentage | 81.7% | 10.0% | 32.4% | 39.4% | 11.9% | 58.1% |
+
+Source: [ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel). Property is the value the formula uses, divided by base cost enrolled ADM.
+
+</details>
+
 ### Step 4: Targeted assistance and student aid
 
-**Targeted assistance** is added aid for districts with low property value and income. It is not tied to a particular use. It has two parts, and both measure wealth as 60 percent property value and 40 percent residents' income ([R.C. 3317.0217](https://codes.ohio.gov/ohio-revised-code/section-3317.0217)):
+**Targeted assistance** is added aid for districts with low property value and income. It is not tied to a particular use. It has two parts, and both measure wealth as 60 percent property value and 40 percent residents' income ([R.C. 3317.0217](https://codes.ohio.gov/ohio-revised-code/section-3317.0217)).
+
+The capacity amount helps districts whose total tax base is small. The wealth amount helps districts with low wealth per student. Steubenville receives both, a total of $6,963,303.97, and Columbus receives neither. Olentangy's wealth per student is above the median, but it still receives a wealth amount of $4,850,310.57, because some districts above the median qualify ([ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel)).
+
+<details class="more">
+<summary>How the two parts of targeted assistance are calculated</summary>
 
 - **The capacity amount** compares the district's total wealth with that of the median district. A district below the median receives 0.8 percent of the difference. This part favors districts whose total tax base is small. A district with fewer than 200 students receives nothing. A district with 200 to 400 students receives 5 percent of the amount. The percentage then rises steadily, and a district with 600 or more receives the full amount.
 - **The wealth amount** compares wealth per student. The department divides the median district's wealth per student by the district's own. The result is the district's **wealth index**, which is lower for wealthier districts. If it is 0.8 or more, the district receives, for each student, 1.4 percent of the median wealth per student minus 1.12 percent of its own. Because the cutoff is 0.8, some districts above the median also qualify.
 
 Steubenville receives both parts, a total of $6,963,303.97. Olentangy's wealth per student is above the median, but its wealth index is 0.84, so it receives a wealth amount of $4,850,310.57. Columbus receives neither part. Its total wealth is above the median, and its wealth index is 0.66 ([ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel)). H.B. 96 ended a third part, supplemental targeted assistance, which had gone mainly to lower-wealth urban districts where many residents attended schools outside the district ([LSC Greenbook](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf)).
+
+</details>
 
 **Special education.** The formula places students with disabilities in six categories. Each category has a **multiple**, a number that is multiplied by the statewide average base cost to give the added cost of serving the student ([R.C. 3317.013](https://codes.ohio.gov/ohio-revised-code/section-3317.013)):
 
@@ -521,10 +566,17 @@ Steubenville receives both parts, a total of $6,963,303.97. Olentangy's wealth p
 | 5 | Orthopedic disability, multiple disabilities | 2.6830 | $22,112.24 |
 | 6 | Autism, traumatic brain injury, both visual and hearing impairment | 3.9554 | $32,598.86 |
 
-The last column is the multiple times $8,241.61, calculated by the Atlas. The state pays that amount times the district's state share percentage, in addition to the base cost ([R.C. 3317.022(A)(3)](https://codes.ohio.gov/ohio-revised-code/section-3317.022)). For a category 2 student, Steubenville receives about 82 percent of the added cost and Olentangy receives 10 percent. Two further rules apply:
+The last column is the multiple times $8,241.61, calculated by the Atlas. The state pays that amount times the district's state share percentage, in addition to the base cost ([R.C. 3317.022(A)(3)](https://codes.ohio.gov/ohio-revised-code/section-3317.022)). For a category 2 student, Steubenville receives about 82 percent of the added cost and Olentangy receives 10 percent. The department also holds back 10 percent of this aid to help with unusually high costs, and a district must spend at least a set amount on special education.
+
+<details class="more">
+<summary>The high-cost set-aside and the spending requirement</summary>
+
+Two rules apply to special education aid:
 
 - **A set-aside for high costs.** The department holds back 10 percent of each district's special education aid ([R.C. 3317.0215](https://codes.ohio.gov/ohio-revised-code/section-3317.0215)). The money helps pay for students in categories 2 to 6 whose costs pass a threshold: $27,375 for categories 2 to 5 and $32,850 for category 6. The state pays half of the cost above the threshold, plus the other half times the state share percentage ([R.C. 3317.0214](https://codes.ohio.gov/ohio-revised-code/section-3317.0214)). The set-aside also pays some costs of special education students in joint vocational districts.
 - **A spending requirement.** A district must spend at least a set amount on special education: its base cost per student for each student with a disability, plus the full added cost in the table. The requirement counts the whole cost, not only the part the state pays ([R.C. 3317.022(B)](https://codes.ohio.gov/ohio-revised-code/section-3317.022)).
+
+</details>
 
 **Disadvantaged pupil impact aid (DPIA)** is paid for students the department identifies as economically disadvantaged. The state share percentage does not apply to it. The district receives ([R.C. 3317.022(A)(4)](https://codes.ohio.gov/ohio-revised-code/section-3317.022)):
 
@@ -535,11 +587,23 @@ The last column is the multiple times $8,241.61, calculated by the Atlas. The st
 
 Squaring the ratio directs more money per student to districts where disadvantage is concentrated. The statewide percentage for fiscal year 2027 is 53.86. Cleveland, at 95.21 percent, has an index of 3.13 and receives $1,319.00 per disadvantaged student. Olentangy, at 10.33 percent, has an index of 0.04 and receives $15.52 ([ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel); per-student amounts calculated by the Atlas).
 
+For fiscal year 2027 the count is 65 percent of the number reported for fiscal year 2025 plus 35 percent of the students now certified for free school meals. Districts may spend DPIA only on uses listed in the law.
+
+<details class="more">
+<summary>How disadvantaged students are counted, and what the aid may pay for</summary>
+
 H.B. 96 changed how these students are counted. For fiscal year 2027 the count is 65 percent of the number reported for fiscal year 2025 plus 35 percent of current **directly certified** students, those certified as eligible for free school meals by category under federal rules. A later act provides that the count may not be greater than enrolled ADM ([Section 265.215, as amended by H.B. 434](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb434/05_EN/html/)). Lancaster reported 5,860.21 disadvantaged students in fiscal year 2025, more than its current enrollment, and 2,473.28 of its students are directly certified. Its count for aid is 4,674.78.
 
 Districts must spend DPIA on uses listed in the law. They include longer school days, reading intervention, dropout prevention, school safety, mental and physical health services, family engagement and mentoring. A district must plan the spending with at least one community partner named in the law, such as a health board or an educational service center ([R.C. 3317.25](https://codes.ohio.gov/ohio-revised-code/section-3317.25)). Senate Bill (S.B.) 19 added two uses related to mathematics instruction in 2026 ([S.B. 19](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb19/07_EN/html/)). The part of the base cost that pays for student wellness and success positions is also restricted. It must be spent on the health, prevention, family and student services in that list, and at least half must go to mental or physical health services ([R.C. 3317.26](https://codes.ohio.gov/ohio-revised-code/section-3317.26)).
 
-**Other aid.** The remaining parts of the formula, and payments made alongside it, are smaller. Totals are the Atlas's sums of the department's December 2026 payment reports for traditional districts.
+</details>
+
+**Other aid.** The formula also pays for English learners, gifted students and career-technical education. Transportation, special education transportation and preschool special education are paid alongside it. Transportation is the largest of these, at $723,228,769.37 ([ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel)).
+
+<details class="more">
+<summary>How each kind of other aid is calculated, including transportation</summary>
+
+Totals are the Atlas's sums of the department's December 2026 payment reports for traditional districts.
 
 | Aid | How it is calculated | State share applied | Fiscal year 2027 |
 |---|---|---|---|
@@ -552,11 +616,18 @@ Districts must spend DPIA on uses listed in the law. They include longer school 
 
 English learner aid may be spent only on services for English learners, and gifted aid only on gifted identification and services. At least 75 percent of career-technical aid must go to program costs other than personnel ([R.C. 3317.022(I), (J)](https://codes.ohio.gov/ohio-revised-code/section-3317.022); [3317.014](https://codes.ohio.gov/ohio-revised-code/section-3317.014)).
 
+</details>
+
 ### Step 5: Guarantees, phase-in and supplements
 
 **Core foundation funding** is the sum of seven items: the state share, targeted assistance, special education, DPIA, English learner aid, gifted aid and career-technical aid. Transportation and preschool aid are not in it. The formula compares it with what the district received in the past.
 
-**The phase-in.** When the General Assembly enacted the formula in 2021, it did not pay the full calculated amount at once. Each year a district received its fiscal year 2020 funding, called its **funding base**, plus a percentage of the difference between that base and the new formula's amount ([R.C. 3317.022](https://codes.ohio.gov/ohio-revised-code/section-3317.022)). The budget acts set these percentages:
+**The phase-in.** When the General Assembly enacted the formula in 2021, it did not pay the full calculated amount at once. Each year a district received its fiscal year 2020 funding, called its **funding base**, plus a percentage of the difference between that base and the new formula's amount ([R.C. 3317.022](https://codes.ohio.gov/ohio-revised-code/section-3317.022)). The percentage reached 100 in fiscal year 2027. That does not mean that the prices are current, since the base cost uses fiscal year 2022 data.
+
+<details class="more">
+<summary>The percentages by year, and what a court said about full funding</summary>
+
+The budget acts set these percentages:
 
 | Fiscal year | General phase-in | DPIA phase-in | Set by |
 |---|---|---|---|
@@ -567,7 +638,9 @@ English learner aid may be spent only on services for English learners, and gift
 | 2026 | 83.33% | 83.33% | [H.B. 96, Section 265.220](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/) |
 | 2027 | 100% | 100% | [H.B. 96, Section 265.220](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/) |
 
-The department's September 2026 guide to its payment reports says fiscal year 2027 is the first year in which these payments "are fully phased-in" ([ODEW, September 2026](https://education.ohio.gov/getattachment/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/FY27-SFPR-Funding-Line-by-Line-Explanation-9-23-2026.pdf.aspx?lang=en-US)). That describes the phase-in percentage. It does not mean that the prices are current, since the base cost uses fiscal year 2022 data. In October 2026 a state appeals court wrote that the General Assembly "never fully funded the Fair School Funding Plan," in a ruling that discusses funding through 2025 ([Columbus City School District v. State, ¶ 101](https://www.supremecourt.ohio.gov/rod/docs/pdf/10/2026/2026-Ohio-4047.pdf)). The guide describes the percentage paid under the 2025 budget act. The court compared earlier years' funding with the plan's full amounts.
+The department's September 2026 guide to its payment reports says fiscal year 2027 is the first year in which these payments "are fully phased-in" ([ODEW, September 2026](https://education.ohio.gov/getattachment/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/FY27-SFPR-Funding-Line-by-Line-Explanation-9-23-2026.pdf.aspx?lang=en-US)). That describes the phase-in percentage. In October 2026 a state appeals court wrote that the General Assembly "never fully funded the Fair School Funding Plan," in a ruling that discusses funding through 2025 ([Columbus City School District v. State, ¶ 101](https://www.supremecourt.ohio.gov/rod/docs/pdf/10/2026/2026-Ohio-4047.pdf)). The guide describes the percentage paid under the 2025 budget act. The court compared earlier years' funding with the plan's full amounts.
+
+</details>
 
 **Three guarantees** still apply when the phase-in is complete:
 
@@ -575,11 +648,21 @@ The department's September 2026 guide to its payment reports says fiscal year 20
 - **Transitional transportation aid.** The same rule applies separately to transportation, also compared with fiscal year 2020. It paid $21,333,579.11 to 49 districts.
 - **Formula transition supplement.** If a district's core funding, transitional aid and transportation together are less than its funding for fiscal year 2021, the state pays that difference too ([H.B. 96, Section 265.230](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/)). The 2021 amount includes student wellness funds that the 2020 amount leaves out. It paid $60,693,399.57 to 159 districts.
 
-The first guarantee has an exception. If a district accepts fewer open enrollment students than the year before, and the drop is at least 20 students or 10 percent, whichever is greater, its transitional aid is reduced by $8,241.61 for each student beyond that threshold ([R.C. 3317.019(C)](https://codes.ohio.gov/ohio-revised-code/section-3317.019)). In the December 2026 payment, Columbus's open enrollment count fell by 56.61 students against a threshold of 21.33, which reduced its transitional aid by $290,764.34.
+<details class="more">
+<summary>An exception for districts that take in fewer students from other districts</summary>
+
+Temporary transitional aid, the first guarantee, has an exception. If a district accepts fewer open enrollment students, who live in other districts, than the year before, and the drop is at least 20 students or 10 percent, whichever is greater, its transitional aid is reduced by $8,241.61 for each student beyond that threshold ([R.C. 3317.019(C)](https://codes.ohio.gov/ohio-revised-code/section-3317.019)). In the December 2026 payment, Columbus's open enrollment count fell by 56.61 students against a threshold of 21.33, which reduced its transitional aid by $290,764.34.
+
+</details>
 
 A district on a guarantee does not gain from a small increase in its formula amount, because the guarantee falls by the same sum. Its total rises only when the formula amount passes the guaranteed one.
 
-**Supplements** are added after the guarantees:
+**Supplements** are added after the guarantees. Every district receives $40 per student. Districts receive more if their enrollment has grown enough or if their state report card ratings are high enough or have improved.
+
+<details class="more">
+<summary>The three supplements</summary>
+
+The three supplements are:
 
 | Supplement | Who receives it | Amount, fiscal year 2027 | December 2026 total |
 |---|---|---|---|
@@ -589,7 +672,29 @@ A district on a guarantee does not gain from a small increase in its formula amo
 
 Progress is one component of the state report card. H.B. 96 also makes a separate payment in June to a district that has lost more than 10 percent of its taxable utility property, such as power plant equipment ([Section 265.240](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/)).
 
+</details>
+
 **The six districts, start to finish.** The lines follow the department's payment report, which has two totals. **Total formula funding** is core foundation funding plus the guarantees, transportation, and the base funding and enrollment growth supplements. **Total state support** adds three payments made outside the formula: the performance supplement, preschool special education and special education transportation.
+
+<div class="fixed-first">
+
+| Fiscal year 2027 | Steubenville City | Olentangy Local | Vinton County Local | Lancaster City | Columbus City | Cleveland Municipal |
+|---|---|---|---|---|---|---|
+| **Core foundation funding** | **$29,847,417.12** | **$27,938,068.42** | **$6,791,064.34** | **$34,784,488.50** | **$94,795,345.80** | **$259,714,845.96** |
+| Temporary transitional aid | $0 | $0 | $7,898,142.80 | $0 | $19,438,077.75 | $21,072,699.46 |
+| Transportation, with its guarantee | $882,682.29 | $8,377,781.92 | $1,906,250.36 | $1,492,209.22 | $31,957,377.14 | $18,415,157.31 |
+| Formula transition supplement | $0 | $0 | $810,821.85 | $0 | $2,489,547.57 | $4,303,406.15 |
+| Base funding supplement | $96,737.31 | $922,169.31 | $56,778.24 | $226,384.20 | $1,657,522.61 | $1,141,544.65 |
+| Enrollment growth supplement | $0 | $5,763,558.16 | $0 | $0 | $0 | $0 |
+| **Total formula funding** | **$30,826,836.72** | **$43,001,577.81** | **$17,463,057.59** | **$36,503,081.92** | **$150,337,870.87** | **$304,647,653.53** |
+| **Total state support** | **$31,275,472.51** | **$47,014,071.77** | **$17,769,658.01** | **$38,018,501.93** | **$165,383,332.01** | **$324,916,415.72** |
+
+</div>
+
+Source: [ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel).
+
+<details class="more">
+<summary>Every line for the six districts</summary>
 
 | Fiscal year 2027 | Steubenville City | Olentangy Local | Vinton County Local | Lancaster City | Columbus City | Cleveland Municipal |
 |---|---|---|---|---|---|---|
@@ -614,17 +719,29 @@ Progress is one component of the state report card. H.B. 96 also makes a separat
 
 Source: [ODEW, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/Districts-Payment-Reports-in-Excel). The department then subtracts payments to educational service centers and makes other transfers, such as tuition, to reach the net amount it pays.
 
-Vinton County's formula amount is $6,791,064.34, and its funding base from fiscal year 2020 is $14,689,207.14. Transitional aid makes up the difference, so the guarantee is larger than the formula amount. Its enrollment fell 8.8 percent from fiscal year 2023 to 2026. Steubenville, Olentangy and Lancaster are above both guarantees. Statewide, 275 districts receive neither transitional aid nor the formula transition supplement, and 139 receive both.
+</details>
+
+Vinton County's formula amount is $6,791,064.34, and its funding base from fiscal year 2020 is $14,689,207.14. Transitional aid makes up the difference, so the guarantee is larger than the formula amount. Its enrollment fell 8.8 percent from fiscal year 2023 to 2026. Steubenville, Olentangy and Lancaster receive neither transitional aid nor the formula transition supplement. Statewide, 275 districts receive neither payment, and 139 receive both.
+
+<details class="more">
+<summary>Statewide totals, and how they compare with other published figures</summary>
 
 **All 609 districts.** Core foundation funding totals $6,356,203,513.57, total formula funding $8,142,152,159.06 and total state support $8,511,937,506.05 (Atlas sums of the December 2026 payment reports). The department's guide rounds the last figure to "over $8.5 billion" ([ODEW, September 2026](https://education.ohio.gov/getattachment/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Traditional-School-Districts/FY27-SFPR-Funding-Line-by-Line-Explanation-9-23-2026.pdf.aspx?lang=en-US)). LSC's estimate of $8.26 billion for traditional districts was made when the budget was enacted and does not cover the same payments ([LSC Greenbook](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf)).
+
+</details>
 
 ### Scholarships for private schools
 
 Ohio pays for students to attend private schools and private special education programs through five scholarship, or voucher, programs. The largest are the two parts of the **Educational Choice Scholarship Program**, called EdChoice. A state appeals court held EdChoice unconstitutional in October 2026. The ruling is on hold during an appeal, so the program continues ([Columbus City School District v. State, ¶¶ 122-123](https://www.supremecourt.ohio.gov/rod/docs/pdf/10/2026/2026-Ohio-4047.pdf)). Key cases, below, describes the decision.
 
+Traditional EdChoice is mainly for students assigned to low-ranked public school buildings. EdChoice Expansion is open to other students, and its amounts fall as family income rises. The other three programs are for Cleveland residents, students with autism and students with other disabilities. Expansion is the largest program: nearly 104,200 students and $532.9 million in fiscal year 2026 ([LSC, School Choice Program Funding, November 2026](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-choice-program-funding.pdf)).
+
+<details class="more">
+<summary>The five programs: eligibility, amounts and students</summary>
+
 | Program | Who is eligible | Maximum amount | Fiscal year 2026 students and payments |
 |---|---|---|---|
-| **Traditional EdChoice** ([R.C. 3310.03](https://codes.ohio.gov/ohio-revised-code/section-3310.03)) | Mainly students assigned to a low-ranked public school building in a district with many low-income students (see below) | $6,166 in kindergarten through grade 8; $8,408 in grades 9 to 12 | About 41,800; $284.7 million |
+| **Traditional EdChoice** ([R.C. 3310.03](https://codes.ohio.gov/ohio-revised-code/section-3310.03)) | Mainly students assigned to a low-ranked public school building in a district with many low-income students (see the next fold-out) | $6,166 in kindergarten through grade 8; $8,408 in grades 9 to 12 | About 41,800; $284.7 million |
 | **EdChoice Expansion** ([R.C. 3310.032](https://codes.ohio.gov/ohio-revised-code/section-3310.032)) | Any student entering kindergarten through grade 12 who does not qualify for the traditional program | The same, reduced at higher incomes | Nearly 104,200; $532.9 million |
 | **Cleveland** ([R.C. 3313.975](https://codes.ohio.gov/ohio-revised-code/section-3313.975)) | Residents of the Cleveland Municipal School District. EdChoice is not open to them | The same | About 8,000; $55.1 million |
 | **Autism** ([R.C. 3310.41](https://codes.ohio.gov/ohio-revised-code/section-3310.41)) | Students with autism who have an individualized education program, the written plan for a student's special education, and who enroll in an approved program outside their district | $34,000 | Nearly 6,200; $186.7 million |
@@ -632,19 +749,36 @@ Ohio pays for students to attend private schools and private special education p
 
 Source: [LSC, School Choice Program Funding, November 2026](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-choice-program-funding.pdf). Students are full-time equivalents. LSC gives payments in millions of dollars. Each scholarship is the lesser of the maximum or the school's or provider's charge.
 
+</details>
+
+<details class="more">
+<summary>Who qualifies for EdChoice, and how amounts depend on income</summary>
+
 **Traditional EdChoice eligibility.** A student's assigned building must have ranked in the lowest 20 percent of buildings statewide on the state's performance index in at least two of the three most recent rankings. In addition, an average of at least 20 percent of the district's students must have counted for federal Title I aid, which is based on poverty, over three years. Students also qualify if their district is under state academic distress oversight, and in a few other cases, such as the sibling of a scholarship student or a child in foster care ([R.C. 3310.03(A)-(C)](https://codes.ohio.gov/ohio-revised-code/section-3310.03); [LSC, November 2026](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-choice-program-funding.pdf)).
 
 **How Expansion amounts depend on income.** A family with income up to 450 percent of the federal poverty level receives the full amount. For a family of four in 2026, that is $148,500. The amount then falls as income rises. It is half at 550 percent and a quarter at 650 percent, and it does not fall below 10 percent of the maximum ([R.C. 3310.08](https://codes.ohio.gov/ohio-revised-code/section-3310.08); [LSC, November 2026](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-choice-program-funding.pdf)). A participating school may not charge tuition above the scholarship to a family with income at or below 200 percent of the poverty level. It may charge other families the difference ([R.C. 3310.13](https://codes.ohio.gov/ohio-revised-code/section-3310.13)).
 
+</details>
+
 **How the programs affect a district.** The state pays the scholarship to the parent, who uses it at the school ([R.C. 3317.022(E)](https://codes.ohio.gov/ohio-revised-code/section-3317.022)). It is not deducted from the district's aid. A student who uses a scholarship is not in the district's enrolled ADM, so the formula does not calculate state aid for that student in the district. The district's local taxes do not change when a student leaves. H.B. 96 pays for scholarships from the same appropriation as the formula and does not set a separate amount for each program ([H.B. 96, Section 265.210](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/)). LSC estimated their cost for fiscal year 2027 at $1,264.9 million for 185,008 students ([LSC Greenbook](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf)).
+
+<details class="more">
+<summary>A savings account program the governor vetoed</summary>
 
 H.B. 96 as passed would also have created savings accounts for students at nonchartered private schools, those without the state charter that a private school must hold to take part in EdChoice. (That charter is unrelated to community schools.) The governor vetoed that program ([LSC final analysis](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-bill-analysis-as-enacted-136th-general-assembly.pdf)).
 
+</details>
+
 ### Community schools
 
-A **community school** is Ohio's name for a charter school: a public school that is not part of a school district and is exempt from certain state requirements. Community schools cannot levy taxes. In fiscal year 2026, 355 community schools and STEM schools not run by a district enrolled 126,563 full-time equivalent students, 8.0 percent of public school enrollment. State aid to them was $1.38 billion. Twenty-three were e-schools, which teach online ([LSC, School Choice Program Funding](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-choice-program-funding.pdf)).
+A **community school** is Ohio's name for a charter school: a public school that is not part of a school district and is exempt from certain state requirements. Community schools cannot levy taxes. In fiscal year 2026, 355 community schools and science, technology, engineering and mathematics (STEM) schools not run by a district enrolled 126,563 full-time equivalent students, 8.0 percent of public school enrollment. State aid to them was $1.38 billion. Twenty-three were e-schools, which teach online ([LSC, School Choice Program Funding](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-choice-program-funding.pdf)).
 
-The state pays each school directly ([R.C. 3317.022(D)](https://codes.ohio.gov/ohio-revised-code/section-3317.022)). The calculation follows the district formula with these differences ([LSC, School Choice Program Funding](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-choice-program-funding.pdf); [R.C. 3317.0110](https://codes.ohio.gov/ohio-revised-code/section-3317.0110)):
+The state pays each school directly ([R.C. 3317.022(D)](https://codes.ohio.gov/ohio-revised-code/section-3317.022)). It pays the whole base cost, with no local share. Community schools do not receive targeted assistance or gifted aid, but they receive four payments that districts do not ([LSC, School Choice Program Funding](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-choice-program-funding.pdf)).
+
+<details class="more">
+<summary>How community school aid differs, and the four added payments</summary>
+
+The calculation follows the district formula with these differences ([LSC, School Choice Program Funding](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-choice-program-funding.pdf); [R.C. 3317.0110](https://codes.ohio.gov/ohio-revised-code/section-3317.0110)):
 
 - **No local share.** The state pays the whole base cost. LSC describes the state share as "effectively 100%."
 - **Current enrollment.** The base cost uses the current year's count, not a three-year average.
@@ -663,13 +797,22 @@ Four payments apply to community schools and not to districts:
 
 In the payment dated December 14, 2026, 360 schools with 129,855.07 students were to receive $1,554,469,303.02 in total state support for fiscal year 2027 ([ODEW, community school payments, December 2026](https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Community-School-Funding/Community-School-Payment-Reports-Excel-Format-1); sums by the Atlas).
 
+</details>
+
 A student who attends a community school is not in the district's enrolled ADM. As with scholarships, nothing has been deducted from the district for that student since 2021. The formula stops counting the student there.
 
 ### Joint vocational districts and service centers
 
 **Joint vocational school districts** provide career-technical education to students from several member districts, usually in the last two years of high school. Ohio has 49. They have their own voter-approved property tax and are funded by a formula similar to the one for traditional districts. They do not receive targeted assistance, gifted aid or the enrollment growth supplement. State funding for them was $559.1 million in fiscal year 2026, for 51,723 students ([LSC, Joint Vocational School District Funding](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/joint-vocational-school-district-funding.pdf)).
 
-**Educational service centers** are regional agencies that provide services to districts, mainly by contract. They cannot levy taxes. A district with 16,000 or fewer students must have an agreement with one. The state deducts $6.50 per student from a client district's aid and pays it to the center ([LSC, Educational Service Centers](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/educational-service-centers.pdf)). The state also pays each center directly: $356,250, plus $24.72 for each student above 5,000 and $30.90 for each above 35,000 ([R.C. 3317.11](https://codes.ohio.gov/ohio-revised-code/section-3317.11)). Up to $51,023,465 is set aside for this in fiscal year 2027 ([H.B. 96, Section 265.210](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/)).
+**Educational service centers** are regional agencies that provide services to districts, mainly by contract. They cannot levy taxes. A district with 16,000 or fewer students must have an agreement with one. The state helps pay for them.
+
+<details class="more">
+<summary>How service centers are paid</summary>
+
+The state deducts $6.50 per student from a client district's aid and pays it to the center ([LSC, Educational Service Centers](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/educational-service-centers.pdf)). The state also pays each center directly: $356,250, plus $24.72 for each student above 5,000 and $30.90 for each above 35,000 ([R.C. 3317.11](https://codes.ohio.gov/ohio-revised-code/section-3317.11)). Up to $51,023,465 is set aside for this in fiscal year 2027 ([H.B. 96, Section 265.210](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/)).
+
+</details>
 
 ### After fiscal year 2027
 
@@ -709,7 +852,12 @@ Ohio schools received $19,930 per student in 2023-24, compared with $21,065 nati
 
 ### State money
 
-Five appropriations pay for formula aid to every kind of public school and for scholarships. H.B. 96 directs that they be used together ([H.B. 96, Sections 265.210 to 265.330](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/)):
+Five appropriations pay for formula aid to every kind of public school and for scholarships. After amounts set aside for other uses, they come to $11,525,218,197 for fiscal year 2027. Most of it comes from the General Revenue Fund, the state's main fund, and lottery profits supply $1,398,174,884 ([LSC Greenbook](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf)).
+
+<details class="more">
+<summary>The five appropriations</summary>
+
+H.B. 96 directs that they be used together ([H.B. 96, Sections 265.210 to 265.330](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/)):
 
 | Fiscal year 2027 appropriation | Source of the money | Amount |
 |---|---|---|
@@ -724,9 +872,18 @@ Five appropriations pay for formula aid to every kind of public school and for s
 
 Sources: [H.B. 434, Section 265.10](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb434/05_EN/html/), which restated the H.B. 96 table; [LSC Greenbook](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf) for the amounts set aside and the final total. The Atlas added the five items.
 
-**The lottery.** The Ohio Constitution requires that net lottery proceeds be used only for education programs, as the General Assembly appropriates them ([Article XV, section 6(A), quoted in State ex rel. Walgate v. Kasich, ¶ 3](https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2016/2016-Ohio-1176.pdf)). For fiscal year 2027, H.B. 96 estimated transfers from the lottery at $1,471,729,884. Appropriations to the department from the lottery profits fund total $1,626,829,884, which is $155,100,000 more. That total includes the foundation item above and support for community school facilities and quality community schools. The act allows the state budget director to move cash from a lottery reserve fund into the profits fund in both years ([H.B. 96](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/); [H.B. 434, Section 265.10](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb434/05_EN/html/)).
+</details>
+
+The Ohio Constitution reserves net lottery proceeds for education. The state also pays part of some property tax bills and reimburses school districts for that amount, for which $1,312,678,846 is appropriated in fiscal year 2027 ([LSC Greenbook](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf)).
+
+<details class="more">
+<summary>Lottery money and state-paid property tax relief</summary>
+
+**The lottery.** The Ohio Constitution requires that net lottery proceeds be used only for education programs, as the General Assembly appropriates them ([Article XV, section 6(A), quoted in State ex rel. Walgate v. Kasich, ¶ 3](https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2016/2016-Ohio-1176.pdf)). For fiscal year 2027, H.B. 96 estimated transfers from the lottery at $1,471,729,884. Appropriations to the department from the lottery profits fund total $1,626,829,884, which is $155,100,000 more. That total includes the $1,398,174,884 foundation item and support for community school facilities and quality community schools. The act allows the state budget director to move cash from a lottery reserve fund into the profits fund in both years ([H.B. 96](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/html/); [H.B. 434, Section 265.10](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb434/05_EN/html/)).
 
 **Property tax relief paid by the state.** The state also pays part of some property tax bills and reimburses school districts for that amount. The main credits are percentage reductions, called rollbacks, for homes and farms and the homestead exemption for older and disabled owners. H.B. 186 is changing the percentages in steps ([H.B. 186](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb186/07_EN/html/)). The appropriation for school districts is $1,312,678,846 in fiscal year 2027. A further $42,618,185 replaces part of what districts lost when the state phased out its tax on business equipment and inventory ([LSC Greenbook](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-edu-greenbook-as-enacted-136th-general-assembly.pdf)).
+
+</details>
 
 ### Local property taxes
 
@@ -738,7 +895,12 @@ Property taxes make up about 95 percent of school districts' local operating rev
 
 **3. Tax reduction factors hold voted levies to a constant amount.** When a reappraisal or update raises property values, the state lowers the **effective rate** of each voted levy, the rate property owners are actually charged, so that it collects the same number of dollars from existing property as the year before. New construction adds revenue. The rule dates from H.B. 920 of 1976. Since a 1980 constitutional amendment, the reduction is calculated separately for two classes of property: residential and agricultural property, called Class 1, and all other real property, called Class 2 ([R.C. 319.301](https://codes.ohio.gov/ohio-revised-code/section-319.301); [LSC, Property Tax Reduction Factor](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/property-tax-reduction-factor.pdf)). The factors do not apply to inside millage, to levies for debt, or to **fixed-sum levies**, which are set to raise a stated amount of money.
 
-**4. The 20-mill floor stops the reduction.** The reduction factors may not push a district's operating rate below 20 mills in either class of property ([R.C. 319.301(E)](https://codes.ohio.gov/ohio-revised-code/section-319.301)). A district above the floor collects no more from its voted operating levies when existing property gains value. A district at the floor collects 20 mills on the higher value, so its revenue grows with values. LSC gave this example of two districts, each with $10,000,000 in taxable value that rises to $12,000,000 ([LSC, Property Tax Millage Floors](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/property-tax-millage-floors-for-school-districts.pdf)). Inside mills are never reduced:
+**4. The 20-mill floor stops the reduction.** The reduction factors may not push a district's operating rate below 20 mills in either class of property ([R.C. 319.301(E)](https://codes.ohio.gov/ohio-revised-code/section-319.301)). A district above the floor collects no more from its voted operating levies when existing property gains value. A district at the floor collects 20 mills on the higher value, so its revenue grows with values. A credit enacted in December 2025 now limits that growth, as described below. In tax year 2024, 477 of 611 districts were at the floor in at least one class of property ([LSC, Property Tax Millage Floors](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/property-tax-millage-floors-for-school-districts.pdf)).
+
+<details class="more">
+<summary>An example of the floor with numbers</summary>
+
+LSC gave this example of two districts, each with $10,000,000 in taxable value that rises to $12,000,000 ([LSC, Property Tax Millage Floors](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/property-tax-millage-floors-for-school-districts.pdf)). Inside mills are never reduced:
 
 | | District at the floor | District above the floor |
 |---|---|---|
@@ -748,11 +910,20 @@ Property taxes make up about 95 percent of school districts' local operating rev
 | Taxes after | $240,000 | $249,600 |
 | Change | 20 percent | 4 percent |
 
-The example is from September 2025. A credit enacted that December now limits the growth at the floor (see the table of 2025 acts below). In tax year 2024, 477 of 611 districts were at the floor in at least one class of property ([LSC, Property Tax Millage Floors](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/property-tax-millage-floors-for-school-districts.pdf)). A separate floor of 2 mills applies to joint vocational districts.
+The example is from September 2025. A credit enacted that December now limits the growth at the floor (see "How the inflation credit and county budget commissions work" below). A separate floor of 2 mills applies to joint vocational districts.
 
-**The floor is not the 20-mill requirement for state aid.** To receive state aid, a district must levy at least 20 mills for operating expenses. That test counts levies the floor does not count: a joint vocational district's levies and a school district income tax converted to mills. A district may fall below 20 mills without losing aid if the reduction follows from its own decision to give up revenue ([R.C. 3317.01(A)](https://codes.ohio.gov/ohio-revised-code/section-3317.01)).
+</details>
 
-**The six districts' tax rates.** The authorized rate and the effective rate can be far apart, because reductions build up over time. Lancaster voters have authorized 64.60 mills, and both classes of property pay 20.00. The last column shows what one mill raises for each student. It measures property wealth.
+**The floor is not the 20-mill requirement for state aid.** To receive state aid, a district must levy at least 20 mills for operating expenses.
+
+<details class="more">
+<summary>What counts toward the state aid requirement</summary>
+
+The state aid test counts levies the floor does not count: a joint vocational district's levies and a school district income tax converted to mills. A district may fall below 20 mills without losing aid if the reduction follows from its own decision to give up revenue ([R.C. 3317.01(A)](https://codes.ohio.gov/ohio-revised-code/section-3317.01)).
+
+</details>
+
+**The six districts' tax rates.** The authorized rate and the effective rate can be far apart, because reductions build up over time. Lancaster voters have authorized 64.60 mills, and both classes of property pay 20.00. The last column shows what one mill raises for each student. The higher the amount, the more a district collects at the same rate.
 
 | Operating millage, tax year 2025 | Authorized | Effective, Class 1 | Effective, Class 2 | Raised by one mill, per student |
 |---|---|---|---|---|
@@ -763,9 +934,14 @@ The example is from September 2025. A credit enacted that December now limits th
 | Columbus City | 79.68 | 26.08 | 45.40 | $410.29 |
 | Cleveland Municipal | 86.80 | 34.42 | 58.00 | $260.54 |
 
-Source: [ODEW, District Profile Report, December 2026](https://education.ohio.gov/getattachment/Topics/Finance-and-Funding/School-Payment-Reports/District-Profile-Reports/District-Profile-Report-FY26-12-1-2026-1.xlsx.aspx?lang=en-US). The rates include inside millage, voted millage and emergency levies, described in the next table. They leave out joint vocational district levies and levies for buildings.
+Source: [ODEW, District Profile Report, December 2026](https://education.ohio.gov/getattachment/Topics/Finance-and-Funding/School-Payment-Reports/District-Profile-Reports/District-Profile-Report-FY26-12-1-2026-1.xlsx.aspx?lang=en-US). The rates include inside millage, voted millage and emergency levies, which raise a fixed sum for a district's urgent needs. They leave out joint vocational district levies and levies for buildings.
 
-**Types of levies.** School districts choose among several types. This table follows LSC's list of February 2026 ([LSC, Voted Property Tax Levies](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/voted-property-tax-levies.pdf)). For the first three types, which cities and counties also use, LSC does not address the floor, and the table applies the statute, which counts levies for operating expenses ([R.C. 319.301(E)](https://codes.ohio.gov/ohio-revised-code/section-319.301)).
+**Types of levies.** School districts choose among several types. Some set a fixed rate, some raise a fixed sum, and some grow over time. In elections since January 1, 2026, districts may not propose new levies of three types: emergency levies, substitute levies, which took the place of emergency levies, and replacement levies, which restored a levy to its full voted rate.
+
+<details class="more">
+<summary>Eleven types of levies, and which count toward the floor</summary>
+
+This table follows LSC's list of February 2026 ([LSC, Voted Property Tax Levies](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/voted-property-tax-levies.pdf)). For the first three types, which cities and counties also use, LSC does not address the floor, and the table applies the statute, which counts levies for operating expenses ([R.C. 319.301(E)](https://codes.ohio.gov/ohio-revised-code/section-319.301)).
 
 | Levy | What it does | Reduction factors apply? | Counts toward the 20-mill floor? | Status |
 |---|---|---|---|---|
@@ -783,7 +959,14 @@ Source: [ODEW, District Profile Report, December 2026](https://education.ohio.go
 
 Districts may also ask voters to approve operating and building levies together, or a bond levy together with an income tax.
 
-**What the 2025 acts changed.** The General Assembly passed five acts in 2025 that changed school property taxes. A sixth, in 2026, restated two of the sections.
+</details>
+
+**What the 2025 acts changed.** The General Assembly passed five acts in 2025 that changed school property taxes. A sixth, in 2026, restated two of the sections they had changed. Together they ended several types of levies, tied growth in some school property tax revenue to inflation, and let county boards called budget commissions reduce some voted levies. For a district at the 20-mill floor, a new credit on tax bills holds growth in collections after a reappraisal or update to the rate of inflation.
+
+<details class="more">
+<summary>What each act changed</summary>
+
+The acts are:
 
 | Act | In force | Change |
 |---|---|---|
@@ -794,11 +977,18 @@ Districts may also ask voters to approve operating and building levies together,
 | [**H.B. 309**](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb309/05_EN/html/) | March 20, 2026 | Let a county budget commission reduce a voted levy that it finds would collect more than a district needs, described below |
 | [**H.B. 479**](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb479/07_EN/html/) | September 23, 2026 | Combined the H.B. 129 and H.B. 186 versions of the floor section and revised the inside millage limit |
 
+</details>
+
+<details class="more">
+<summary>How the inflation credit and county budget commissions work</summary>
+
 **The inflation credit.** Before 2025, a district at the floor collected the full increase when values rose. Under H.B. 186, the credit applies in a year when a county reappraises or updates values, and in the two years after it. It lowers tax bills so that collections from the levies the floor protects grow by no more than the change in the gross domestic product deflator, a national measure of prices, over three years ([R.C. 319.303](https://codes.ohio.gov/ohio-revised-code/section-319.303)). The credit also covers counties that reappraised or updated in 2023 and 2024, for tax year 2025 and, for the 2024 counties, tax year 2026 as well. For those counties, if the credit takes a district's tax collections on the affected property below the 2024 amount, the state pays the district the difference. H.B. 186 canceled the 2026 sales tax holiday and used money set aside for it to make the first payments ([H.B. 186, Sections 4 and 5](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb186/07_EN/html/)).
 
 **County budget commissions.** Each county has a commission made up of the auditor, the treasurer, and the prosecuting attorney or a county commissioner ([LSC, Property Tax Millage Floors](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/property-tax-millage-floors-for-school-districts.pdf)). Under H.B. 309 it may reduce a levy to avoid "unnecessary or excessive collections." It must first hold a public hearing. It may not reduce a school levy below what it collected the year before unless the district has reserves to cover the difference, and it may not take a district below the 20 mills required for state aid ([R.C. 5705.32](https://codes.ohio.gov/ohio-revised-code/section-5705.32)).
 
 The governor had vetoed similar provisions in H.B. 96, including a rule to cut taxes in districts with carry-over balances above 40 percent of spending ([LSC final analysis](https://www.lsc.ohio.gov/assets/legislation/136/hb96/en0/files/hb96-bill-analysis-as-enacted-136th-general-assembly.pdf)).
+
+</details>
 
 ### School district income taxes
 
@@ -806,9 +996,16 @@ A district may levy an income tax on its residents if voters approve. It chooses
 
 ### Buildings
 
-The Ohio Facilities Construction Commission helps pay for school buildings. The General Assembly created its predecessor in 1997. In the main program, the state's share of a project depends mainly on property value per student, with a small adjustment for income. Lower-wealth districts receive a larger share and are served first. As of October 2025, 320 districts had completed their projects and 66 were under way. Another 161 had been offered state money but had not raised the local share, and 111 had not yet been offered it ([LSC, School Facilities Assistance](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-facilities-october-2025.pdf)).
+The Ohio Facilities Construction Commission helps pay for school buildings. The General Assembly created its predecessor in 1997. In the main program, the state's share of a project depends mainly on property value per student, with a small adjustment for income. Lower-wealth districts receive a larger share and are served first.
 
-Two acts changed the programs in 2026. [S.B. 450](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb450/05_EN/html/) appropriated $600,000,000 for school buildings and created a pilot program for aging schools, with a state share of at least 40 percent. [H.B. 479](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb479/07_EN/html/) changed the program in which a district builds with local money before its turn for state aid. The district's share now depends only on its wealth ranking, and a district whose agreement is at least 10 years old may ask for its share to be recalculated if its ranking has changed enough ([R.C. 3318.36(C), (F)](https://codes.ohio.gov/ohio-revised-code/section-3318.36)).
+<details class="more">
+<summary>Projects so far, and program changes in 2026</summary>
+
+As of October 2025, 320 districts had completed their projects and 66 were under way. Another 161 had been offered state money but had not raised the local share, and 111 had not yet been offered it ([LSC, School Facilities Assistance](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/school-facilities-october-2025.pdf)).
+
+Two acts changed the programs in 2026. Senate Bill (S.B.) 450 ([act](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb450/05_EN/html/)) appropriated $600,000,000 for school buildings and created a pilot program for aging schools, with a state share of at least 40 percent. [H.B. 479](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb479/07_EN/html/) changed the program in which a district builds with local money before its turn for state aid. The district's share now depends only on its wealth ranking, and a district whose agreement is at least 10 years old may ask for its share to be recalculated if its ranking has changed enough ([R.C. 3318.36(C), (F)](https://codes.ohio.gov/ohio-revised-code/section-3318.36)).
+
+</details>
 
 ## Reform history
 
@@ -822,7 +1019,13 @@ The Ohio Constitution requires the General Assembly to "secure a thorough and ef
 
 - **The EdChoice appeal.** The state asked the Ohio Supreme Court on November 30, 2026 to review the ruling that EdChoice is unconstitutional ([memorandum in support of jurisdiction, No. 2026-1631](https://www.ohioattorneygeneral.gov/Files/Briefing-Room/News-Releases/EdChoice-Jurisdictional-Memorandum.aspx)). The court's published announcements through December 24, 2026 did not show whether it will hear the case. The appeals court put its judgment on hold for the appeal.
 - **The next budget.** The formula's main sections cover only fiscal years 2026 and 2027. The budget for fiscal years 2028 and 2029 must set the base cost data, the state share and the guarantees again. The governor's proposal is due within four weeks after the new General Assembly organizes in January 2027, or by March 15 if a new governor is taking office ([LSC, A Guidebook for Ohio Legislators](https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/a-guidebook-for-ohio-legislators-2025.pdf)).
-- **Bills sent to the governor.** The legislature's records showed no signature on two bills as of December 26, 2026. [H.B. 413](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb413/08_EN/html/) would replace the limit on inside millage with a credit shown on tax bills, change other property tax sections, and raise the fiscal year 2027 appropriation for quality community schools from $125,000,000 to $142,000,000. [S.B. 113](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/05_EN/html/) would lower the special education set-aside for community schools from 5 percent to 2.5 percent and let unspent service center money cover the centers' expenses.
+
+<details class="more">
+<summary>Pending bills, later effective dates and a proposed amendment</summary>
+
+- **Bills sent to the governor.** The legislature's records showed no signature on two bills as of December 26, 2026. [H.B. 413](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb413/08_EN/html/) would replace the limit on inside millage with a credit shown on tax bills, change other property tax sections, and raise the fiscal year 2027 appropriation for quality community schools from $125,000,000 to $142,000,000. Senate Bill (S.B.) 113 ([bill](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/05_EN/html/)) would lower the special education set-aside for community schools from 5 percent to 2.5 percent and let unspent service center money cover the centers' expenses.
 - **Acts that take effect March 16, 2027.** [H.B. 125](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/06_EN/html/) amends the autism and Jon Peterson scholarship laws, and [S.B. 328](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb328/05_EN/html/) amends the law on career-technical funding.
 - **The property tax changes.** The inside millage limit and the new floor rule reach each county at its first reappraisal or update from tax year 2026, so their effect on district revenue will appear over several years.
 - **A proposed amendment to end property taxes.** In May 2025 the attorney general accepted the title and summary of a petition for a constitutional amendment to abolish taxes on real property ([attorney general, May 9, 2025](https://www.ohioattorneygeneral.gov/Media/News-Releases/May-2025/Petition-Title-and-Summary-of-Proposed-Constitutio)). That is an early step. The Atlas found no official source showing that the petition has qualified for the ballot.
+
+</details>
