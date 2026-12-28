@@ -71,10 +71,17 @@ const isSecondary = (t: string) => /secondary/i.test(t);
       <dl class="facts">
         {d.formula_type && <div><dt>Formula type</dt><dd>{d.formula_type}</dd></div>}
         {d.enacting_statute.name && (
-          <div><dt>Enacting statute</dt><dd>
+          <div><dt>{d.second_statute ? 'Enacting statutes' : 'Enacting statute'}</dt><dd>
             {d.enacting_statute.url ? <a href={d.enacting_statute.url}>{d.enacting_statute.name}</a> : d.enacting_statute.name}
             {d.enacting_statute.citation && <span class="facts__sub">{d.enacting_statute.citation}</span>}
-          </dd></div>
+          </dd>
+          {d.second_statute && (
+            <dd>
+              <a href={d.second_statute.url}>{d.second_statute.name}</a>
+              {d.second_statute.citation && <span class="facts__sub">{d.second_statute.citation}</span>}
+            </dd>
+          )}
+          </div>
         )}
         {d.current_code_citation && <div><dt>Current code</dt><dd>{d.current_code_citation}</dd></div>}
         {d.shanker_profile_url && <div><dt>Finance indicators</dt><dd><a href={d.shanker_profile_url}>Shanker Institute state profile</a> <span class="tag tag--muted">secondary</span></dd></div>}

@@ -25,6 +25,8 @@ Optional page features:
 
 - **Two key cases in one year, or a dated label:** give the timeline entry `case: "<short_name>"` and no `detail`. It opens that case's pop-up whatever the year says. An entry without it opens its own `detail`, or the case decided that year.
 - **A table wider than the page:** put `<div class="fixed-first">` and `</div>` around the Markdown table, with a blank line inside each. The first column stays in view while the rest scrolls.
+- **Finer rules that would slow a reader down:** fold them with `<details class="more">` and `<summary>Title</summary>`, with a blank line around the Markdown inside. State the main point in the text above, and define acronyms where they show, not only inside a fold. `alabama.md` is the model.
+- **Two main formulas:** add `second_statute` (name, citation, url) to the front matter.
 - **County money in a chart:** use `shares__seg--county` and `shares__sw--county`. Do not reuse the federal color.
 
 ## 4. Claim table
