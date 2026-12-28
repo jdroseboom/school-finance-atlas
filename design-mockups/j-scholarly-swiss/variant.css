@@ -80,6 +80,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 .v-meta dl > div { padding-block: var(--space-2xs); border-top: 1px solid var(--rule); }
 .v-meta dt { font-weight: 700; color: var(--ink-muted); }
 .v-meta dd { margin: 0; }
+.v-meta dd + dd { margin-top: var(--space-xs); }
 .v-meta .facts__sub { display: block; color: var(--ink-muted); }
 .v-art__map { grid-column: 1 / 5; }
 .v-cite { grid-column: 5 / 9; align-self: start; background: var(--gold-100); border-left: 4px solid var(--gold); padding: var(--space-xs) var(--space-s); font-size: var(--step--1); }

@@ -23,7 +23,8 @@ Page: `src/content/states/alabama.md` · Source packet: `research/alabama/source
 - 2026-12-27, owner on length: "Fold the detail. About 4,500 words showing; finer rules open on a click; nothing cut."
 - 2026-12-27: 30 fold-outs added (`<details class="more">`, new style in `site.css`). About 4,900 words show, counting table cells and fold titles; about 8,600 with all of them open. All 30 open and close, with no overflow, at 1000 and 375 pixels. Quote, figure and content checks rerun and passing. No second lay-reader pass on the folded page.
 - 2026-12-27: owner approved `in-review`; status set and STATUS.md updated. Not committed.
-- Next: owner's yes to commit, and whether folding becomes the rule for other pages. Draft J needs the fold-out and two-statute styles.
+- 2026-12-27: committed (f89ccc0), merged to `main` on this computer (f38889b), and added to draft J with styles for the fold-outs and two statutes. In the review copy, all 26 pop-up buttons and 30 fold-outs work at 1280 and 375 pixels with the site's fonts loaded.
+- Next: owner's yes to commit draft J and to push; whether folding becomes the rule for other pages.
 
 ## Court cautions (verified in the opinions)
 
