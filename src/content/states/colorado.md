@@ -673,7 +673,9 @@ State law sets the property tax rate each district must levy for total program, 
 
 Source: [Legislative Council Staff, July 2026, fiscal note on S.B. 26-023](https://leg.colorado.gov/bills/SB26-023). The Atlas calculated the percentages.
 
-**When a district has fewer students or more property value,** the state share falls. Aspen and Platte Valley pay almost their whole cost locally. The state does not take money from them for other districts: a wealthy district's required rate drops to about what its own total program needs. Such a district must also replace the state's payments for some separate programs, as explained under "Property tax for total program."
+**Wealthy districts pay a lower tax rate.** Where property values are high, a low rate can pay for all of total program, and the state then pays almost nothing. Aspen and Platte Valley are examples. State law does not have such a district tax at 27 mills and send the extra to other districts. It lowers the district's rate to about what its own total program costs. In FY 2027 the rate is 4.412 mills in Aspen and 27 mills in Pueblo City. A wealthy district must also raise some local tax to replace state payments for certain separate programs, as explained under "Property tax for total program."
+
+**The state share changes from year to year.** It falls when property values rise, because local taxes cover more of the cost. It also falls when a district's total program shrinks, for example because it has fewer students.
 
 **If the state appropriates too little** and does not make up the difference during the year, the law cuts state aid by the same percentage of total program in every district that receives any ([C.R.S. § 22-54-106(4)](https://olls.info/crs/crs2026-title-22.htm)).
 
