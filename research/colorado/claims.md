@@ -25,7 +25,12 @@ Page: `src/content/states/colorado.md` · Source packet: `research/colorado/sour
 - 2026-12-28: the owner allowed the state's simulator to be read in their own Chrome (packet D10). `check-sim.py` confirms that the parts add up and that the law's rule gives the amount paid in all six districts. Pueblo City is now worked through both formulas, and the six-district tax rates are for FY 2026-27. Center's displayed 1994 parts exceed its total by $122,084; only the total is used. `dl/rebuild94.py` is superseded and no longer used on the page.
 - 2026-12-28 length: see `count-words.py`; visible text is over the 4,500 target because both formulas are worked in view.
 - 2026-12-28: the owner approved `in-review`. The lay-reader did not see the district tables added that day.
-- Next: commit, merge and push (each needs the owner's yes); then draft J on `main`.
+- 2026-12-28: the owner approved the commit, merge and push. Merged to `main` and added to draft J. In the built review copy all 35 pop-ups open, the title fits at 375 pixels and the map label sits inside the state.
+- Where the template fits poorly:
+  - Two formulas apply at once. The facts box has room for two statutes but not for how they combine, so the phase-in is explained only in the body.
+  - The statute's own short title, "Public School Finance Act of 2025", matches neither name in common use, so the page says "2024 formula" and "1994 formula".
+  - Property tax law affects the formula, the local share and voter-approved taxes, so it is split between Step 4 and "Where the money comes from".
+  - Key cases that ordered no funding leave `funding_effect` saying mostly what did not change.
 
 ## Current year (confirmed in the Legislative Council Staff memo of September 3, 2026)
 

@@ -21,6 +21,7 @@ const OH = X.statePage('oh.raw.html');
 const MT = X.statePage('mt.raw.html');
 const PA = X.statePage('pa.raw.html');
 const AL = X.statePage('al.raw.html');
+const CO = X.statePage('co.raw.html');
 const FR = X.statePage('fr.raw.html', { method: 'how-the-money-is-allocated', map: '<figure class="frmap"' });
 const ukPage = (file) => X.statePage(file, { method: 'how-the-money-is-allocated', map: '<figure class="frmap frmap--uk"' });
 const UK = ukPage('uk.raw.html');
@@ -81,7 +82,7 @@ const paGraphic = `<figure class="diagram v-pa" aria-labelledby="ebf-eq-cap">
 
 const V = {
   'j-scholarly-swiss': {
-    label: 'J · Scholarly Swiss', round: 'UI/UX Pro Max, round 4', pages: ['washington', 'new-jersey', 'florida', 'texas', 'california', 'kansas', 'new-york', 'north-carolina', 'hawaii', 'michigan', 'ohio', 'montana', 'pennsylvania', 'alabama'],
+    label: 'J · Scholarly Swiss', round: 'UI/UX Pro Max, round 4', pages: ['washington', 'new-jersey', 'florida', 'texas', 'california', 'kansas', 'new-york', 'north-carolina', 'hawaii', 'michigan', 'ohio', 'montana', 'pennsylvania', 'alabama', 'colorado'],
     more: {
       washington: { title: 'Washington', inner: () => jArticle('Washington', WA, WA.rest) },
       'new-jersey': { title: 'New Jersey', inner: () => jArticle('New Jersey', NJ, NJ.rest) },
@@ -97,6 +98,7 @@ const V = {
       montana: { title: 'Montana', inner: () => jArticle('Montana', MT, MT.rest) },
       pennsylvania: { title: 'Pennsylvania', inner: () => jArticle('Pennsylvania', PA, PA.rest) },
       alabama: { title: 'Alabama', inner: () => jArticle('Alabama', AL, AL.rest) },
+      colorado: { title: 'Colorado', inner: () => jArticle('Colorado', CO, CO.rest) },
       france: { title: 'France', inner: () => jArticle('France', FR, FR.rest, 'countries') },
       'united-kingdom': { title: 'United Kingdom', inner: () => jArticle('United Kingdom', UK, UK.rest, 'countries') },
       ...Object.fromEntries(NATIONS.map(([slug, name, P]) => [slug, { title: name, inner: () => jArticle(name, P, P.rest, 'countries', '<a href="united-kingdom.html">United Kingdom</a> / ') }])),
