@@ -12,7 +12,7 @@ Page: `src/content/states/michigan.md` (in-review) · Source packet: `research/m
 - 2026-12-26: owner approved the six key cases and saved the full state payment report. Four more districts added to the packet (D11) and rebuilt from the statute.
 - 2026-12-26: page drafted. Claim table, lay-reader pass, link check and browser check done. Packet: 653 quotes matched, 0 missing. Nothing committed.
 - 2026-12-26: owner approved in-review; status set. Commit, merge and push each still need the owner's yes.
-- 2026-12-27: finer rules folded on branch `fold-long-pages`: about 4,400 of 7,000 words show, in 17 fold-outs; nothing cut. Lay-reader notes applied; figures checked against the packet before and after. Committed to that branch; not merged.
+- 2026-12-27: finer rules folded on branch `fold-long-pages`: about 4,400 of 7,000 words show, in 17 fold-outs; nothing cut. Lay-reader notes applied; figures checked against the packet before and after. Merged to `main` (8cf7f36) and refreshed in draft J, where every fold-out and pop-up button works at desktop and phone width.
 
 ## Owner decisions
 
