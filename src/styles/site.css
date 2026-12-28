@@ -144,6 +144,7 @@ main:focus { outline: none; }
 .facts > div { background: var(--paper); padding: var(--space-xs) var(--space-s); }
 .facts dt { font-size: var(--step--2); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: var(--ink-muted); }
 .facts dd { margin: var(--space-3xs) 0 0; font-weight: 600; line-height: 1.4; }
+.facts dd + dd { margin-top: var(--space-s); }
 .facts__sub { display: block; font-weight: 400; font-size: var(--step--1); color: var(--ink-muted); }
 
 /* Long-form body from Markdown */
@@ -296,6 +297,18 @@ tbody th { font-weight: 700; }
 .callout { margin-block: var(--space-m); padding: var(--space-m); background: var(--gold-100); border-radius: var(--radius); border-top: 6px solid var(--gold-400); font-size: var(--step--1); }
 .callout > * + * { margin-top: var(--space-xs); }
 .prose .callout h3 { margin-top: 0; font-size: var(--step-1); }
+
+/* Fold-out for finer rules: <details class="more"><summary>…</summary>, blank lines around the Markdown inside */
+.more { border: 1px solid var(--rule); border-radius: var(--radius); }
+.prose .more + .more { margin-top: var(--space-2xs); }
+.more > summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: var(--space-xs); padding: var(--space-xs) var(--space-s); font-size: var(--step--1); font-weight: 700; color: var(--green-800); }
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary::before { content: "+"; flex: none; width: 0.8em; }
+.more[open] > summary::before { content: "\2212"; }
+.more > summary:hover { background: var(--green-50); }
+.more[open] > summary { border-bottom: 1px solid var(--rule); }
+.more > :not(summary) { margin: var(--space-s); }
+@media print { .more::details-content { display: block; content-visibility: visible; } }
 
 /* Country maps: France */
 .frmap { width: 100%; max-width: 24rem; justify-self: end; }

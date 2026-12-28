@@ -58,6 +58,7 @@ const states = defineCollection({
     .object({
       state: z.string().min(1),
       abbreviation: z.string().length(2),
+      second_statute: z.object({ name: z.string(), citation: z.string().default(''), url }).optional(), // for a state with two main formulas
       shanker_profile_url: url.default(''),
       ...pageFields,
     })
