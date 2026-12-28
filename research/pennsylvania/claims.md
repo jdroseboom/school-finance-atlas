@@ -22,6 +22,7 @@ Page: `src/content/states/pennsylvania.md` (in-review) · Source packet: `resear
 - 2026-12-27: all 30 timeline and case buttons open the right pop-up at desktop and phone width; no page overflow.
 - 2026-12-27: lay-reader notes applied. While doing so the main session corrected one figure: the median local capacity in Step 2 is $9,343 (basic education), not $8,257.78 (the tax equity median). Checks rerun: 1,111 quotes matched, 0 missing; 30 pop-up buttons work.
 - 2026-12-27: link check: 57 of 67 addresses requested, all opened, no redirects. Not requested: six static.case.law opinions (read during research) and four palegis.us pages. Three of those four opened in the owner's Chrome earlier the same day (the period in "ActNum=014." is the site's own). **Check by hand:** the Constitution page (web version). Ready for the owner's in-review decision.
+- 2026-12-27: merged to `main` (4c9e41a). Draft J built and checked: 30 pop-up buttons at desktop and phone width, home page, France and both guide menus. "PA" sits inside the state on the maps. The long title is `STATUS.md` to-do 16.
 
 ## Found while rebuilding (to verify in the packet)
 
@@ -46,7 +47,7 @@ Page: `src/content/states/pennsylvania.md` (in-review) · Source packet: `resear
 
 10. **Key cases (2026-12-27):** five pop-ups: Danson (1979), Marrero (1999), William Penn 2017, William Penn 2023, and property tax appeals (Valley Forge Towers 2017 and Downingtown 2026 together). PARSS v. Ridge, the 2015 and 2018 William Penn rulings and the 2016 Philadelphia charter ruling are on the timeline only.
 
-11. **In-review (2026-12-27):** approved by the owner. Commit approved the same day; merge not yet approved.
+11. **In-review (2026-12-27):** approved by the owner. Commit and merge approved the same day.
 
 ## Site test (2026-12-27, robots.txt first, then one plain page request)
 

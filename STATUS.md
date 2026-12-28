@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All nineteen pages are `in-review`, merged to `main` and rendered in draft J. None is published.
+All twenty pages are `in-review`, merged to `main` and rendered in draft J. None is published.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -22,6 +22,7 @@ All nineteen pages are `in-review`, merged to `main` and rendered in draft J. No
 | Michigan | 2026-12-26 | 9 | yes |
 | Ohio | 2026-12-26 | 7 | yes |
 | Montana | 2026-12-27 | 11 | yes |
+| Pennsylvania | 2026-12-27 | 5 | yes |
 | United Kingdom | 2026-12-23 | 1 | yes |
 | England | 2026-12-23 | 3 | yes |
 | Scotland | 2026-12-23 | 3 | yes |
@@ -47,7 +48,9 @@ Open questions are in each page's `open_questions`. Owner rulings are in `resear
 13. Montana, by hand (owner): the result of the December 14, 2026 hearing on the Indian education settlement (Cascade County, DDV-21-0398); the December 1, 2026 order upholding S.B. 542 (Gallatin County) and any appeal; any decision in the education savings accounts appeal (Montana Supreme Court, DA 26-0179); any ruling in Felchle (Lewis and Clark County, DDV-2023-425).
 14. Montana, after the 2027 regular session (convenes January 2027): recheck the entitlement amounts and other per-student rates, which the page gives only through FY 2027; H.B. 2 for the 2029 biennium; any change to the countywide BASE levies (H.B. 156), the 95 mills (H.B. 483), property tax rates (H.B. 231, S.B. 542) or the educator payment (H.B. 252); any bill from the School Funding Interim Commission; and the charter, choice school and education savings account laws. Move enacted bills out of "What to watch". Replace the commission's August 13, 2026 draft with its adopted report, and add the December 2026 forecast of revenue from the 95 mills when OPI posts it.
 15. Michigan and North Carolina each have two key cases in one year (1997 and 2026). Both pages work now; they could use the timeline's `case` field in place of their workarounds (see `docs/state-workflow.md`).
-16. Washington: in some narrow-window tests the draft J page measured 380 pixels wide and scrolled slightly sideways; in the 375-pixel phone view it did not. Older than the shared code changes. Find the wide element (found 2026-12-27).
+16. Draft J: a long state name can run off a phone screen and make the page scroll sideways. The title does not shrink below 57.6 pixels (`.v-art h1` in `design-mockups/j-scholarly-swiss/variant.css`). With the site's font, "Pennsylvania" fits at 375 pixels but not below about 360; if the font does not load, "Pennsylvania" and "Washington" overflow at 375 too, which probably explains the 380-pixel Washington page noted earlier. "Massachusetts" will not fit at 375 in either case. Needs a smaller title size on phones (found 2026-12-27).
+17. Pennsylvania, by hand (owner): the docket for the William Penn case (Commonwealth Court, No. 587 M.D. 2014), for any appeal or filing since 2023; the web version of the Constitution page at www.palegis.us.
+18. Pennsylvania, after the 2027-28 budget (the fiscal year begins July 1, 2027): recheck the page. The adequacy, tax equity and minimum supplements are written into the School Code one year at a time, and 2026-27 is the last year named (section 2599.6). Recheck the basic education and special education amounts and the data behind their weights; the bar on property tax exceptions, now through 2027-28 (section 2599.6(a.8)); the Act 1 index; charter and cyber charter tuition rates (section 1725.1-A); the tax credit caps; and the school construction adjustment factor, now zero (section 2606-J(d)). Read the School Code act passed with the budget, not only the budget act.
 
 ## Review copy
 
@@ -79,6 +82,8 @@ Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ a
 - **Ohio sites that block automated requests:** codes.ohio.gov, www.legislature.ohio.gov, www.ohiosos.gov, www.ohiohouse.gov, www.ohiosenate.gov and ohioauditor.gov; tax, obm, ofcc, budget, governor, data and sboe.ohio.gov returned 404. Do not work around them. Read statutes in the enrolled acts at search-prod.lis.state.oh.us. `research/ohio/dl/` and `source-text/` are not in the repository.
 - **Montana** (thirteenth state, outside the pilot) is `in-review`, content as of 2026-12-27, merged to `main` and rendered in draft J (`montana.html`). Decisions (2026-12-27): the general fund formula in full, with three small payments in a table; subsections on retirement and property tax, with other funds in a table; short passages on charter schools, choice schools and private education; Grant, Billings (both districts), Browning (both districts), Malta and Ennis as worked examples; six case pop-ups (Helena, Columbia Falls, Montana Association of Counties, Espinoza, the education savings accounts case, Felchle), other cases on the timeline only. State money for FY 2026 and FY 2027 cannot be compared, because H.B. 156 moved guaranteed tax base aid from districts to counties. Eleven open questions. Details are in `research/montana/claims.md`.
 - **Montana sites:** sosmt.gov and dojmt.gov refuse automated requests, and the Daily Montanan's robots.txt disallows Claude; do not work around them. All legmt.gov hosts ask for 10 seconds between requests. Read act texts at bearbeta.legmt.gov, but quote current law from mca.legmt.gov, because the acts' extracted text runs struck and inserted words together. `research/montana/dl/` and `source-text/` are not in the repository.
+- **Pennsylvania** (fourteenth state, outside the pilot) is `in-review`, content as of 2026-12-27, merged to `main` and rendered in draft J (`pennsylvania.html`). Decisions (2026-12-27): basic education, adequacy, tax equity and special education in full, with smaller payments in a table; full subsections on Act 1 property tax limits and on charter and cyber charter tuition; short passages on tax credit scholarships, pensions, buildings, intermediate units and Philadelphia's taxes; Philadelphia, Reading, William Penn, Lower Merion, Panther Valley and Kane Area as worked examples; five case pop-ups (Danson, Marrero, William Penn 2017, William Penn 2023, property tax appeals), other cases on the timeline only. Five open questions. Details, and a list of where the template fits poorly, are in `research/pennsylvania/claims.md`.
+- **Pennsylvania sites:** www.palegis.us (statutes and bills) and www.legis.state.pa.us refuse automated requests, www.pacodeandbulletin.gov disallows them, and the court docket site returned 401; do not work around them. The owner opened palegis.us in Chrome and saved three texts by hand. www.ifo.state.pa.us and jsg.legis.state.pa.us ask for 5 seconds between requests. `research/pennsylvania/dl/` and `source-text/` are not in the repository.
 - **United Kingdom** (second country) is five `in-review` pages, content as of 2026-12-23, rendered in draft J: `united-kingdom.html`, `england.html`, `scotland.html`, `wales.html` and `northern-ireland.html`. Decisions (2026-12-23): a UK page with a clickable map, and one page for each nation; 2026-27 figures, in pounds only; case pop-ups for BYL (UK page) and AD v Hackney (England), with three more approved once their judgments are read. Details are in `research/united-kingdom/claims.md`.
 - **United Kingdom sites that block automated requests:** gov.wales, senedd.wales, gov.scot, eani.org.uk, cosla.gov.uk, improvementservice.org.uk, ifs.org.uk and most parliament.uk hosts. The National Archives' case law service and BAILII do not allow them. Do not work around them. `research/united-kingdom/dl/` and `source-text/` are not in the repository.
 - **Dev server:** the site's base path is `/school-finance-atlas/`; a page requested without it returns 404.
@@ -100,3 +105,5 @@ Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ a
 **Ohio added outside the pilot (owner, 2026-12-26).** Ohio is the twelfth state, on the same template and production workflow. It does not replace a pilot state.
 
 **Montana added outside the pilot (owner, 2026-12-27).** Montana is the thirteenth state, on the same template and production workflow. It does not replace a pilot state.
+
+**Pennsylvania added outside the pilot (owner, 2026-12-27).** Pennsylvania is the fourteenth state, on the same template and production workflow. It does not replace a pilot state.
