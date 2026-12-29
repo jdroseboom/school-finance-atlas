@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All twenty-four pages are `in-review`, merged to `main` and rendered in draft J. None is published.
+All twenty-five pages are `in-review`. All but Indiana are merged to `main` and rendered in draft J. None is published.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -27,6 +27,7 @@ All twenty-four pages are `in-review`, merged to `main` and rendered in draft J.
 | Colorado | 2026-12-28 | 9 | yes |
 | Wisconsin | 2026-12-28 | 7 | yes |
 | Massachusetts | 2026-12-28 | 6 | yes |
+| Indiana | 2026-12-29 | 6 | yes |
 | United Kingdom | 2026-12-23 | 1 | yes |
 | England | 2026-12-23 | 3 | yes |
 | Scotland | 2026-12-23 | 3 | yes |
@@ -65,6 +66,8 @@ Open questions are in each page's `open_questions`. Owner rulings are in `resear
 26. Massachusetts, by hand (owner): the certified result of Question 5 (November 2026) from the Secretary of the Commonwealth; whether the Department of Elementary and Secondary Education (DESE) filed the local contribution study due June 30, 2026; and the dockets for Batchelor and Mussotte. The rest are in the page's `open_questions`.
 27. Massachusetts, after the fiscal year 2028 budget (the fiscal year begins July 1, 2027): recheck chapter 70 aid (item 7061-0008) and the yearly settings in section 3 (59 percent target, effort reduction, minimum aid); the rates and both inflation figures, since the 2019 act's steps are finished; the two uniform percentages; the circuit breaker threshold and its 75 percent for transportation; charter, transportation, homeless and rural amounts; the 4 percent income tax threshold and amounts; the pension schedule; and any act that changes chapter 70. Rerun `research/massachusetts/rebuild.py` and `check_figures.py` on DESE's new formula spreadsheet for the six districts. Net school spending for fiscal year 2026 becomes actual during 2027. The review commission's first report is due October 31, 2028.
 28. Done 2026-12-28 (owner): on the state pages, the labels of eight small states (Vermont, New Hampshire, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland) sit outside the state and join it with a line. The label is part of the link. Positions are in `OUTSIDE` in `src/components/UsMap.astro`; they apply once a state has a page. The home map is unchanged; its larger version is separate work, in its own session.
+29. Indiana, by hand (owner): the Union School Corporation ruling (October 23, 2026) and the appeal to the Indiana Supreme Court, since the page relies on news reports; the full Hoagland opinion (27 N.E.3d 737), since the page relies on the court's excerpt; the dollar limits for building projects in the Indiana Register; and the November 2026 referendum results. After January 1, 2027, check whether the permission in IC 6-1.1-20.6-9.9 was extended.
+30. Indiana, after the 2027 budget act (article 43, the formula, expires June 30, 2027): recheck the foundation amount, the complexity figure and its count date, the rates for all four grants, the appropriation, the expiry date, the voucher and scholarship account amounts, the $1,400 charter grant and pension funding. When the Department of Education's fiscal year 2027 report and the 2027 county circuit breaker reports are out, rerun `rebuild.py`, `cball.py` and `check_figures.py` in `research/indiana/`. Recheck the 2025 property tax act's schedule and the levy growth rate each year.
 
 ## Review copy
 
@@ -106,6 +109,8 @@ Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ a
 - **Wisconsin sites:** sfs, apps2 and apps4.dpi.wi.gov, elections.wi.gov results and the Madison, Milwaukee, Waterford and Butternut district sites refuse automated requests; etf.wi.gov disallows Claude; do not work around them. Read statutes, acts and Legislative Fiscal Bureau papers at docs.legis.wisconsin.gov, and district workbooks at dpi.wi.gov/media. `research/wisconsin/dl/` and `source-text/` are not in the repository.
 - **Massachusetts** (eighteenth state, outside the pilot) is `in-review`, content as of 2026-12-28, merged to `main` and rendered in draft J (`massachusetts.html`). Decisions (2026-12-28): four steps in full (foundation budget, local contribution, chapter 70 aid, required net school spending); the 2019 act's phase-in in one paragraph and a folded table; separate aids in a table; short passages, with folds, on everything else, including Proposition 2½; Brockton (worked in full), Boston, Wellesley, Abington, Mohawk Trail and Hoosac Valley as example districts; three case pop-ups (McDuffy, Hancock, Doe No. 1), with a table of what McDuffy and Hancock decided and ordered in "Key cases". Details are in `research/massachusetts/claims.md`.
 - **Massachusetts sites:** budget.digital.mass.gov refuses automated requests, www.sec.state.ma.us answers robots.txt with a script page, and archives.lib.state.ma.us returned 429; do not work around them. www.doe.mass.edu asks for 15 seconds between requests. Read statutes, acts and budgets at malegislature.gov, and formula workbooks at www.doe.mass.edu/finance/chapter70. The McDuffy opinion was read in the owner's Chrome with permission for that one page. `research/massachusetts/dl/` and `source-text/` are not in the repository.
+- **Indiana** (nineteenth state, outside the pilot) is `in-review`, content as of 2026-12-29, on branch `indiana`, not yet merged or in draft J. Decisions (2026-12-29): drafted on the Illinois model, with about 3,000 words showing; the basic grant in full, special education in text and the other three grants in a table; local property tax and its caps in full; short passages on vouchers, charter schools, buildings, pensions and state control; Hammond (worked in full), Gary, Carmel Clay, Randolph Southern and Indianapolis as example districts; four case pop-ups (Nagy, Bonner, Meredith, Hoagland). Details are in `research/indiana/claims.md`.
+- **Indiana sites:** iga.in.gov (the state code) refuses scripts; the owner allowed reading it in their Chrome for this page. eddata.doe.in.gov asks for a sign-in. `research/indiana/dl/` and `source-text/` are not in the repository, and the check scripts read their data from there.
 - **United Kingdom** (second country) is five `in-review` pages, content as of 2026-12-23, rendered in draft J: `united-kingdom.html`, `england.html`, `scotland.html`, `wales.html` and `northern-ireland.html`. Decisions (2026-12-23): a UK page with a clickable map, and one page for each nation; 2026-27 figures, in pounds only; case pop-ups for BYL (UK page) and AD v Hackney (England), with three more approved once their judgments are read. Details are in `research/united-kingdom/claims.md`.
 - **United Kingdom sites that block automated requests:** gov.wales, senedd.wales, gov.scot, eani.org.uk, cosla.gov.uk, improvementservice.org.uk, ifs.org.uk and most parliament.uk hosts. The National Archives' case law service and BAILII do not allow them. Do not work around them. `research/united-kingdom/dl/` and `source-text/` are not in the repository.
 - **Dev server:** the site's base path is `/school-finance-atlas/`; a page requested without it returns 404.
@@ -137,3 +142,5 @@ Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ a
 **Wisconsin added outside the pilot (owner, 2026-12-28).** Wisconsin is the seventeenth state, on the same template and production workflow. It does not replace a pilot state.
 
 **Massachusetts added outside the pilot (owner, 2026-12-28).** Massachusetts is the eighteenth state, on the same template and production workflow. It does not replace a pilot state.
+
+**Indiana added outside the pilot (owner, 2026-12-29).** Indiana is the nineteenth state, on the same template and production workflow. It does not replace a pilot state.
