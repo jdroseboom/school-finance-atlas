@@ -24,7 +24,7 @@ Page: `src/content/states/wisconsin.md` (in-review) · Source packet: `research/
 - 2026-12-28: lay-reader notes applied: Beloit now carries from aid to limit to tax in shown sums; a paragraph says what one more dollar of general aid does; fold titles and table headings reworded. Quote and figure checks rerun after the edits.
 
 - 2026-12-28: link-checker: 86 of 86 requested links answered 200; the five Harvard Caselaw Access Project links were not requested (standing rule). Its one flag, a wrong title in the metadata of LFB Paper 30's file, was checked against the saved text: it is Paper 30.
-- 2026-12-28: the owner approved in-review. Next, each with its own yes: commit, merge, draft J, push.
+- 2026-12-28: the owner approved in-review. Committed and merged into `main` with the owner's yes. Draft J built from `main` after the merge, with every state page saved again; Colorado's new paragraph is in it. The push needs its own yes.
 
 ## Current year
 
