@@ -7,6 +7,12 @@ const { current, compact = false } = Astro.props;
 const INSET = { hawaii: { hit: { x: 208, y: 518, width: 132, height: 90 }, label: [248, 590] } } as Record<string, { hit: Record<string, number>; label: [number, number] }>;
 // Michigan's center falls near Lake Michigan: its label sits on the Lower Peninsula.
 const LABEL = { michigan: [686, 190] } as Record<string, [number, number]>;
+// On the compact map a small state's label sits outside it, joined by a line: label center, then the line's two ends.
+const OUTSIDE = {
+  vermont: [848, 90, 855, 102, 869, 126], 'new-hampshire': [876, 66, 879, 78, 890, 122],
+  massachusetts: [955, 164, 937, 166, 906, 170], 'rhode-island': [948, 204, 934, 200, 908, 188], connecticut: [928, 230, 918, 219, 896, 197],
+  'new-jersey': [902, 250, 884, 247, 868, 240], delaware: [896, 276, 878, 272, 860, 264], maryland: [882, 302, 868, 293, 855, 280],
+} as Record<string, number[]>;
 const byId = new Map(Astro.props.pages.map((p) => [p.id, p]));
 ---
 <figure class:list={["usmap", { "usmap--compact": compact }]}>
@@ -15,12 +21,14 @@ const byId = new Map(Astro.props.pages.map((p) => [p.id, p]));
     {mapStates.map((s) => {
       const p = byId.get(s.slug);
       const inset = INSET[s.slug];
-      const [x, y] = inset?.label ?? LABEL[s.slug] ?? s.centroid;
+      const outside = compact ? OUTSIDE[s.slug] : undefined;
+      const [x, y] = inset?.label ?? outside ?? LABEL[s.slug] ?? s.centroid;
       return p ? (
         <a href={href(`states/${s.slug}/`)} class:list={["st on", { current: s.slug === current }]} aria-current={s.slug === current ? "page" : undefined} aria-label={`${p.abbr}: ${s.name}${p.status !== "published" ? `, ${p.status}` : ""}`}>
           {inset && <rect {...inset.hit} fill="transparent" pointer-events="all" />}
           <path d={s.d} />
-          <text x={x} y={y} class:list={{ off: inset }} aria-hidden="true">{p.abbr}</text>
+          {outside && <line class="lead" x1={outside[2]} y1={outside[3]} x2={outside[4]} y2={outside[5]} />}
+          <text x={x} y={y} class:list={{ off: inset || outside }} aria-hidden="true">{p.abbr}</text>
         </a>
       ) : <path class="st" d={s.d} aria-hidden="true" />;
     })}

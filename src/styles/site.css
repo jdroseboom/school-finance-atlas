@@ -101,7 +101,8 @@ main:focus { outline: none; }
 .usmap a.st:focus-visible { outline: none; box-shadow: none; }
 .usmap a.st:focus-visible path { stroke: #fff; stroke-width: 4; }
 .usmap text { fill: var(--green-900); font: 800 15px var(--font-sans); text-anchor: middle; dominant-baseline: central; pointer-events: none; }
-.usmap text.off { fill: #fff; } /* label outside the state shape */
+.usmap text.off { fill: #fff; pointer-events: auto; } /* label outside the state shape; part of the link */
+.usmap .lead { stroke: #fff; stroke-width: 2; pointer-events: none; }
 .usmap figcaption { margin-top: var(--space-2xs); font-size: var(--step--1); color: #c6dccf; }
 
 .section { margin-top: var(--space-xl); }
