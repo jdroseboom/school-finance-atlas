@@ -17,7 +17,7 @@ One session does all of this, in the main folder, on a branch named for the stat
 
 ## 3. Draft
 
-- Read `src/content/states/illinois.md` in full first, for register.
+- Read "Who reads it" in `CLAUDE.md`, then `src/content/states/massachusetts.md` in full. It is the model for reading level (owner, 2026-12-29).
 - Write `src/content/states/<state>.md` only from the packet, with `packet.mjs list`, `show` and `find`. Anything not supported by a quoted passage goes to `open_questions`.
 - Include a diagram of the mechanism, and the NCES revenue shares with the per-student chart (`kansas.md` is the model).
 
@@ -39,7 +39,7 @@ It lists quotations and figures on the page that are not in the packet's quotes.
 
 ## 5. Reviews
 
-- `lay-reader` on the draft. Treat its notes as requests to define terms, not to simplify. Reread `illinois.md` before revising.
+- `lay-reader` on the draft. Where it got lost, define the term or use simpler words, without making the passage much longer or dropping a condition that changes the answer. Its retelling of the page must be right; if it is wrong, fix the page and run it again with a new reader.
 - `link-checker` on the draft. List blocked links for the owner to open by hand.
 - `npm run check`, then the page in a browser at desktop and phone width: diagram, tables, timeline and every pop-up.
 

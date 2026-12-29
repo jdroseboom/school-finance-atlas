@@ -51,15 +51,12 @@ The Albert Shanker Institute and Rutgers (Bruce Baker, Mark Weber) publish the S
 
 ## Who reads it
 
-In order of priority:
+Revised by the owner, 2026-12-29. **Write for someone who knows nothing about school finance.** Picture two people:
 
-1. Legislative staff and agency analysts
-2. School business officials and superintendents
-3. Journalists
-4. Advocates and researchers
-5. Graduate students
+- a first-grade teacher who wants to understand how their school is paid for
+- a reporter who needs background they can publish
 
-Write for a smart reader who is new to that state.
+Legislative analysts, school business officials, advocates, researchers and students use the site too. They set the standard for the research, not the reading level: **research it as a legislative analyst would, then explain it to the teacher.** The law and its citations stay on the page, as support for a plain explanation.
 
 ## Pilot scope
 
@@ -153,7 +150,7 @@ These are non-negotiable.
 
 - **Mechanism before figures.** Explain how a piece of the formula works before citing any number from it.
 - **Structure first.** Describe a structure as a structure. Never manufacture or inflate a tension for effect. Where a real tension exists, especially in tax equity, make it plain.
-- **Write at the level of `illinois.md`.** Statutory mechanism and defined terms first, section-level citations, official data as illustration. No invented districts or examples. Lay-reader notes are requests to define terms, not to simplify (owner, 2026-12-18).
+- **Write at the level of `massachusetts.md` (owner, 2026-12-29).** A test reader new to the subject preferred its Step 1 to a longer rewrite meant to be plainer, so the rewrite was dropped. Follow its pattern: define the term in a sentence, show the calculation, then give the rules in short points. Use section-level citations and official data as illustration. No invented districts or examples. When the lay-reader gets lost, define the term or use simpler words, without making the passage much longer or dropping a condition that changes the answer.
 - **Plain declarative sentences.** No adjectives doing the work of evidence.
 - **Spell out every acronym at first use (owner, 2026-12-27):** "average daily membership (ADM)", then ADM. First use means the first place a reader meets it, including diagrams, tables, the facts box and link text. Each pop-up opens on its own, so spell acronyms out again there. This covers agencies, code citations (R.C., ILCS) and bill prefixes (H.B., S.B.).
 - **Source labels name the agency and date (owner, 2026-12-27):** write "ODEW, December 2026", not "payment file" or "department guide". Add a title only when two sources from one agency share a date. In the text, use the document's own name.
