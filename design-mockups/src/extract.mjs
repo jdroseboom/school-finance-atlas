@@ -36,6 +36,7 @@ export const lede = 'Plain-language guides to how each state pays for its public
 export const headline = 'The law behind school funding, state by state.';
 const asOfOf = (h) => { const m = h.match(/<time datetime="([\d-]+)">([^<]+)<\/time>/); return `<p class="v-asof">Content as of <time datetime="${m[1]}">${m[2]}</time></p>`; };
 export const asOf = asOfOf(il);
+export const basicsSec = (cls = '') => cut(home, '<section id="basics"', '</section>').replace('class="wrap section basics"', `class="v-basics ${cls}"`) + '</section>';
 export const nav = `<nav aria-label="Site"><a href="index.html#states">States</a><a href="index.html#how">How to read this site</a></nav>`;
 export const howSec = (cls = '') => `<section id="how" class="v-how ${cls}" aria-labelledby="how-h"><h2 id="how-h">How to read this site</h2><ul>${howItems.map((i) => `<li><h3>${i.h}</h3><p>${i.p}</p></li>`).join('')}</ul></section>`;
 

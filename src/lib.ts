@@ -14,6 +14,13 @@ export async function visibleCountries() {
   return list.sort((a, b) => a.data.country.localeCompare(b.data.country));
 }
 
+/** Same rule for the homepage's short concept sections. */
+export async function visibleConcepts() {
+  const all = await getCollection('concepts');
+  const list = import.meta.env.DEV ? all : all.filter((c) => c.data.status === 'published');
+  return list.sort((a, b) => a.data.order - b.data.order);
+}
+
 export const fmtDate = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 

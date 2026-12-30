@@ -70,4 +70,12 @@ const countries = defineCollection({
   schema: z.object({ country: z.string().min(1), description: z.string().default(''), ...pageFields }).refine(reviewedIfPublished, reviewRule),
 });
 
-export const collections = { states, countries };
+// Short homepage sections, one file each: one or two paragraphs, with sources linked in the text.
+const concepts = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/concepts' }),
+  schema: z
+    .object({ title: z.string().min(1), order: z.number(), status: pageFields.status, as_of: pageFields.as_of, reviewed_by: pageFields.reviewed_by })
+    .refine(reviewedIfPublished, reviewRule),
+});
+
+export const collections = { states, countries, concepts };
