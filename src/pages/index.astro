@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Cite from '../components/Cite.astro';
 import UsMap from '../components/UsMap.astro';
-import { visibleStates, visibleCountries, visibleConcepts, address, AUTHOR, fmtDate, href, NATIONS, REVIEW } from '../lib';
+import { visibleStates, visibleCountries, visibleConcepts, AUTHOR, fmtDate, href, NATIONS, REVIEW } from '../lib';
 const states = await visibleStates();
 const pages = states.map((s) => ({ id: s.id, abbr: s.data.abbreviation, status: s.data.status }));
 const all = await visibleCountries();
@@ -48,7 +48,7 @@ const concepts = await Promise.all((await visibleConcepts()).map(async (c) => ({
           </details>
         )}
       </div>
-      <Cite text={`${AUTHOR}, School Finance Atlas, ${address(Astro.site, '/')}, accessed [date].`} />
+      <Cite text={`${AUTHOR}, School Finance Atlas, ${Astro.site?.host}, accessed [date].`} />
     </div>
   </section>
 
