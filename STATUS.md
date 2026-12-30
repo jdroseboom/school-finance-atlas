@@ -36,6 +36,8 @@ All twenty-five pages are `in-review`, merged to `main` and rendered in draft J.
 
 Open questions are in each page's `open_questions`. Owner rulings are in `research/<place>/claims.md`. "Saved source texts" means `research/<place>/source-text/` exists on this computer, so `check-quotes.mjs` can recheck the packet.
 
+The homepage's "School funding basics" sections (`src/content/concepts/`, one file each) are `in-review`, content as of 2026-12-30. They show in draft J and local preview; the live site shows only published ones. To add one, copy a file there and set `order`. The owner read the source for the 1825 Illinois preamble and confirmed the wording, "in a republic" (2026-12-30).
+
 ## To do
 
 1. Decide whether to port draft J into the real Astro templates (fonts stored with the site, not Google Fonts), and revisit the Percent of Adequacy graphic.

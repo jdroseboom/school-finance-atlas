@@ -20,15 +20,15 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 .v-kicker a { color: var(--gold); }
 
 .v-head { max-width: 80rem; margin-inline: auto; padding: var(--space-s) var(--space-m); display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: var(--space-s); border-bottom: 4px solid var(--navy); }
-.v-brand { font: 600 var(--step-2) var(--font-serif); color: var(--ink) !important; text-decoration: none; }
+.v-brand { font: 600 min(var(--step-4), 8.5vw) / 1.1 var(--font-serif); color: var(--ink) !important; text-decoration: none; }
 .v-head nav { display: flex; gap: var(--space-m); }
 .v-head nav a { color: var(--ink); font-weight: 700; font-size: var(--step--1); text-decoration: none; }
 .v-head nav a:hover { color: var(--link); text-decoration: underline; }
 
 .v-hero { padding-block: var(--space-xl); row-gap: var(--space-s); align-items: start; }
-.v-hero h1 { grid-column: 1 / 8; font-size: clamp(2.8rem, 6vw, 5.6rem); line-height: 1; }
-.v-hero .v-lede { grid-column: 1 / 6; font-size: var(--step-1); color: var(--ink-muted); }
-.v-hero__map { grid-column: 8 / -1; grid-row: 2 / span 2; }
+.v-hero h1 { grid-column: 1 / -1; font-size: clamp(2.8rem, 5vw, 4rem); line-height: 1; }
+.v-hero .v-lede { grid-column: 1 / 6; margin-top: var(--space-m); font-size: var(--step-1); color: var(--ink-muted); }
+.v-hero__map { grid-column: 6 / -1; }
 .usmap .st { fill: #dbe3ee; }
 .usmap .borders { stroke: var(--paper); }
 .usmap a.st path { fill: var(--navy); }
@@ -47,7 +47,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 .frmap--uk a:focus-visible .rg { stroke: var(--ink); }
 
 .v-drops { display: flex; flex-wrap: wrap; gap: var(--space-s); margin-top: var(--space-s); align-items: flex-start; }
-.v-drop { position: relative; flex: 1 1 11rem; max-width: 18rem; border: 1px solid var(--ink); background: var(--paper); }
+.v-drop { position: relative; flex: 1 1 11rem; border: 1px solid var(--ink); background: var(--paper); }
 .v-drop summary { padding: var(--space-2xs) var(--space-xs); color: var(--navy); font-weight: 700; cursor: pointer; white-space: nowrap; }
 .v-drop ul { position: absolute; z-index: 10; top: 100%; left: -1px; right: -1px; list-style: none; margin: 0; padding: 0; border: 1px solid var(--ink); background: var(--paper); }
 .v-drop a { display: block; padding: var(--space-2xs) var(--space-xs); }
@@ -57,7 +57,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 @media (max-width: 47.99rem) { .v-drop ul { position: static; border-width: 1px 0 0; } }
 
 .v-toc { padding-block: var(--space-l); border-top: 1px solid var(--ink); }
-.v-toc h2, .v-how h2 { grid-column: 1 / 4; font-size: var(--step-2); }
+.v-toc h2, .v-how h2, .v-basics h2 { grid-column: 1 / 4; font-size: var(--step-2); }
 .v-toc ol { grid-column: 4 / -1; list-style: none; padding: 0; }
 .v-toc li { border-top: 1px solid var(--rule); }
 .v-toc li:first-child { border-top: 0; }
@@ -67,6 +67,8 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 .v-toc a:hover .v-toc__name { text-decoration: underline; }
 .v-toc__type { color: var(--ink-muted); }
 .v-toc__status { font-size: var(--step--2); font-weight: 700; border: 1px solid var(--ink-muted); padding: .1em .5em; }
+.v-basics { padding-block: var(--space-l); border-top: 1px solid var(--ink); }
+.v-basics .basics__list { grid-column: 4 / -1; }
 .v-how--swiss { padding-block: var(--space-l); border-top: 1px solid var(--ink); }
 .v-how ul { grid-column: 4 / -1; list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-m); }
 .v-how h3 { font-size: var(--step-1); }
@@ -103,7 +105,7 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
 .site-footer { background: var(--navy); }
 
 @media (max-width: 52rem) {
-  .v-hero h1, .v-hero .v-lede, .v-hero__map, .v-toc h2, .v-toc ol, .v-how h2, .v-how ul, .v-art h1, .v-art__sub, .v-meta, .v-art__map, .v-cite { grid-column: 1 / -1; grid-row: auto; }
+  .v-hero h1, .v-hero .v-lede, .v-hero__map, .v-toc h2, .v-toc ol, .v-how h2, .v-how ul, .v-basics h2, .v-basics .basics__list, .v-art h1, .v-art__sub, .v-meta, .v-art__map, .v-cite { grid-column: 1 / -1; grid-row: auto; }
   .v-toc a { grid-template-columns: 2.5rem 1fr auto; } .v-toc__type { grid-column: 2 / -1; grid-row: 2; }
   .v-how ul { grid-template-columns: 1fr; }
   .v-art__map { max-width: 18rem; }

@@ -124,6 +124,7 @@ const V = {
     </div>
   </div>
 </section>
+${X.basicsSec('v-grid')}
 ${X.howSec('v-grid v-how--swiss')}
 </main>
 <script>

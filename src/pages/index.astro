@@ -1,9 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import UsMap from '../components/UsMap.astro';
-import { visibleStates, href } from '../lib';
+import { render } from 'astro:content';
+import { visibleStates, visibleConcepts, fmtDate, href } from '../lib';
 const states = await visibleStates();
 const pages = states.map((s) => ({ id: s.id, abbr: s.data.abbreviation, status: s.data.status }));
+const concepts = await Promise.all((await visibleConcepts()).map(async (c) => ({ ...c, Content: (await render(c)).Content })));
 ---
 <Base>
   <section class="hero" aria-labelledby="hero-h">
@@ -34,6 +36,21 @@ const pages = states.map((s) => ({ id: s.id, abbr: s.data.abbreviation, status: 
       </ul>
     )}
   </section>
+
+  {concepts.length > 0 && (
+    <section id="basics" class="wrap section basics" aria-labelledby="basics-h">
+      <h2 id="basics-h">School funding basics</h2>
+      <div class="basics__list">
+        {concepts.map(({ id, data, Content }) => (
+          <article id={id}>
+            <h3>{data.title}</h3>
+            <Content />
+            <p class="basics__date">Content as of <time datetime={data.as_of.toISOString().slice(0, 10)}>{fmtDate(data.as_of)}</time></p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
 
   <section id="how" class="wrap section" aria-labelledby="how-h">
     <h2 id="how-h">How to read this site</h2>
