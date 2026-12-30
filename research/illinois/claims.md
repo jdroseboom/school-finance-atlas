@@ -2,6 +2,17 @@
 
 Page: `src/content/states/illinois.md` · Drafted 2026-12-17 · Source packet: `research/illinois/sources.md` (§ numbers below refer to it)
 
+## Progress
+
+- 2026-12-30: open-question pass on branch `illinois`; all four questions settled, checks run. The owner signed the page the same day.
+
+## Owner rulings, 2026-12-30
+
+1. 2017 Chicago Public Schools suit (Board of Education v. Rauner): leave it out. It produced no ruling that changed funding. Case record in packet § 5.5.
+2. PTELL box: define home rule and add "39 of the state's 102 counties" (wording approved). The Property Tax Study's "38 counties" is contradicted by its own map, so it stays off the page.
+3. Chicago Urban League settlement: a note, not a reason to hold the page. Cite the ISBE packet copy and the Associated Press for the vote; add the term that ended the ban on proration. Minutes, signed copy and dismissal order were not found.
+4. Illinois EBF District Explorer: not public yet; link it later (STATUS.md to-do 2). It does not hold up publication.
+
 Status key: **Q** = supported by a verbatim quote in the packet · **D** = definitional or arithmetic restatement of a quoted passage · **OWNER** = needs owner judgment (see open questions)
 
 | # | Claim on the page | Packet § | Status |
@@ -113,3 +124,22 @@ Owner decision: use NCES, not Shanker, for shares on every state page, with a pe
 | NC2 | Shares: 35.3 / 54.5 / 10.2 percent | USAFacts (secondary) | Q. Checked against the NCES amounts |
 | NC3 | $26,107 per student; amounts by source in the chart | NCES tables 1, 2 and 4 | Q for the total. By source: D (revenue divided by students), matching the data behind the USAFacts chart |
 | NC4 | Report Card shares kept as a separate measure (spending, not revenue) | S1 above | Q |
+
+## Open-question pass, 2026-12-30
+
+| # | Claim on the page | Source | Status |
+|---|---|---|---|
+| Q1 | Home rule is broad governing power, including taxation, held by some counties and municipalities | Ill. Const. art. VII, § 6(a); PTAX-1500 p. 147 | Q |
+| Q2 | School districts do not have home rule, so the limit can apply to them | Ill. Const. art. VII, §§ 6(a), 8 | D (only counties and municipalities are named as home rule units; school districts have "only powers granted by law") |
+| Q3 | 39 of 102 counties are under PTELL | 6 statutory + 33 by referendum (PIO-74; department map); 102 from illinois.gov | D (sum). Replaces the conflict noted in C6 |
+| Q4 | Settlement terms, including that the ban on proration ended if a new law replaced the funding system | Agreement paras. 2-3, 5-6, ISBE packet pp. 173-177 | Q. Replaces the WTTW copy in C8 |
+| Q5 | Evidence-Based Funding replaced the system in August 2017 | Rows 1, 39, 42 | Q |
+| Q6 | Board voted to approve on February 22, 2017 | Associated Press, via WCBU ("Wednesday vote"; published that day) | Secondary. Replaces the plaintiffs' release in C9 |
+| Q7 | "With prejudice" means it could not be filed again | Definition | D |
+| Q8 | Adjusted EAV is in most cases a three-year average | 18-8.15(d)(4), packet, added 2026-12-30 | Q |
+| Q9 | Extension Limitation Ratio compares one year's extension with the year before | 18-8.15(a)(4), A.2 and packet 2026-12-30 | Q |
+| Q10 | Taxes paid in 1992 (collar counties) and 1995 (Cook) | A.1 (PIO-62) | Q. Replaces "levy year" |
+| Q11 | A smaller expected contribution lowers Percent of Adequacy, nearer the front for new money | 2.6, 2.7 (g)(3) | D |
+| Q12 | Counts II-V were the constitutional claims; sovereign immunity defined | Settlement recitals, packet p. 173; CPS ruling p. 22 (Excavating & Lowboy) | Q / definition |
+
+Lay-reader pass, 2026-12-30, on the two changed passages: its retelling was right. Terms it stumbled on were defined or replaced.

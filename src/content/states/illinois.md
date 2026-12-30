@@ -1,9 +1,9 @@
 ---
 state: Illinois
 abbreviation: IL
-status: in-review
+status: published
 as_of: 2026-12-18
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Evidence-based adequacy"
 enacting_statute:
   name: "Public Act 100-0465 (Senate Bill 1947, 100th General Assembly)"
@@ -33,7 +33,7 @@ key_cases:
     court: "Circuit Court of Cook County"
     year: 2009
     holding_summary: "The court dismissed the claims under the Illinois Constitution, including the education article claim, which it held was foreclosed by Edgar. It allowed one claim to proceed: that the funding system had a discriminatory disparate impact under the Illinois Civil Rights Act, against the State Board of Education only."
-    detail: "The Chicago Urban League, the Quad County Urban League, and other plaintiffs sued the State and the State Board of Education in 2008. Their complaint had five counts. According to the later settlement agreement, it alleged that the funding system had an unlawful disparate impact on \"African-American and Hispanic students who attend schools in Majority-Minority school districts,\" in violation of the Illinois Civil Rights Act ([Settlement Agreement](https://news.wttw.com/sites/default/files/article/file-attachments/SettlementAgreement_021717.pdf)).\n\nOn April 15, 2009, the Circuit Court of Cook County granted the motion to dismiss as to Counts II through V and denied it as to Count I, the Civil Rights Act claim. It dismissed the State itself from Count I on sovereign immunity grounds, leaving the Board as the only defendant. On the education article claim, the court wrote that the state's learning standards and cost studies \"do not change the bedrock principle that the courts are the incorrect place to conduct that evaluation,\" following Edgar ([Memorandum Opinion at 10, 14](https://ylab.law.harvard.edu/wp-content/uploads/2026/02/CUL-v-ISBE-Opinion-4-15-09.pdf)).\n\nThe case settled in 2017. Under the settlement agreement, when an appropriation covered fewer than 95 percent of General State Aid claims, the Board would not reduce every district's aid by the same percentage (\"proration\") and would instead consider other methods, including one that \"distributes GSA [General State Aid] based on the needs of each school district and its students.\" The complaint was to be dismissed with prejudice ([Settlement Agreement, ¶¶ 2-3, 5](https://news.wttw.com/sites/default/files/article/file-attachments/SettlementAgreement_021717.pdf)). The plaintiffs reported that the Board approved the settlement on February 22, 2017 ([Chicago Urban League](https://chiul.org/2017/02/22/plaintiffs-settle-longstanding-lawsuit-and-secure-isbe-promise-to-distribute-funds-based-on-individual-district-and-student-need/))."
+    detail: "The Chicago Urban League, the Quad County Urban League, and other plaintiffs sued the State and the State Board of Education in 2008. Their complaint had five counts. According to the later settlement agreement, it alleged that the funding system had an unlawful disparate impact (a harm that falls more heavily on one group) on \"African-American and Hispanic students who attend schools in Majority-Minority school districts,\" in violation of the Illinois Civil Rights Act ([Settlement Agreement, Illinois State Board of Education packet, February 2017, page 173](https://www.isbe.net/Documents_Board_Meetings/2017-2-22-packet.pdf)).\n\nOn April 15, 2009, the Circuit Court of Cook County dismissed Counts II through V, the claims under the Illinois Constitution. It let Count I, the Civil Rights Act claim, go forward. It dismissed the State itself from Count I because of sovereign immunity, the rule that a state cannot be sued without its consent. That left the Board as the only defendant. On the education article claim, the court wrote that the state's learning standards and cost studies \"do not change the bedrock principle that the courts are the incorrect place to conduct that evaluation,\" following Edgar ([Memorandum Opinion at 10, 14](https://ylab.law.harvard.edu/wp-content/uploads/2026/02/CUL-v-ISBE-Opinion-4-15-09.pdf)).\n\nThe case settled in 2017. General State Aid was the state's main funding formula at the time. Under the settlement agreement, if the legislature provided less than 95 percent of the General State Aid that districts claimed, the Board would not cut every district's aid by the same percentage, a method called \"proration.\" It would consider other methods, including one that \"distributes GSA [General State Aid] based on the needs of each school district and its students.\" The agreement said this ban on proration would no longer apply if a new law replaced the state's school funding system. Evidence-Based Funding, the current formula, did so in August 2017. The complaint was to be dismissed with prejudice, meaning it could not be filed again ([Settlement Agreement, ¶¶ 2-3, 5-6](https://www.isbe.net/Documents_Board_Meetings/2017-2-22-packet.pdf)). The Board voted to approve the settlement on February 22, 2017 ([Associated Press, via WCBU](https://www.wcbu.org/state-news/2017-02-22/state-board-of-education-settles-funding-discrimination-suit))."
     funding_effect: "No change to the formula. The 2017 settlement limited how the State Board could cut General State Aid when appropriations fell short. Evidence-Based Funding replaced General State Aid later that year."
     url: "https://ylab.law.harvard.edu/wp-content/uploads/2026/02/CUL-v-ISBE-Opinion-4-15-09.pdf"
   - name: "Carr v. Koch, 2012 IL 113414"
@@ -138,12 +138,12 @@ sources:
   - title: "Chicago Urban League v. State of Illinois, No. 08 CH 30490 (Cir. Ct. Cook County, Apr. 15, 2009), Memorandum Opinion (court opinion; primary; via Harvard Youth Advocacy & Policy Lab)"
     url: "https://ylab.law.harvard.edu/wp-content/uploads/2026/02/CUL-v-ISBE-Opinion-4-15-09.pdf"
     accessed: 2026-12-18
-  - title: "Chicago Urban League v. Illinois State Board of Education, No. 08-CH-30490, Settlement Agreement (2017) (court filing; primary; as posted by WTTW)"
-    url: "https://news.wttw.com/sites/default/files/article/file-attachments/SettlementAgreement_021717.pdf"
-    accessed: 2026-12-18
-  - title: "Chicago Urban League, Plaintiffs Settle Longstanding Lawsuit (Feb. 22, 2017) (secondary; plaintiff's statement)"
-    url: "https://chiul.org/2017/02/22/plaintiffs-settle-longstanding-lawsuit-and-secure-isbe-promise-to-distribute-funds-based-on-individual-district-and-student-need/"
-    accessed: 2026-12-18
+  - title: "Chicago Urban League v. Illinois State Board of Education, No. 08-CH-30490, Settlement Agreement, in the ISBE board meeting packet, Feb. 22, 2017, pages 173-177 (agency; primary; unsigned copy)"
+    url: "https://www.isbe.net/Documents_Board_Meetings/2017-2-22-packet.pdf"
+    accessed: 2026-12-30
+  - title: "Associated Press, State Board of Education Settles Funding Discrimination Suit, via WCBU (Feb. 22, 2017) (secondary)"
+    url: "https://www.wcbu.org/state-news/2017-02-22/state-board-of-education-settles-funding-discrimination-suit"
+    accessed: 2026-12-30
   - title: "Illinois Constitution, Article X (constitution; primary)"
     url: "https://www.ilga.gov/commission/lrb/con10.htm"
     accessed: 2026-12-18
@@ -156,6 +156,15 @@ sources:
   - title: "Illinois Department of Revenue, PIO-74, Property Tax Relief (agency; primary)"
     url: "https://tax.illinois.gov/localgovernments/property/taxrelief"
     accessed: 2026-12-18
+  - title: "Illinois Constitution, Article VII, Local Government (constitution; primary)"
+    url: "https://www.ilga.gov/commission/lrb/con7.htm"
+    accessed: 2026-12-30
+  - title: "Illinois Department of Revenue, Property Tax Study, fiscal year 2026 (PTAX-1500) (agency; primary)"
+    url: "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/documents/localgovernment/ptax-1500.pdf"
+    accessed: 2026-12-30
+  - title: "State of Illinois, Fun Facts, number of counties (state website; primary)"
+    url: "https://www.illinois.gov/about/fun-facts.html"
+    accessed: 2026-12-30
   - title: "School Finance Indicators Database, Illinois profile, 2022-23 data (secondary)"
     url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_il.pdf"
     accessed: 2026-12-17
@@ -165,11 +174,7 @@ sources:
   - title: "USAFacts, How are public schools in Illinois funded? (secondary)"
     url: "https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/illinois/"
     accessed: 2026-12-20
-open_questions:
-  - "PTELL box: 'non-home rule' is not defined; no source in hand defines it. IDOR's FY 2026 Property Tax Study (PTAX-1500) says 38 counties are subject to PTELL, while PIO-74 implies 39 (6 statutory + 33 by referendum). The page cites PIO-74's 33."
-  - "The 2017 Chicago Public Schools suit: not verified; decide whether to include."
-  - "Chicago Urban League: the settlement text is the version in an ISBE board packet (dated Feb. 17 and 22, 2017). Board approval rests on the plaintiffs' press release. A court-entered dismissal order was not found."
-  - "Link to the Illinois EBF District Explorer once it exists (planned for next week)."
+open_questions: []
 ---
 
 ## At a glance
@@ -308,13 +313,15 @@ Illinois received $26,107 per student in 2023-24, compared with $21,065 national
 <aside class="callout" aria-labelledby="ptell-h">
 <h3 id="ptell-h">Tax caps: the Property Tax Extension Limitation Law (PTELL)</h3>
 
-<p>PTELL limits how fast a local taxing district's total property tax bill can grow from one year to the next. That total is called its <em>extension</em>. The law applies to non-home rule taxing districts. It does not cap individual tax bills or individual assessments (<a href="https://tax.illinois.gov/research/publications/pio-62.html">Illinois Department of Revenue, Publication PIO-62</a>).</p>
+<p>PTELL limits how fast the total property tax bill of a local taxing district, such as a school district, can grow from one year to the next. That total is called its <em>extension</em>. The law does not cap individual tax bills or individual assessments (<a href="https://tax.illinois.gov/research/publications/pio-62.html">Illinois Department of Revenue, Publication PIO-62</a>).</p>
+
+<p>The law applies to taxing districts without home rule. Home rule is broad governing power, including the power to tax, that the Illinois Constitution gives to some counties, cities and villages. School districts do not have it, so the limit can apply to them (<a href="https://www.ilga.gov/commission/lrb/con7.htm">Ill. Const. 1970, art. VII, §§ 6, 8</a>; <a href="https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/documents/localgovernment/ptax-1500.pdf">Illinois Department of Revenue, Property Tax Study, fiscal year 2026, page 147</a>).</p>
 
 <p><strong>The limit.</strong> Each year's increase in a district's extension is limited to the lesser of 5% or the rise in the national Consumer Price Index for the year before. A district may also add amounts for new construction and annexed land, and voters can approve a higher limit or a higher tax rate (<a href="https://tax.illinois.gov/research/publications/pio-62.html">Illinois Department of Revenue, Publication PIO-62</a>).</p>
 
-<p><strong>Where it applies.</strong> DuPage, Kane, Lake, McHenry, and Will counties came under PTELL for the 1991 levy year, and Cook County for the 1994 levy year. Voters in other counties can adopt it, or later repeal it, by county referendum (<a href="https://tax.illinois.gov/research/publications/pio-62.html">Illinois Department of Revenue, Publication PIO-62</a>). As of January 2026, the Department of Revenue reports that referenda had passed in 33 counties outside Cook and the collar counties, and that none had been rescinded (<a href="https://tax.illinois.gov/localgovernments/property/taxrelief">Illinois Department of Revenue, Publication PIO-74</a>).</p>
+<p><strong>Where it applies.</strong> The five "collar counties" around Cook County (DuPage, Kane, Lake, McHenry, and Will) came under PTELL first, for taxes paid in 1992. Cook County followed, for taxes paid in 1995. Voters in other counties can adopt it, or later repeal it, by county referendum (<a href="https://tax.illinois.gov/research/publications/pio-62.html">Illinois Department of Revenue, Publication PIO-62</a>). As of January 2026, the Department of Revenue reports that referenda had passed in 33 counties outside Cook and the collar counties, and that none had been rescinded (<a href="https://tax.illinois.gov/localgovernments/property/taxrelief">Illinois Department of Revenue, Publication PIO-74</a>). That makes 39 of the <a href="https://www.illinois.gov/about/fun-facts.html">state's 102 counties</a>.</p>
 
-<p><strong>How EBF accounts for it.</strong> When EBF measures a district's Local Capacity, it divides the district's property wealth by its Adequacy Target. For a district subject to PTELL, the statute uses its Adjusted EAV or its "PTELL EAV," "whichever is less" (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15">18-8.15(c)(2)(B)</a>). PTELL EAV is the district's equalized assessed valuation multiplied by its "Extension Limitation Ratio," a ratio of two years' tax extensions defined in the statute (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15">18-8.15(a)(4), (d)(4)</a>). Because the formula takes the lower figure, a district under PTELL can have its expected local contribution measured from less than its full Adjusted EAV.</p>
+<p><strong>How EBF accounts for it.</strong> When EBF measures a district's Local Capacity, it divides the district's property wealth by its Adequacy Target. The usual measure of wealth is Adjusted EAV, in most cases the average of the district's EAV over the past three years (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15">18-8.15(d)(4)</a>). For a district subject to PTELL, the statute uses its Adjusted EAV or its "PTELL EAV," "whichever is less" (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15">18-8.15(c)(2)(B)</a>). PTELL EAV is the district's EAV multiplied by its "Extension Limitation Ratio," which compares its tax extension in one year with the year before (<a href="https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15">18-8.15(a)(4), (d)(4)</a>). Because the formula takes the lower figure, a district under PTELL can be expected to contribute less from local taxes. A smaller expected contribution lowers its Percent of Adequacy, which puts it nearer the front of the line for new state money.</p>
 </aside>
 
 **Property tax relief grants.** The 2017 law also created a separate grant program, [105 ILCS 5/2-3.170](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K2-3.170). It pays state money to eligible districts that lower their local property tax levy. Districts with the highest tax rates relative to similar districts receive grants first, until the funds run out ([2-3.170(b-5)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K2-3.170)). As described above, the EBF statute directs new money above $300 million in most years to this program, up to $50 million.

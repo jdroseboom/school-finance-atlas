@@ -4,11 +4,11 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All twenty-five pages are in the review copy. Published 2026-12-30, reviewed by the owner: California, Florida, New Jersey, New York and Washington. The other twenty are `in-review`.
+All twenty-five pages are in the review copy. Published 2026-12-30, reviewed by the owner: California, Florida, Illinois, New Jersey, New York and Washington. The other nineteen are `in-review`.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
-| Illinois | 2026-12-18 | 4 | no |
+| Illinois | 2026-12-18 | 0 | in part |
 | Washington | 2026-12-18 | 0 | no |
 | New Jersey | 2026-12-18 | 0 | no |
 | Florida | 2026-12-18 | 0 | no |
@@ -88,7 +88,8 @@ The review copy is public at https://schoolfinanceatlas.org/review/ and is out w
 
 ## Decisions and notes by state
 
-- **Illinois**, **Washington** and **New Jersey** are `in-review`, content as of 2026-12-18. All three are rendered in design draft J (`design-mockups/j-scholarly-swiss/`: `illinois.html`, `washington.html`, `new-jersey.html`). Only the owner sets `published` and `reviewed_by`.
+- **Illinois** is `published`, signed by the owner 2026-12-30, with its open questions settled the same day; rulings are in `research/illinois/claims.md`. The page keeps its December 18 date because only the changed passages were rechecked.
+- **Illinois**, **Washington** and **New Jersey** have content as of 2026-12-18. All three are rendered in design draft J (`design-mockups/j-scholarly-swiss/`: `illinois.html`, `washington.html`, `new-jersey.html`). Only the owner sets `published` and `reviewed_by`.
 - **Florida** (sixth state, outside the pilot) is `in-review`, content as of 2026-12-18, and rendered in draft J (`florida.html`). No open questions remain. 2026-27 figures are the enacted ones, from the budget act (ch. 2026-232) and the Legislature's final FEFP calculation (May 26, 2026); fldoe.org blocks automated requests and is not used.
 - **Texas** is `in-review`, content as of 2026-12-18, and rendered in draft J (`texas.html`). Two open questions: the Midland ISD v. Morath docket after September 1, 2026, and the 2026-27 special education weights. Owner rulings are in `research/texas/claims.md`.
 - **California** is `in-review`, content as of 2026-12-18, merged to `main` and rendered in draft J (`california.html`). No open questions remain; the owner opened the leginfo and CDE links by hand. Owner rulings are in `research/california/claims.md`.
