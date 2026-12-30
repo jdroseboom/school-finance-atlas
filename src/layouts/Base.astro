@@ -6,7 +6,7 @@ import '@fontsource/atkinson-hyperlegible/400.css';
 import '@fontsource/atkinson-hyperlegible/400-italic.css';
 import '@fontsource/atkinson-hyperlegible/700.css';
 import '../styles/site.css';
-import { href, REVIEW } from '../lib';
+import { AUTHOR, href, REVIEW } from '../lib';
 interface Props { title?: string; description?: string }
 const { title, description = 'How each state funds its public schools by law: the formula, the statute, the reform history and the court cases.' } = Astro.props;
 const name = REVIEW ? 'School Finance Atlas (review copy)' : 'School Finance Atlas';
@@ -28,12 +28,14 @@ const name = REVIEW ? 'School Finance Atlas (review copy)' : 'School Finance Atl
       <nav aria-label="Site">
         <a href={href('/#states')}>States</a>
         <a href={href('/#how')}>How to read this site</a>
+        <a href={href('about/')}>About</a>
       </nav>
     </header>
     <main id="main" tabindex="-1"><slot /></main>
     <footer class="site-footer">
       <div class="wrap">
         <p class="disclaimer"><strong>For general information. Not legal advice.</strong> Laws and appropriations change; check the primary sources linked on each page.</p>
+        <p>A project of {AUTHOR}. <a href={href('about/')}>About this site</a></p>
         <p class="license">Content license: to be announced. School Finance Atlas covers the law behind school funding; for finance indicators, see the <a href="https://www.schoolfinancedata.org/">School Finance Indicators Database</a>.</p>
       </div>
     </footer>

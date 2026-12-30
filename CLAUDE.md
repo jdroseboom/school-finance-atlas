@@ -199,5 +199,5 @@ Claude may draft and update state files, but only a human can approve them for p
 
 - **Domain:** check schoolfinanceatlas.org and schoolfinanceatlas.com.
 - **Content license:** CC BY 4.0 suggested.
-- **Byline:** personal name, or a practice name.
+- **Byline:** decided 2026-12-30: "John Roseboom", set once as `AUTHOR` in `src/lib.ts`.
 - **Accuracy reviewers:** whether to invite outside reviewers (e.g., Kern Alexander, Paul Bruno) once the pilot is ready.
