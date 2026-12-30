@@ -40,7 +40,7 @@ The homepage's "School funding basics" sections (`src/content/concepts/`, one fi
 
 ## To do
 
-1. Done 2026-12-30: draft J is now the site's own design, with its fonts stored with the site. Still to do: revisit the Percent of Adequacy graphic on the Illinois page. It shows two illustrative districts, and the rule since 2026-12-29 is no invented districts (owner to decide).
+1. Done 2026-12-30: draft J is now the site's own design, with its fonts stored with the site. The Percent of Adequacy graphic on the Illinois page is now the fraction alone; the two illustrative districts are gone (owner).
 2. Add the Illinois EBF District Explorer link when that tool exists.
 3. Kansas: use the task force's own report (due January 11, 2027); check for a special education suit before publication; recheck during the 2027 session.
 4. Texas: check the Midland ISD v. Morath docket; add the 2026-27 special education weights when TEA publishes them.
