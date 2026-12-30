@@ -46,7 +46,7 @@ It lists quotations and figures on the page that are not in the packet's quotes.
 ## 6. Finish
 
 - Ask the owner about open questions one at a time. Set `status: in-review`.
-- After the owner approves the merge: merge, follow `docs/draft-j.md`, and update `STATUS.md`.
+- After the owner approves the merge: merge and update `STATUS.md`. The new state joins the maps and menus on every page by itself.
 - Ask before pushing. A push updates the public review copy.
 - Write the prompt for the next state's session (owner, 2026-12-26). Its first line tells the owner where to start the session: "Start this session in `/Users/johnroseboom/Desktop/Claude/00-inbox/school-finance-atlas`." The project's agents (`source-researcher`, `lay-reader`, `link-checker`) load only when a session starts in that folder.
 
@@ -57,5 +57,5 @@ Shared code is anything in `src/` outside `src/content/`, plus `scripts/check-co
 1. Before the change, with the dev server on port 4321: `node scripts/snapshot-pages.mjs <folder>/before`.
 2. Make new features opt-in, so that existing pages keep their output.
 3. After the change: `node scripts/snapshot-pages.mjs <folder>/after`, then `diff -r <folder>/before <folder>/after`. Only the pages meant to change should differ. The snapshots leave out styles, so read any stylesheet change line by line.
-4. If `src/styles/site.css` changed, copy it to `design-mockups/site.css`. Rebuild draft J and check that only the intended pages changed there too.
+4. Run `npm run build`. It builds the public site (published pages only) and the review copy (`dist/review/`, drafts shown), then checks both.
 5. In a browser, check every pop-up on every page, and tables and charts on a few older pages including France and Michigan, at desktop and phone width.

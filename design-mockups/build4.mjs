@@ -1,4 +1,5 @@
 // Round 4: three UI/UX Pro Max drafts (J Scholarly Swiss, K Exhibition, L Reference Desk).
+// History: draft J became the real site on 2026-12-30 (src/). This script still runs from the saved snapshots in src/*.raw.html.
 // Run: node design-mockups/build4.mjs
 import path from 'node:path';
 import * as X from './src/extract.mjs';
@@ -6,6 +7,7 @@ import * as X from './src/extract.mjs';
 const here = path.dirname(new URL(import.meta.url).pathname);
 const S = X.states;
 const citeFor = (name, slug, date, kind = 'states') => `School Finance Atlas, “${name},” content as of ${date}, jdroseboom.github.io&#47;school-finance-atlas&#47;${kind}&#47;${slug}&#47;.`;
+const citeBox = (text) => `<details class="v-cite"><summary>Cite this page</summary><p class="v-cite__text">${text}</p></details>`;
 const cite = citeFor('Illinois', 'illinois', X.asOf.replace(/<[^>]+>/g, '').replace('Content as of ', ''));
 const WA = X.statePage('wa.raw.html');
 const NJ = X.statePage('nj.raw.html');
@@ -41,7 +43,7 @@ const jArticle = (name, P, rest, kind = 'states', parent = '') => `
     <dl>${P.factList.map((f) => `<div><dt>${f.dt}</dt><dd>${f.dd}</dd></div>`).join('')}</dl>
   </aside>
   <div class="v-art__map">${P.smallMap}</div>
-  <div class="v-cite"><p class="v-cite__h">Cite this page</p><p class="v-cite__text">${citeFor(name, name.toLowerCase().replaceAll(' ', '-'), P.date, kind)}</p></div>
+  ${citeBox(citeFor(name, name.toLowerCase().replaceAll(' ', '-'), P.date, kind))}
 </header>
 ${rest}
 </main>`;
@@ -122,6 +124,7 @@ const V = {
       <details class="v-drop" id="states" name="guides"><summary>State Guides</summary><ul>${S.map((s) => `<li><a href="${s.href}">${s.name}</a></li>`).join('')}</ul></details>
       <details class="v-drop" id="countries" name="guides"><summary>International Guides</summary><ul><li><a href="france.html">France</a></li><li><a href="united-kingdom.html">United Kingdom</a><ul>${NATIONS.map(([slug, name]) => `<li><a href="${slug}.html">${name}</a></li>`).join('')}</ul></li></ul></details>
     </div>
+    ${citeBox('School Finance Atlas, jdroseboom.github.io&#47;school-finance-atlas&#47;, accessed [date].')}
   </div>
 </section>
 ${X.basicsSec('v-grid')}
@@ -155,7 +158,7 @@ document.addEventListener('keydown', (e) => {
     <dl>${X.factList.map((f) => `<div><dt>${f.dt}</dt><dd>${f.dd}</dd></div>`).join('')}</dl>
   </aside>
   <div class="v-art__map">${X.smallMap}</div>
-  <div class="v-cite"><p class="v-cite__h">Cite this page</p><p class="v-cite__text">${cite}</p></div>
+  ${citeBox(cite)}
 </header>
 ${X.ilRest.replace(/<figure class="diagram" aria-labelledby="ebf-eq-cap">[\s\S]*?<\/figure>/, paGraphic)}
 </main>`,

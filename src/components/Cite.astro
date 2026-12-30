@@ -1,0 +1,8 @@
+---
+import { REVIEW } from '../lib';
+interface Props { text: string }
+---
+<details class="v-cite">
+  <summary>Cite this page</summary>
+  <p class="v-cite__text">{REVIEW ? 'This is a review copy. Please do not cite it; the published page will have its own address.' : Astro.props.text}</p>
+</details>

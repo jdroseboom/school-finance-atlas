@@ -11,7 +11,7 @@ Claude Code reads this file at the start of every session in this folder. It is 
 
 1. Open sessions in this folder (`00-inbox/school-finance-atlas`). The agents `source-researcher`, `lay-reader` and `link-checker` load by name only here.
 2. Read `STATUS.md` for page status, decisions by state and the to-do list.
-3. To build or revise a state page, follow `docs/state-workflow.md`. To refresh the design draft, follow `docs/draft-j.md`.
+3. To build or revise a state page, follow `docs/state-workflow.md`.
 
 | Where | What |
 |---|---|
@@ -20,7 +20,8 @@ Claude Code reads this file at the start of every session in this folder. It is 
 | `research/<place>/claims.md` | Owner rulings, progress and the claim table |
 | `research/<place>/source-text/` | Saved source texts for quote checks (this computer only) |
 | `scripts/sources/` | Packet reader, quote checks, text extraction |
-| `design-mockups/` | Design drafts; J leads |
+| `src/content/concepts/` | The homepage's "School funding basics" sections, one file each |
+| `design-mockups/` | Old design drafts (history). Draft J became the site's design on 2026-12-30; do not rebuild it |
 | `notes/` | Old handoffs (this computer only; history, not instructions) |
 
 **Read packets in parts.** A packet can run past 600,000 characters, and one read returns only the beginning. Do not read one whole or assume you have seen all of it:
@@ -125,7 +126,7 @@ Decided 2026-12-17:
 
 - **Diagrams are allowed** in "How the formula works" and elsewhere. The site is a broad public resource, not only for school finance researchers, so use a diagram wherever it helps a non-specialist follow the mechanism.
 
-Decided 2026-12-17 (design pass, direction B "Field guide"):
+Decided 2026-12-17 (design pass; the look was replaced by draft J, "Scholarly Swiss", on 2026-12-30, and these structures stayed):
 
 - **Landing page:** a real clickable US map (us-atlas + d3-geo, rendered at build time) plus an accessible state list. Every state page carries a compact clickable map in its header.
 - **Reform history lives in the timeline.** Each `timeline[]` entry may carry `detail` (Markdown); events with detail open a pop-up. The body "Reform history" section is a short intro only.

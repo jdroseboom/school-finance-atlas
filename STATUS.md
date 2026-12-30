@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All twenty-five pages are `in-review`, merged to `main` and rendered in draft J. None is published.
+All twenty-five pages are `in-review`, and shown in the review copy. None is published.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -36,11 +36,11 @@ All twenty-five pages are `in-review`, merged to `main` and rendered in draft J.
 
 Open questions are in each page's `open_questions`. Owner rulings are in `research/<place>/claims.md`. "Saved source texts" means `research/<place>/source-text/` exists on this computer, so `check-quotes.mjs` can recheck the packet.
 
-The homepage's "School funding basics" sections (`src/content/concepts/`, one file each) are `in-review`, content as of 2026-12-30. They show in draft J and local preview; the live site shows only published ones. To add one, copy a file there and set `order`. The owner read the source for the 1825 Illinois preamble and confirmed the wording, "in a republic" (2026-12-30).
+The homepage's "School funding basics" sections (`src/content/concepts/`, one file each) are `in-review`, content as of 2026-12-30. They show in the review copy and local preview; the public site shows only published ones. To add one, copy a file there and set `order`. The owner read the source for the 1825 Illinois preamble and confirmed the wording, "in a republic" (2026-12-30).
 
 ## To do
 
-1. Decide whether to port draft J into the real Astro templates (fonts stored with the site, not Google Fonts), and revisit the Percent of Adequacy graphic.
+1. Done 2026-12-30: draft J is now the site's own design, with its fonts stored with the site. Still to do: revisit the Percent of Adequacy graphic on the Illinois page. It shows two illustrative districts, and the rule since 2026-12-29 is no invented districts (owner to decide).
 2. Add the Illinois EBF District Explorer link when that tool exists.
 3. Kansas: use the task force's own report (due January 11, 2027); check for a special education suit before publication; recheck during the 2027 session.
 4. Texas: check the Midland ISD v. Morath docket; add the 2026-27 special education weights when TEA publishes them.
@@ -73,7 +73,7 @@ The homepage's "School funding basics" sections (`src/content/concepts/`, one fi
 
 ## Review copy
 
-Draft J is public at https://jdroseboom.github.io/school-finance-atlas/review/ and is out with reviewers. Every push to `main` redeploys it, so a push puts the current draft J in front of them.
+The review copy is public at https://jdroseboom.github.io/school-finance-atlas/review/ and is out with reviewers. It is a second build of the site with drafts shown (`REVIEW=1`), so every push to `main` puts the current pages in front of them. Old addresses such as `review/kansas.html` redirect.
 
 ## Decisions and notes by state
 

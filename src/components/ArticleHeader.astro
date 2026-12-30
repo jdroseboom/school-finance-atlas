@@ -1,0 +1,22 @@
+---
+// Header of a state or country page: title, first sentence, facts column, map and citation.
+// The facts (<div><dt><dd>) go in the "facts" slot and the map in the "map" slot.
+import Cite from './Cite.astro';
+import { address, firstSentence, fmtDate, href } from '../lib';
+interface Props { kind: 'states' | 'countries'; id: string; name: string; asOf: Date; reviewedBy: string; html: string; parent?: { id: string; name: string } }
+const { kind, id, name, asOf, reviewedBy, html, parent } = Astro.props;
+const date = fmtDate(asOf);
+const cite = `School Finance Atlas, “${name},” content as of ${date}, ${address(Astro.site, `${kind}/${id}/`)}.`;
+---
+<header class="v-grid v-art">
+  <p class="v-kicker"><a href={href(`/#${kind}`)}>{kind === 'states' ? 'State' : 'International'} guides</a> / {parent && <><a href={href(`${kind}/${parent.id}/`)}>{parent.name}</a> / </>}{name}</p>
+  <h1>{name}</h1>
+  <p class="v-art__sub" set:html={firstSentence(html)} />
+  <aside class="v-meta" aria-label="About this page">
+    <p class="v-asof">Content as of <time datetime={asOf.toISOString().slice(0, 10)}>{date}</time></p>
+    {reviewedBy && <p>Reviewed by {reviewedBy}</p>}
+    <dl><slot name="facts" /></dl>
+  </aside>
+  <div class="v-art__map"><slot name="map" /></div>
+  <Cite text={cite} />
+</header>
