@@ -753,7 +753,8 @@ Justice Neville specially concurred (stated in the official opinion header: "Jus
 ### 5.5 Other school-funding litigation checked
 
 - Cahokia (5.4) is the only post-EBF suit over school funding levels that this packet found in a court opinion. It was filed in 2017, the year EBF was enacted; the plaintiffs sought funding to meet the learning standards and relied on EBF's June 30, 2027 date, and the Supreme Court disposed of it on the proper-defendant and actual-controversy grounds.
-- Search results mentioned Chicago Urban League et al. v. State of Illinois (Cook County Circuit Court, April 15, 2009 opinion; ISBA summary at https://www.isba.org/node/5064) and a 2017 Chicago Public Schools funding-discrimination suit dismissed by a Cook County judge (Education Week, April 2017). Neither opinion was opened. They are not verified here.
+- Chicago Urban League et al. v. State of Illinois (Cook County Circuit Court, April 15, 2009): opinion and settlement agreement opened 2026-12-18; see rows C7-C9 in `claims.md`.
+- Board of Education of the City of Chicago v. Rauner, No. 2017 CH 2157 (Cook County Circuit Court): the memorandum opinion of April 28, 2017 (https://www.courthousenews.com/wp-content/uploads/2017/04/CPS-Ruling.pdf, a scan) was read in full 2026-12-30. It denied a preliminary injunction, denied the section 2-619 motion to dismiss and granted the section 2-615 motion, because the complaint did not identify "criteria or methods of administration" causing a disparate impact under the Illinois Civil Rights Act (pp. 38-41); leave to amend by May 26, 2017 (p. 44). An amended complaint was filed May 19, 2017 (https://www.courthousenews.com/wp-content/uploads/2017/05/CPS-Amended.pdf). Secondary reports (CBS Chicago, October 5, 2017; K-12 Legal Insights, October 24, 2017) say the board dropped the suit in October 2017 without prejudice. Dismissal order not found; docket not checked for a refiling. Not on the page (owner, 2026-12-30).
 - No other post-2017 appellate or Supreme Court decision on EBF funding levels was found. This does not prove none exists; the Illinois Courts opinion index was not searched case by case.
 
 ---
@@ -899,3 +900,100 @@ URL: https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K18-8.15
 - Accessed: 2026-12-20
 
 **Fact:** Shares, 2023-24: state 35.3 percent, local 54.5 percent, federal 10.2 percent
+
+---
+
+## Added 2026-12-30: open-question pass
+
+### Illinois Department of Revenue, Property Tax Study, fiscal year 2026 (PTAX-1500)
+
+- Type: agency report (primary)
+- URL: https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/documents/localgovernment/ptax-1500.pdf
+- Accessed: 2026-12-30
+- File: `source-text/ptax-1500-fy2026.txt`
+
+**Fact:** p. 147 - what home rule is, and that home rule districts are outside PTELL
+
+> Home rule units of government have broad
+> governing authority, including taxation. Municipalities and county governments that are home rule
+> taxing districts are not subject to PTELL, nor are they subject to other statutory fund rate limits.
+
+**Fact:** p. 147 - the study's county count, which its own map contradicts
+
+> There are currently 38 counties subject to PTELL.
+
+**Caution:** Figure 1 on p. 152 ("Figure 1 displays the counties that are subject to PTELL", dated January 2016) shows Cook, the five collar counties and 33 counties with an approved referendum: 39. The department's stand-alone map (https://tax.illinois.gov/content/dam/soi/en/web/tax/localgovernments/property/documents/ptellcounties.pdf) is the same. The 33 were counted from the map: Boone, Champaign, Christian, Coles, Cumberland, DeKalb, Franklin, Greene, Jackson, Jefferson, Jo Daviess, Kankakee, Kendall, Lee, Livingston, Logan, Macoupin, Marion, Massac, McDonough, Menard, Monroe, Morgan, Randolph, Sangamon, Schuyler, Shelby, Stephenson, Tazewell, Union, Washington, Williamson, Winnebago. This agrees with PIO-74, so the page uses 39.
+
+### Illinois Department of Revenue, PIO-74, Property Tax Relief (page dated January 5, 2026)
+
+- URL: https://tax.illinois.gov/localgovernments/property/taxrelief
+- Accessed: 2026-12-30
+- File: `source-text/pio-74.txt`
+
+> Excluding Cook and the collar counties, 42 counties have voted on referendum to implement PTELL-referenda passed in 33 counties that are subject to PTELL, rejected in 11 counties, and rescinded in 0 counties.
+
+### Illinois Constitution, Article VII, and the number of counties (read in a browser)
+
+- URL: https://www.ilga.gov/commission/lrb/con7.htm (primary) and https://www.illinois.gov/about/fun-facts.html ("Number of counties: 102")
+- Accessed: 2026-12-30
+- Note: no saved text, because ilga.gov blocks automated requests. Passages are given in quotation marks, not as blockquotes, so the quote check does not look for a file.
+
+Section 6(a): "A County which has a chief executive officer elected by the electors of the county and any municipality which has a population of more than 25,000 are home rule units. Other municipalities may elect by referendum to become home rule units. Except as limited by this Section, a home rule unit may exercise any power and perform any function pertaining to its government and affairs including, but not limited to, the power to regulate for the protection of the public health, safety, morals and welfare; to license; to tax; and to incur debt."
+
+Section 8: "Townships, school districts, special districts and units, designated by law as units of local government, which exercise limited governmental powers or powers in respect to limited governmental subjects shall have only powers granted by law."
+
+### Settlement Agreement, Chicago Urban League v. ISBE, in the ISBE board packet of February 22, 2017
+
+- Type: court filing as published by the agency (primary; signature lines blank)
+- URL: https://www.isbe.net/Documents_Board_Meetings/2017-2-22-packet.pdf (PDF pp. 173-177; "Plenary Packet - Page 170-1" to "170-5")
+- Accessed: 2026-12-30
+- File: `source-text/isbe-2017-02-22-packet.txt`
+
+**Fact:** p. 175, para. 3(b) - no proration when the appropriation covers fewer than 95 percent of claims
+
+> 1. In the event of an Insufficient Appropriation in any fiscal year, the
+> Board shall not utilize proration in determining how to distribute GSA.
+
+**Fact:** p. 173, recitals - the disparate impact alleged
+
+> “African-American and Hispanic students who attend schools in Majority-Minority school
+> districts”
+
+**Fact:** p. 175, para. 3(b)(2) - the other methods the Board would consider
+
+> a methodology that distributes GSA based on
+> the needs of each school district and its students.
+
+**Fact:** p. 176, para. 5 - dismissal
+
+> 5. Dismissal with Prejudice. The Court shall enter an Order of Dismissal dismissing
+> Plaintiffs’ Complaint and any and all claims or causes of action against the Board and the State
+> contained therein with prejudice.
+
+**Fact:** p. 176, para. 6 - the ban on proration ends if a new law replaces the funding system
+
+> 6. Term of Agreement. The term of this Agreement shall be effective on the date of
+> execution and shall terminate on January 1, 2027. In the event a Public Act replaces, amends or
+> otherwise modifies in whole or in material part the State’s school funding system, which is
+> currently codified at 105 ILCS 5/2-3.17b and 105 ILCS 5/18-8.05, Paragraph 3(b)(1) shall no
+> longer apply.
+
+**Not found:** the board's minutes for February 22, 2017 (the March 15, 2017 minutes, https://www.isbe.net/Documents_Board_Meetings/2017-03-minutes.pdf, record only that they were approved), a signed copy, and the court's dismissal order. ISBE's own news release (https://www.isbe.net/Lists/News/NewsDisplay.aspx?ID=1142) now opens with its title but no text; Copyline Magazine reprinted it February 23, 2017 (secondary).
+
+### Associated Press, via WCBU, February 22, 2017 (secondary)
+
+- URL: https://www.wcbu.org/state-news/2017-02-22/state-board-of-education-settles-funding-discrimination-suit
+- Accessed: 2026-12-30
+- File: `source-text/wcbu-ap-2017-02-22.txt`
+
+> The Illinois State Board of Education has voted to approve the settlement of a years-long lawsuit that claimed discriminatory school funding. The board's Wednesday vote resolves litigation with the Chicago Urban League
+
+### 105 ILCS 5/18-8.15(d)(4), Adjusted EAV, and (a)(4), tax years
+
+- URL: https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15 (public); text from https://ftp.ilga.gov/ILCS/Ch%200105/Act%200005/010500050K18-8.15.html, the repository ilga.gov offers for automated requests
+- Accessed: 2026-12-30
+- File: `source-text/ilcs-18-8.15.txt`
+
+> An Organizational Unit's Adjusted EAV shall be the average of its EAV over the immediately preceding 3 years or the lesser of its EAV in the immediately preceding year or the average of its EAV over the immediately preceding 3 years if the EAV in the immediately preceding year has declined by 10% or more when comparing the 2 most recent years.
+
+> "Preceding Tax Year" means the property tax levy year immediately preceding the Base Tax Year.
