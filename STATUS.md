@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All twenty-five pages are `in-review`, and shown in the review copy. None is published.
+All twenty-five pages are in the review copy. Published 2026-12-30, reviewed by the owner: California, Florida, New Jersey, New York and Washington. The other twenty are `in-review`.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -36,7 +36,7 @@ All twenty-five pages are `in-review`, and shown in the review copy. None is pub
 
 Open questions are in each page's `open_questions`. Owner rulings are in `research/<place>/claims.md`. "Saved source texts" means `research/<place>/source-text/` exists on this computer, so `check-quotes.mjs` can recheck the packet.
 
-The homepage's "School funding basics" sections (`src/content/concepts/`, one file each) are `in-review`, content as of 2026-12-30. They show in the review copy and local preview; the public site shows only published ones. To add one, copy a file there and set `order`. The owner read the source for the 1825 Illinois preamble and confirmed the wording, "in a republic" (2026-12-30).
+The homepage's "School funding basics" sections (`src/content/concepts/`, one file each) are published, reviewed by the owner 2026-12-30. To add one, copy a file there and set `order`. The owner read the source for the 1825 Illinois preamble and confirmed the wording, "in a republic" (2026-12-30).
 
 ## To do
 

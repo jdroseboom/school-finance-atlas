@@ -1,9 +1,9 @@
 ---
 title: "What the federal government pays for"
 order: 3
-status: in-review
+status: published
 as_of: 2026-12-30
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 ---
 
 Most school money is state and local. In the 2023-24 school year the federal government provided $121,244,060,000, or 11.7 percent of public school revenue. About a third of that was temporary COVID-19 aid ([National Center for Education Statistics (NCES), fiscal year 2024 report](https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf)). Much of it comes with rules. Title I money, for example, must add to state and local money, not replace it ([20 U.S.C. 6321(b)](https://www.law.cornell.edu/uscode/text/20/6321)).

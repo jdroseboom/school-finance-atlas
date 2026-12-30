@@ -1,9 +1,9 @@
 ---
 state: Florida
 abbreviation: FL
-status: in-review
+status: published
 as_of: 2026-12-18
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Weighted per-student formula (the Florida Education Finance Program), less a required local property tax set by the State"
 enacting_statute:
   name: "Florida Education Finance Program (created 1973)"
