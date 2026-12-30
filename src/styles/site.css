@@ -389,61 +389,21 @@ h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; letter-spacing: -
   .v-art h1 { font-size: min(3.6rem, 14vw); } /* "Massachusetts" must fit one line at 320 pixels */
 }
 
-/* ---- Percent of Adequacy graphic: column-sum fraction + bullet chart (UI/UX Pro Max: performance vs target) ---- */
-.v-pa { --lc: #1e3a5f; --bfm: #4d6f99; --cp: #b45309; --band-low: #cfd9e6; --band-mid: #e6ecf3; --band-high: #ffffff; padding: var(--space-m); width: min(58rem, calc(100vw - 2 * var(--space-m))); }
-.v-frac { display: grid; grid-template-columns: auto auto auto 1fr; align-items: center; column-gap: var(--space-s); font-family: var(--font-serif); font-size: var(--step-1); }
+/* Illinois: Percent of Adequacy as a fraction */
+.v-frac { display: grid; grid-template-columns: auto auto 1fr; align-items: center; column-gap: var(--space-s); font-family: var(--font-serif); font-size: var(--step-1); }
 .v-frac__body { display: grid; }
 .v-frac__num { display: grid; gap: .25em; padding: 0 .2em .45em; border-bottom: 2px solid var(--ink); }
 .v-frac__num .row { display: grid; grid-template-columns: 1.1em auto; align-items: baseline; justify-content: start; }
 .v-frac__den { padding: .5em .2em 0 1.3em; }
 .v-frac .op { color: var(--ink-muted); text-align: center; }
-.v-frac .k { padding: 0 .3em .05em; border-bottom: 4px solid; justify-self: start; }
-.k--lc { border-color: var(--lc); }
-.k--bfm { border-color: var(--bfm); border-bottom-style: dashed !important; }
-.k--cp { border-color: var(--cp); border-bottom-style: dotted !important; }
-.k--at { border: 0 !important; outline: 2px solid var(--ink); outline-offset: 3px; }
+.v-frac .k { padding: 0 .3em .05em; justify-self: start; }
+.k--at { outline: 2px solid var(--ink); outline-offset: 3px; }
 .v-frac__eq { font-size: var(--step-2); color: var(--ink-muted); }
 .v-frac__lhs { font-weight: 600; line-height: 1.15; }
-.v-frac__notes { grid-column: 1; display: grid; font: 400 var(--step--1) var(--font-sans); color: var(--ink-muted); margin-top: var(--space-2xs); }
-.v-frac__notes span::before { font-weight: 700; color: var(--ink); }
-.v-frac__notes .n1::before { content: "Top: "; } .v-frac__notes .n2::before { content: "Bottom: "; }
-
-.v-bullets { margin-top: var(--space-m); padding-top: var(--space-s); border-top: 1px solid var(--rule); font-family: var(--font-sans); }
-.v-bul { display: grid; grid-template-columns: 1fr auto; align-items: baseline; row-gap: .3rem; margin-top: var(--space-s); }
-.v-bul__name { font-weight: 700; font-size: var(--step--1); }
-.v-bul__value { font-size: var(--step--1); }
-.v-bul__value strong { font: 600 var(--step-1) var(--font-serif); }
-.v-bul__track { grid-column: 1 / -1; position: relative; display: flex; height: 2.8rem; }
-.v-bul__band--low { background: var(--band-low); } .v-bul__band--mid { background: var(--band-mid); } .v-bul__band--high { background: var(--band-high); box-shadow: inset 0 0 0 1px var(--rule); }
-.v-bul__fill { position: absolute; left: 0; top: 25%; height: 50%; width: 100%; display: flex; }
-.seg { display: block; height: 100%; }
-.seg--lc { background: var(--lc); }
-.seg--bfm { background: repeating-linear-gradient(135deg, var(--bfm) 0 5px, #7d97ba 5px 9px); }
-.seg--cp { background: radial-gradient(circle, #fff 1.4px, transparent 1.6px) 0 0 / 6px 6px, var(--cp); }
-.v-bul__target { position: absolute; top: -5px; bottom: -5px; width: 4px; margin-left: -2px; background: var(--ink); }
-.v-bul__gap { position: absolute; top: 25%; height: 50%; border: 2px dashed var(--cp); border-left: 0; display: grid; place-items: center; }
-.v-bul__gap span { font-size: var(--step--2); font-weight: 700; color: #8a3f06; white-space: nowrap; overflow: hidden; }
-.v-bul__axis { position: relative; height: 1.5em; margin-top: .4rem; font-size: var(--step--2); color: var(--ink-muted); }
-.v-bul__axis span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
-.v-bul__axis span:first-child { transform: none; }
-.v-bul__axis span:last-child { transform: translateX(-20%); font-weight: 700; color: var(--ink); }
-.v-legend { list-style: none; padding: 0; margin-top: var(--space-s); display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: var(--step--1); }
-.v-legend li { display: flex; align-items: center; gap: .4em; margin: 0 !important; }
-.v-bands { margin-top: .4rem; display: flex; flex-wrap: wrap; align-items: center; gap: .4em; font-size: var(--step--1); color: var(--ink-muted); }
-.v-bands .sw:not(:first-child) { margin-left: .8em; }
-.sw { display: inline-block; width: 1.6rem; height: .9rem; flex: none; }
-.sw--target { width: 4px; height: 1.2rem; background: var(--ink); }
-.sw--b1 { background: var(--band-low); } .sw--b2 { background: var(--band-mid); } .sw--b3 { background: var(--band-high); box-shadow: inset 0 0 0 1px var(--rule); }
-.v-pa figcaption { margin-top: var(--space-s); }
 @media (max-width: 40rem) {
-  .v-frac { grid-template-columns: auto auto; font-size: var(--step-0); row-gap: var(--space-2xs); }
+  .v-frac { grid-template-columns: auto 1fr; font-size: var(--step-0); row-gap: var(--space-xs); }
   .v-frac__body { grid-column: 1 / -1; }
-  .v-frac__notes { grid-column: 1 / -1; }
-  .v-bul__axis span:nth-child(2) { display: none; }
-  .v-bul__axis span:last-child { transform: translateX(-70%); }
 }
-.v-legend--bands { margin-top: .4rem; color: var(--ink-muted); }
-@media (max-width: 40rem) { .v-bul__gap span { display: none; } }
 
 /* Review copy only */
 .v-proposal a { color: #fff; font-weight: 700; }
