@@ -71,9 +71,20 @@ The homepage's "School funding basics" sections (`src/content/concepts/`, one fi
 29. Indiana, by hand (owner): the Union School Corporation ruling (October 23, 2026) and the appeal to the Indiana Supreme Court, since the page relies on news reports; the full Hoagland opinion (27 N.E.3d 737), since the page relies on the court's excerpt; the dollar limits for building projects in the Indiana Register; and the November 2026 referendum results. After January 1, 2027, check whether the permission in IC 6-1.1-20.6-9.9 was extended.
 30. Indiana, after the 2027 budget act (article 43, the formula, expires June 30, 2027): recheck the foundation amount, the complexity figure and its count date, the rates for all four grants, the appropriation, the expiry date, the voucher and scholarship account amounts, the $1,400 charter grant and pension funding. When the Department of Education's fiscal year 2027 report and the 2027 county circuit breaker reports are out, rerun `rebuild.py`, `cball.py` and `check_figures.py` in `research/indiana/`. Recheck the 2025 property tax act's schedule and the levy growth rate each year.
 
+## Moving to schoolfinanceatlas.org
+
+The code is ready on the branch `domain`. Do not merge it before step 2: the site breaks at the old address once it is built for the new one.
+
+1. Owner: buy the domain. In GitHub profile settings, Pages, Add a domain, and add its TXT record at the registrar.
+2. Owner: in the repository's Settings, Pages, enter `schoolfinanceatlas.org` as the custom domain.
+3. Right after step 2: merge `domain` and push.
+4. Owner: at the registrar, remove default records for `@` and `www`, then add A records for `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and a CNAME for `www` to `jdroseboom.github.io`.
+5. Owner: turn on Enforce HTTPS when GitHub offers it (up to 24 hours).
+6. Check the home page, `/about/`, `/review/`, `/review/kansas.html` and an old `jdroseboom.github.io/school-finance-atlas/` link.
+
 ## Review copy
 
-The review copy is public at https://jdroseboom.github.io/school-finance-atlas/review/ and is out with reviewers. It is a second build of the site with drafts shown (`REVIEW=1`), so every push to `main` puts the current pages in front of them. Old addresses such as `review/kansas.html` redirect.
+The review copy is public at https://schoolfinanceatlas.org/review/ and is out with reviewers. It is a second build of the site with drafts shown (`REVIEW=1`), so every push to `main` puts the current pages in front of them. Old addresses such as `review/kansas.html` redirect.
 
 ## Decisions and notes by state
 
@@ -115,7 +126,7 @@ The review copy is public at https://jdroseboom.github.io/school-finance-atlas/r
 - **Indiana sites:** iga.in.gov (the state code) refuses scripts; the owner allowed reading it in their Chrome for this page. eddata.doe.in.gov asks for a sign-in. `research/indiana/dl/` and `source-text/` are not in the repository, and the check scripts read their data from there.
 - **United Kingdom** (second country) is five `in-review` pages, content as of 2026-12-23, rendered in draft J: `united-kingdom.html`, `england.html`, `scotland.html`, `wales.html` and `northern-ireland.html`. Decisions (2026-12-23): a UK page with a clickable map, and one page for each nation; 2026-27 figures, in pounds only; case pop-ups for BYL (UK page) and AD v Hackney (England), with three more approved once their judgments are read. Details are in `research/united-kingdom/claims.md`.
 - **United Kingdom sites that block automated requests:** gov.wales, senedd.wales, gov.scot, eani.org.uk, cosla.gov.uk, improvementservice.org.uk, ifs.org.uk and most parliament.uk hosts. The National Archives' case law service and BAILII do not allow them. Do not work around them. `research/united-kingdom/dl/` and `source-text/` are not in the repository.
-- **Dev server:** the site's base path is `/school-finance-atlas/`; a page requested without it returns 404.
+- **Dev server:** the site is at the root, `http://localhost:4321/`.
 
 ### States added outside the pilot
 

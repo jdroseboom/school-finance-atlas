@@ -3,7 +3,7 @@
 Owner: JD Roseboom (GitHub: jdroseboom)
 Brief written: 2026-12-17
 Repository: school-finance-atlas
-Interim address: jdroseboom.github.io/school-finance-atlas (until a domain is bought)
+Address: schoolfinanceatlas.org (GitHub Pages; the old jdroseboom.github.io/school-finance-atlas address redirects there)
 
 Claude Code reads this file at the start of every session in this folder. It is the standing instruction set for the project. Update it when a decision changes.
 
@@ -197,7 +197,7 @@ Claude may draft and update state files, but only a human can approve them for p
 
 ## Open decisions
 
-- **Domain:** check schoolfinanceatlas.org and schoolfinanceatlas.com.
+- **Domain:** decided 2026-12-30: schoolfinanceatlas.org.
 - **Content license:** CC BY 4.0 suggested.
 - **Byline:** decided 2026-12-30: "John Roseboom", set once as `AUTHOR` in `src/lib.ts`.
 - **Accuracy reviewers:** whether to invite outside reviewers (e.g., Kern Alexander, Paul Bruno) once the pilot is ready.

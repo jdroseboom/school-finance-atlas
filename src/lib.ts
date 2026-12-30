@@ -37,7 +37,7 @@ export const href = (path: string) => `${import.meta.env.BASE_URL.replace(/\/$/,
 export const AUTHOR = 'John Roseboom';
 
 /** The site's own address for a page, for citations: no "https://". */
-export const address = (site: URL | undefined, path = '') => `${site?.host}${href(path)}`;
+export const address = (site: URL | undefined, path: string) => `${site?.host}${href(path)}`;
 
 /** First sentence of the "At a glance" paragraph. It ends before a capital letter, so "K.S.A. 72-5131" is not cut. */
 export const firstSentence = (html: string) => {

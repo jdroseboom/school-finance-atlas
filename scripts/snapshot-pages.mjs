@@ -5,7 +5,7 @@ import { mkdirSync, readdirSync, writeFileSync } from 'node:fs';
 
 const out = process.argv[2];
 if (!out) { console.error('Usage: node scripts/snapshot-pages.mjs <folder>'); process.exit(1); }
-const base = 'http://localhost:4321/school-finance-atlas/';
+const base = 'http://localhost:4321/';
 const pages = ['', ...['states', 'countries'].flatMap((c) =>
   readdirSync(`src/content/${c}`).filter((n) => n.endsWith('.md')).map((n) => `${c}/${n.slice(0, -3)}/`))];
 
