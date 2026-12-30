@@ -1,9 +1,9 @@
 ---
 state: New York
 abbreviation: NY
-status: in-review
+status: published
 as_of: 2026-12-20
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Foundation formula (Foundation Aid)"
 enacting_statute:
   name: "Chapter 57 of the Laws of 2007 (Budget and Reform Act of 2007)"

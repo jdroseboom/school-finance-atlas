@@ -1,9 +1,9 @@
 ---
 state: California
 abbreviation: CA
-status: in-review
+status: published
 as_of: 2026-12-18
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Weighted student funding (the Local Control Funding Formula)"
 enacting_statute:
   name: "Assembly Bill 97 (2013-14 Regular Session)"

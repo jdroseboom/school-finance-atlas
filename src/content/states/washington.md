@@ -1,9 +1,9 @@
 ---
 state: Washington
 abbreviation: WA
-status: in-review
+status: published
 as_of: 2026-12-18
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Prototypical school funding model (staffing-based)"
 enacting_statute:
   name: "Engrossed Substitute House Bill 2261 (2009)"

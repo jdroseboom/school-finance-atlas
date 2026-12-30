@@ -1,9 +1,9 @@
 ---
 state: New Jersey
 abbreviation: NJ
-status: in-review
+status: published
 as_of: 2026-12-18
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Weighted student funding: an adequacy budget per district, less a wealth-based local share"
 enacting_statute:
   name: "School Funding Reform Act of 2008 (SFRA)"

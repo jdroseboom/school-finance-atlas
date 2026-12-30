@@ -1,9 +1,9 @@
 ---
 title: "Education as an investment: human capital"
 order: 4
-status: in-review
+status: published
 as_of: 2026-12-30
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 ---
 
 **Human capital** is the knowledge and skill a person builds up, through school, training or experience, that makes their work more productive. The idea is old. In 1776 Adam Smith counted "the acquired and useful abilities of all the inhabitants" as part of a nation's capital, alongside its machines and buildings. Learning has a real cost, he wrote, and the talent it produces is part of a person's fortune and of society's too ([*The Wealth of Nations*, Book II, Chapter 1](https://www.econlib.org/library/Smith/smWN.html?chapter_num=16)).
