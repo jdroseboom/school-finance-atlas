@@ -1,10 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
+import ArticleHeader from '../../components/ArticleHeader.astro';
 import Timeline from '../../components/Timeline.astro';
 import CaseList from '../../components/CaseList.astro';
 import FranceMap from '../../components/FranceMap.astro';
 import UnitedKingdomMap from '../../components/UnitedKingdomMap.astro';
-import { visibleCountries, fmtDate, href } from '../../lib';
+import { visibleCountries, fmtDate, NATIONS } from '../../lib';
 
 export async function getStaticPaths() {
   const countries = await visibleCountries();
@@ -12,10 +13,9 @@ export async function getStaticPaths() {
 }
 const { entry } = Astro.props;
 const d = entry.data;
-const isNation = ['england', 'scotland', 'wales', 'northern-ireland'].includes(entry.id);
+const isNation = NATIONS.includes(entry.id);
 const HeaderMap = ({ france: FranceMap, 'united-kingdom': UnitedKingdomMap } as Record<string, typeof FranceMap | undefined>)[entry.id];
 const stale = Date.now() - d.as_of.getTime() > 365 * 24 * 3600 * 1000;
-const iso = d.as_of.toISOString().slice(0, 10);
 
 // Split the rendered Markdown body into its h2 sections, so the template can place
 // generated pieces (timeline, courthouse) inside "Reform history" and "Key cases".
@@ -32,19 +32,19 @@ const toc = [...sections.filter((s) => s.id).map((s) => ({ slug: s.id, text: s.t
 const isSecondary = (t: string) => /secondary/i.test(t);
 ---
 <Base title={d.country} description={d.description || `How ${d.country} funds its public schools by law.`}>
-  <header class="state-hero">
-    <div class:list={["wrap", { "state-hero__grid": isNation || !!HeaderMap }]}>
-      <div>
-        <p class="crumb"><a href={href('/')}>Home</a>{isNation && <> / <a href={href('countries/united-kingdom/')}>United Kingdom</a></>}</p>
-        <h1>{d.country}</h1>
-        <p class="state-hero__meta">
-          Content as of <time datetime={iso}>{fmtDate(d.as_of)}</time>
-          {d.reviewed_by && <> · Reviewed by {d.reviewed_by}</>}
-        </p>
-      </div>
-      {isNation ? <UnitedKingdomMap current={entry.id} /> : HeaderMap && <HeaderMap />}
-    </div>
-  </header>
+  <ArticleHeader kind="countries" id={entry.id} name={d.country} asOf={d.as_of} reviewedBy={d.reviewed_by} html={html} parent={isNation ? { id: 'united-kingdom', name: 'United Kingdom' } : undefined}>
+    <Fragment slot="facts">
+      {d.formula_type && <div><dt>Funding method</dt><dd>{d.formula_type}</dd></div>}
+      {d.enacting_statute.name && (
+        <div><dt>Main statute</dt><dd>
+          {d.enacting_statute.url ? <a href={d.enacting_statute.url}>{d.enacting_statute.name}</a> : d.enacting_statute.name}
+          {d.enacting_statute.citation && <span class="facts__sub">{d.enacting_statute.citation}</span>}
+        </dd></div>
+      )}
+      {d.current_code_citation && <div><dt>Current code</dt><dd>{d.current_code_citation}</dd></div>}
+    </Fragment>
+    <Fragment slot="map">{isNation ? <UnitedKingdomMap current={entry.id} /> : HeaderMap && <HeaderMap />}</Fragment>
+  </ArticleHeader>
 
   <div class="toc-bar">
     <div class="wrap">
@@ -69,17 +69,6 @@ const isSecondary = (t: string) => /secondary/i.test(t);
           <p><strong>This page may be out of date.</strong> It was last verified more than 12 months ago. Check the primary sources.</p>
         </div>
       )}
-
-      <dl class="facts">
-        {d.formula_type && <div><dt>Funding method</dt><dd>{d.formula_type}</dd></div>}
-        {d.enacting_statute.name && (
-          <div><dt>Main statute</dt><dd>
-            {d.enacting_statute.url ? <a href={d.enacting_statute.url}>{d.enacting_statute.name}</a> : d.enacting_statute.name}
-            {d.enacting_statute.citation && <span class="facts__sub">{d.enacting_statute.citation}</span>}
-          </dd></div>
-        )}
-        {d.current_code_citation && <div><dt>Current code</dt><dd>{d.current_code_citation}</dd></div>}
-      </dl>
 
       <div class="prose">
         {sections.map((s) => (

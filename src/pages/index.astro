@@ -1,44 +1,59 @@
 ---
-import Base from '../layouts/Base.astro';
-import UsMap from '../components/UsMap.astro';
 import { render } from 'astro:content';
-import { visibleStates, visibleConcepts, fmtDate, href } from '../lib';
+import Base from '../layouts/Base.astro';
+import Cite from '../components/Cite.astro';
+import UsMap from '../components/UsMap.astro';
+import { visibleStates, visibleCountries, visibleConcepts, address, fmtDate, href, NATIONS, REVIEW } from '../lib';
 const states = await visibleStates();
 const pages = states.map((s) => ({ id: s.id, abbr: s.data.abbreviation, status: s.data.status }));
+const all = await visibleCountries();
+const nations = all.filter((c) => NATIONS.includes(c.id)).sort((a, b) => NATIONS.indexOf(a.id) - NATIONS.indexOf(b.id));
+const countries = all.filter((c) => !NATIONS.includes(c.id));
 const concepts = await Promise.all((await visibleConcepts()).map(async (c) => ({ ...c, Content: (await render(c)).Content })));
 ---
 <Base>
-  <section class="hero" aria-labelledby="hero-h">
-    <div class="wrap hero__grid">
-      <div class="hero__text">
-        <h1 id="hero-h">The law behind school funding, state by state.</h1>
-        <p class="lede">Plain-language guides to how each state pays for its public schools: the funding formula, the statute that enacts it, the reform history, and the court cases that shaped it.</p>
-      </div>
+  {REVIEW && (
+    <section class="review-note" aria-labelledby="review-h">
+      <h2 id="review-h">Thank you for reviewing</h2>
+      <p>Please pick one or two states and read them as you would any reference page. Select the events and cases to open more detail. Then tell us:</p>
+      <ol><li>Which state did you read?</li><li>Where did you get lost?</li><li>Which terms were unclear?</li><li>Did anything look wrong?</li></ol>
+      <p>Send feedback to the person who shared this link.</p>
+    </section>
+  )}
+  <section class="v-grid v-hero" aria-labelledby="hero-h">
+    <p class="v-kicker">A reference on the law of school funding</p>
+    <h1 id="hero-h">The law behind school funding, state by state.</h1>
+    <p class="v-lede">Plain-language guides to how each state pays for its public schools: the funding formula, the statute that enacts it, the reform history, and the court cases that shaped it.</p>
+    <div class="v-hero__map">
       <UsMap pages={pages} />
+      <div class="v-drops">
+        <details class="v-drop" id="states" name="guides">
+          <summary>State Guides</summary>
+          <ul>
+            {states.map((s) => <li><a href={href(`states/${s.id}/`)}>{s.data.state}</a></li>)}
+            {states.length === 0 && <li class="v-drop__none">No state pages are published yet.</li>}
+          </ul>
+        </details>
+        {countries.length > 0 && (
+          <details class="v-drop" id="countries" name="guides">
+            <summary>International Guides</summary>
+            <ul>
+              {countries.map((c) => (
+                <li>
+                  <a href={href(`countries/${c.id}/`)}>{c.data.country}</a>
+                  {c.id === 'united-kingdom' && nations.length > 0 && <ul>{nations.map((n) => <li><a href={href(`countries/${n.id}/`)}>{n.data.country}</a></li>)}</ul>}
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
+      </div>
+      <Cite text={`School Finance Atlas, ${address(Astro.site, '/')}, accessed [date].`} />
     </div>
   </section>
 
-  <section id="states" class="wrap section" aria-labelledby="states-h">
-    <h2 id="states-h">States</h2>
-    {states.length === 0 ? (
-      <p>No state pages are published yet. The first five are in research and review.</p>
-    ) : (
-      <ul class="state-list">
-        {states.map((s) => (
-          <li>
-            <a href={href(`states/${s.id}/`)}>
-              <span class="state-list__name">{s.data.state}</span>
-              {s.data.formula_type && <span class="state-list__type">{s.data.formula_type}</span>}
-              {s.data.status !== 'published' && <span class="tag">{s.data.status}</span>}
-            </a>
-          </li>
-        ))}
-      </ul>
-    )}
-  </section>
-
   {concepts.length > 0 && (
-    <section id="basics" class="wrap section basics" aria-labelledby="basics-h">
+    <section id="basics" class="v-basics v-grid" aria-labelledby="basics-h">
       <h2 id="basics-h">School funding basics</h2>
       <div class="basics__list">
         {concepts.map(({ id, data, Content }) => (
@@ -52,13 +67,30 @@ const concepts = await Promise.all((await visibleConcepts()).map(async (c) => ({
     </section>
   )}
 
-  <section id="how" class="wrap section" aria-labelledby="how-h">
+  <section id="how" class="v-how v-grid v-how--swiss" aria-labelledby="how-h">
     <h2 id="how-h">How to read this site</h2>
-    <ul class="cards">
+    <ul>
       <li><h3>Read the formula</h3><p>Each state page explains how the funding formula works, step by step, before it cites any figure. Diagrams show the mechanism.</p></li>
       <li><h3>Check the source</h3><p>Every claim links to its source. Primary sources (statutes, bills, court opinions, agency documents) come first; secondary sources are labeled.</p></li>
       <li><h3>Mind the date</h3><p>Each page shows the date its content was last verified, and warns you when that date is more than a year old.</p></li>
       <li><h3>Numbers live elsewhere</h3><p>For adequacy, fairness and effort indicators, each page links to the state's profile in the Albert Shanker Institute's School Finance Indicators Database. The Atlas does not rate or grade states.</p></li>
     </ul>
   </section>
+  <script>
+    // Links to #states or #countries open that menu. Escape, or a click elsewhere, closes it.
+    const drops = [...document.querySelectorAll<HTMLDetailsElement>('.v-drop')];
+    const openFor = (hash: string) => { const d = drops.find((x) => `#${x.id}` === hash); if (d) d.open = true; };
+    openFor(location.hash);
+    addEventListener('hashchange', () => openFor(location.hash));
+    document.addEventListener('click', (e) => {
+      const t = e.target as Element;
+      drops.forEach((d) => { if (!d.contains(t)) d.open = false; });
+      const a = t.closest<HTMLAnchorElement>('a[href*="#"]');
+      if (a) openFor(a.hash);
+    });
+    document.addEventListener('keydown', (e) => {
+      const d = e.key === 'Escape' && drops.find((x) => x.open);
+      if (d) { d.open = false; d.querySelector('summary')?.focus(); }
+    });
+  </script>
 </Base>

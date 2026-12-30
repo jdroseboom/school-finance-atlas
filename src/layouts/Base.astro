@@ -1,8 +1,15 @@
 ---
+import '@fontsource/crimson-pro/400.css';
+import '@fontsource/crimson-pro/400-italic.css';
+import '@fontsource/crimson-pro/600.css';
+import '@fontsource/atkinson-hyperlegible/400.css';
+import '@fontsource/atkinson-hyperlegible/400-italic.css';
+import '@fontsource/atkinson-hyperlegible/700.css';
 import '../styles/site.css';
-import { href } from '../lib';
+import { href, REVIEW } from '../lib';
 interface Props { title?: string; description?: string }
 const { title, description = 'How each state funds its public schools by law: the formula, the statute, the reform history and the court cases.' } = Astro.props;
+const name = REVIEW ? 'School Finance Atlas (review copy)' : 'School Finance Atlas';
 ---
 <!doctype html>
 <html lang="en">
@@ -10,20 +17,18 @@ const { title, description = 'How each state funds its public schools by law: th
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <title>{title ? `${title} · School Finance Atlas` : 'School Finance Atlas'}</title>
+    {REVIEW && <meta name="robots" content="noindex, nofollow" />}
+    <title>{title ? `${title} · ${name}` : name}</title>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap site-header__inner">
-        <a class="brand" href={href('/')}><span class="brand__mark" aria-hidden="true"></span>School Finance Atlas</a>
-        <nav aria-label="Site">
-          <ul>
-            <li><a href={href('/#states')}>States</a></li>
-            <li><a href={href('/#how')}>How to read this site</a></li>
-          </ul>
-        </nav>
-      </div>
+    {REVIEW && <p class="v-proposal"><strong>Review copy.</strong> Not published; content may change. Send feedback to the person who shared this link.</p>}
+    <header class="v-head">
+      <a class="v-brand" href={href('/')} rel="home">School Finance Atlas</a>
+      <nav aria-label="Site">
+        <a href={href('/#states')}>States</a>
+        <a href={href('/#how')}>How to read this site</a>
+      </nav>
     </header>
     <main id="main" tabindex="-1"><slot /></main>
     <footer class="site-footer">

@@ -215,9 +215,40 @@ This is an expected contribution. The formula assumes a district can raise this 
 
 The formula adds three things: the district's Local Capacity; its Base Funding Minimum, which is the EBF money it received the year before (explained in Step 4); and a smaller item, its revenue from the Corporate Personal Property Replacement Tax (CPPRT), measured with Illinois Department of Revenue data ([ISBE, The Basics of Evidence-Based Funding, slide 18](https://www.isbe.net/Documents/EBF-Basics.pdf)). It then divides that sum by the Adequacy Target. The result is the district's Percent of Adequacy ([18-8.15(f)](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K18-8.15)).
 
-<figure class="diagram" aria-labelledby="ebf-eq-cap">
-<p class="eq"><span class="eq__op" aria-hidden="true">(</span><span class="eq__box">Local Capacity</span><span class="eq__op">+</span><span class="eq__box">Base Funding Minimum</span><span class="eq__op">+</span><span class="eq__box">CPPRT revenue</span><span class="eq__op" aria-hidden="true">)</span><span class="eq__op">÷</span><span class="eq__box eq__box--target">Adequacy Target</span><span class="eq__op">=</span><span class="eq__box eq__box--result">Percent of Adequacy</span></p>
-<figcaption id="ebf-eq-cap">What a district already has, divided by what the formula says it needs (18-8.15(f)).</figcaption>
+<figure class="diagram v-pa" aria-labelledby="ebf-eq-cap">
+<p class="visually-hidden">Percent of Adequacy equals Local Capacity plus Base Funding Minimum plus CPPRT revenue, divided by the Adequacy Target.</p>
+<div class="v-frac" aria-hidden="true">
+<span class="v-frac__body">
+<span class="v-frac__num"><span class="row"><span class="op"></span><span class="k k--lc">Local Capacity</span></span><span class="row"><span class="op">+</span><span class="k k--bfm">Base Funding Minimum</span></span><span class="row"><span class="op">+</span><span class="k k--cp">CPPRT revenue</span></span></span>
+<span class="v-frac__den"><span class="k k--at">Adequacy Target</span></span>
+</span>
+<span class="v-frac__eq">=</span><span class="v-frac__lhs">Percent of<br>Adequacy</span>
+<span class="v-frac__notes"><span class="n1">What the district already has</span><span class="n2">What the formula says it needs</span></span>
+</div>
+<div class="v-bullets">
+<p class="visually-hidden">Two illustrative districts. One is at 70 percent of adequacy: what it has fills 70 percent of the bar, short of the Adequacy Target. One is at 100 percent: what it has reaches the target. The background shows the tiers: below 90 percent, Tiers 1 and 2; 90 to 100 percent, Tier 3; at or above 100 percent, Tier 4.</p>
+<div class="v-bul">
+<p class="v-bul__name">A district at 70%</p><p class="v-bul__value"><strong>70%</strong> of adequacy</p>
+<div class="v-bul__track" aria-hidden="true">
+<span class="v-bul__band v-bul__band--low" style="width:75%"></span><span class="v-bul__band v-bul__band--mid" style="width:8.333333333333332%"></span><span class="v-bul__band v-bul__band--high" style="width:16.666666666666664%"></span>
+<span class="v-bul__fill"><span class="seg seg--lc" style="width:38.333333333333336%"></span><span class="seg seg--bfm" style="width:16.666666666666664%"></span><span class="seg seg--cp" style="width:3.3333333333333335%"></span></span>
+<span class="v-bul__target" style="left:83.33333333333334%"></span>
+<span class="v-bul__gap" style="left:58.333333333333336%;width:25%"><span>gap to target</span></span>
+</div>
+</div>
+<div class="v-bul">
+<p class="v-bul__name">A district at 100%</p><p class="v-bul__value"><strong>100%</strong> of adequacy</p>
+<div class="v-bul__track" aria-hidden="true">
+<span class="v-bul__band v-bul__band--low" style="width:75%"></span><span class="v-bul__band v-bul__band--mid" style="width:8.333333333333332%"></span><span class="v-bul__band v-bul__band--high" style="width:16.666666666666664%"></span>
+<span class="v-bul__fill"><span class="seg seg--lc" style="width:51.66666666666667%"></span><span class="seg seg--bfm" style="width:26.666666666666668%"></span><span class="seg seg--cp" style="width:5%"></span></span>
+<span class="v-bul__target" style="left:83.33333333333334%"></span>
+</div>
+</div>
+<div class="v-bul__axis" aria-hidden="true"><span style="left:0">0</span><span style="left:75%">90%</span><span style="left:83.33333333333334%">100% = Adequacy Target</span></div>
+<ul class="v-legend" aria-hidden="true"><li><span class="sw seg--lc"></span>Local Capacity</li><li><span class="sw seg--bfm"></span>Base Funding Minimum</li><li><span class="sw seg--cp"></span>CPPRT revenue</li><li><span class="sw sw--target"></span>Adequacy Target</li></ul>
+<ul class="v-legend v-legend--bands" aria-hidden="true"><li><span class="sw sw--b1"></span>Below 90%: Tiers 1–2</li><li><span class="sw sw--b2"></span>90–100%: Tier 3</li><li><span class="sw sw--b3"></span>100% and up: Tier 4</li></ul>
+</div>
+<figcaption id="ebf-eq-cap">What a district already has, divided by what the formula says it needs (18-8.15(f)). The two districts are illustrations, not real districts, and the split among the three parts is not to scale. Tier lines follow 18-8.15(g)(3); the Tier 1 cutoff moves each year and is not shown.</figcaption>
 </figure>
 
 A district at 100% has the resources the formula says it needs. A district at 70% has about 70 cents for every dollar of its target. ISBE describes a lower Percent of Adequacy as meaning the district "is distant from meeting its Adequacy Target and needs greater state assistance" ([ISBE, The Basics of Evidence-Based Funding, slide 20](https://www.isbe.net/Documents/EBF-Basics.pdf)).
