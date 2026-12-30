@@ -33,6 +33,9 @@ export const fmtDate = (d: Date) =>
 
 export const href = (path: string) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${path.replace(/^\//, '')}`;
 
+/** The name in the byline, the citations and the About page. */
+export const AUTHOR = 'John Roseboom';
+
 /** The site's own address for a page, for citations: no "https://". */
 export const address = (site: URL | undefined, path = '') => `${site?.host}${href(path)}`;
 

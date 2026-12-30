@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { AUTHOR, href } from '../lib';
+---
+<Base title="About" description="What School Finance Atlas is, who makes it, and how its pages are researched and reviewed.">
+  <header class="v-grid v-art">
+    <p class="v-kicker"><a href={href('/')}>Home</a> / About</p>
+    <h1>About</h1>
+    <p class="v-art__sub">School Finance Atlas explains, in plain language, the laws that decide how public schools are paid for.</p>
+  </header>
+  <div class="wrap state-layout">
+    <div class="state prose">
+      <h2 id="what">What this site is</h2>
+      <p>Each state writes its own rules for funding schools. Those rules are spread across statutes, budgets and court opinions that are hard to read. A guide here explains one state's rules: how the formula works, where the money comes from, how the law came about, and what the courts have said. It is written for people new to the subject, such as a teacher or a reporter, with links to the law for anyone who needs it.</p>
+      <p>The site does not rate or grade states. For measures of how much states spend and how fairly, see the Albert Shanker Institute's <a href="https://www.schoolfinancedata.org/">School Finance Indicators Database</a>.</p>
+
+      <h2 id="who">Who makes it</h2>
+      <p>School Finance Atlas is a project of {AUTHOR}, who is a policy analyst and public finance expert writing a dissertation on Illinois's Evidence-Based Funding formula, the law that decides how the state shares money among its school districts.</p>
+
+      <h2 id="how">How pages are made</h2>
+      <p>Each guide starts with the primary sources: statutes, bills, court opinions and state agency documents. Secondary sources, such as research groups and news reports, are labeled. Claude, an artificial intelligence (AI) tool made by Anthropic, helps gather sources, draft the text and check quotations and figures. {AUTHOR} directs the work, and no guide is published until a person has reviewed it.</p>
+      <p>Each guide shows the date its content was last verified. Laws and budgets change, so check the linked sources before relying on a figure.</p>
+
+      <h2 id="corrections">Corrections</h2>
+      <p>If something looks wrong or out of date, please <a href="https://github.com/jdroseboom/school-finance-atlas/issues">report it on GitHub</a>. Include the page and, if you can, a source.</p>
+    </div>
+  </div>
+</Base>
