@@ -127,7 +127,7 @@ timeline:
     source_url: "https://docs.legis.wisconsin.gov/2025/related/acts/15"
   - year: 2026
     event: "The constitution was amended to bar partial vetoes that create or increase a tax or fee."
-    detail: "The new words in article V, section 10 say that the governor may not use a partial veto to \"create or increase or authorize the creation or increase of any tax or fee.\" The amendment was adopted at the November 2026 election ([Wisconsin Constitution](https://docs.legis.wisconsin.gov/constitution/wi)). It does not mention the 2023 veto. The Atlas found no source saying that it changes the $325 yearly increase in school revenue limits."
+    detail: "The new words in article V, section 10 say that the governor may not use a partial veto to \"create or increase or authorize the creation or increase of any tax or fee.\" The amendment was adopted at the November 2026 election ([Wisconsin Constitution](https://docs.legis.wisconsin.gov/constitution/wi); [Wisconsin Elections Commission, November 2026](https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf)). It does not mention the 2023 veto. The Atlas found no source saying that it changes the $325 yearly increase in school revenue limits."
     source_url: "https://docs.legis.wisconsin.gov/constitution/wi"
 sources:
   - title: "Wisconsin Statutes, updated through 2025 Wisconsin Act 247 (statute; primary). Each section cited is linked in the text"
@@ -313,6 +313,9 @@ sources:
   - title: "Albert Shanker Institute and Rutgers University, 2026: Wisconsin school finance profile (secondary)"
     url: "https://www.schoolfinancedata.org/sites/default/files/data/profiles26_wi.pdf"
     accessed: 2026-12-28
+  - title: "Wisconsin Elections Commission, November 30, 2026: canvass statements, 2026 general election (state agency; primary)"
+    url: "https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf"
+    accessed: 2026-12-30
 open_questions:
   - "Referendums behind the amounts on this page: confirm the dates and results of the votes for Butternut ($500,000), Waterford Graded ($3,000,000 a year), Madison and Milwaukee. The Department of Public Instruction's referendum report refused access on 2026-12-28, by script and in the owner's browser."
   - "Referendum counts for 2025 and 2026: the Legislative Fiscal Bureau's paper stops in December 2024."
@@ -320,7 +323,6 @@ open_questions:
   - "Low revenue ceiling after a failed referendum: section 121.905 (1)(b) and the Legislative Fiscal Bureau's paper describe different amounts. Ask the Department of Public Instruction which it applies."
   - "Milwaukee choice reduction: section 121.08 (4)(b) still takes 6.6 percent of the program's cost from the district's aid, and the city pays the same amount back. Ask the Department of Public Instruction whether that is meant to continue."
   - "Wisconsin PTA v. Wisconsin State Assembly, 2026CV000103: obtain the written order on the motion to dismiss and any ruling on whether school districts may sue. The page relies on a news report and a statement by the plaintiffs."
-  - "November 2026 amendment on partial vetoes: confirm the vote from the official canvass."
 ---
 
 ## At a glance

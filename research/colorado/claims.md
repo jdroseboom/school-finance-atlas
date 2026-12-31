@@ -31,6 +31,7 @@ Page: `src/content/states/colorado.md` · Source packet: `research/colorado/sour
   - The statute's own short title, "Public School Finance Act of 2025", matches neither name in common use, so the page says "2024 formula" and "1994 formula".
   - Property tax law affects the formula, the local share and voter-approved taxes, so it is split between Step 4 and "Where the money comes from".
   - Key cases that ordered no funding leave `funding_effect` saying mostly what did not change.
+- 2026-12-30: open questions rechecked (packet Part Z). Vote counts for Proposition NN and Amendment 87 confirmed from the state abstract; the Amendment 87 complaint added (its case number is blank). A posted copy of the 2018 Douglas County order returned 404.
 
 ## Current year (confirmed in the Legislative Council Staff memo of September 3, 2026)
 

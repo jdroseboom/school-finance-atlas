@@ -274,13 +274,19 @@ sources:
   - title: "Albert Shanker Institute and Rutgers University, 2026: Massachusetts school finance profile (secondary)"
     url: "https://www.schoolfinancedata.org/sites/default/files/data/profiles26_ma.pdf"
     accessed: 2026-12-28
+  - title: "WBUR, November 2026: Question 5 result (news; secondary)"
+    url: "https://www.wbur.org/news/2026/11/05/massachusetts-question-5-tax-rebates"
+    accessed: 2026-12-30
+  - title: "Lawyers for Civil Rights, November 2026: the plaintiffs' lawyers on the state's motion in Batchelor (party statement; secondary)"
+    url: "https://lawyersforcivilrights.org/our-impact/education/statement-on-states-motion-to-dismiss-education-lawsuit/"
+    accessed: 2026-12-30
 open_questions:
-  - "Question 5, November 2026: obtain the certified result and effective date from the Secretary of the Commonwealth, whose site did not answer automated requests."
+  - "Question 5, November 2026: voters rejected it, according to WBUR. Confirm the certified vote with the Secretary of the Commonwealth, whose site did not answer automated requests."
   - "Local contribution study: chapter 9 of the Acts of 2025 required it by June 30, 2026. Ask DESE whether it was filed."
   - "Boston: charter school tuition is larger than the city's chapter 70 aid. Ask DESE how the rest is collected."
   - "Fiscal year 2022: find the inflation rates used in the foundation budget. DESE's page for that year was not reachable."
   - "Mussotte v. Peyser: obtain the docket. Sources differ on whether it was in Suffolk Superior Court or the Supreme Judicial Court."
-  - "Batchelor v. Department of Elementary and Secondary Education: obtain the docket number and any ruling."
+  - "Batchelor v. Department of Elementary and Secondary Education: obtain the docket number and any ruling on the state's November 2026 motion to dismiss part of the case."
 ---
 
 ## At a glance
@@ -771,5 +777,5 @@ In 2018 the court turned away a challenge to the limit on charter school spendin
 - **The local contribution study.** The legislature told DESE to study how required contributions are set, including the 82.5 percent limit and Proposition 2½, and to report by June 30, 2026 ([chapter 9 of the Acts of 2025](https://malegislature.gov/Laws/SessionLaws/Acts/2025/Chapter9)). The Atlas did not find the report.
 - **The FY 2028 budget.** The governor's proposal is due within three weeks after the legislature convenes in January 2027 ([General Laws, chapter 29, section 7H](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter29/Section7H)). The yearly minimum increase, the 59 percent target and the cut to target are all set in the budget. FY 2028 is the first year with no step left under the 2019 act.
 - **Falling enrollment.** Students counted in foundation budgets fell by 14,626 for FY 2027, to 890,681 ([DESE, July 2026](https://www.doe.mass.edu/finance/chapter70/fy2027/chapter-2027.html)). Fewer students lower a foundation budget, and base aid keeps a district's aid from falling.
-- **A pending suit.** In *Batchelor v. Department of Elementary and Secondary Education*, filed May 20, 2026 in Suffolk Superior Court, nine students and four community organizations claim that racially segregated districts deny an adequate and equal education ([complaint](https://lawyersforcivilrights.org/wp-content/uploads/2026/05/As-Filed-2026.05.20-MA-Deseg-Complaint-FINAL.pdf); [plaintiffs' lawyers](https://lawyersforcivilrights.org/our-impact/education/landmark-education-lawsuit-against-massachusetts/), a secondary source). It challenges district lines and residency rules, not the formula. Brockton and Boston are among the communities named.
-- **A ballot question on state revenue.** Question 5 in November 2026 asked voters to change the limit on yearly growth in state tax collections, and to count the 4 percent income tax toward it from mid-2027 ([House No. 5006](https://malegislature.gov/Bills/194/H5006.pdf)). The Atlas had no official result when this page was checked.
+- **A pending suit.** In *Batchelor v. Department of Elementary and Secondary Education*, filed May 20, 2026 in Suffolk Superior Court, nine students and four community organizations claim that racially segregated districts deny an adequate and equal education ([complaint](https://lawyersforcivilrights.org/wp-content/uploads/2026/05/As-Filed-2026.05.20-MA-Deseg-Complaint-FINAL.pdf); [plaintiffs' lawyers](https://lawyersforcivilrights.org/our-impact/education/landmark-education-lawsuit-against-massachusetts/), a secondary source). It challenges district lines and residency rules, not the formula. In November 2026 the state asked the court to dismiss part of the case, including the equal protection claims ([plaintiffs' lawyers, November 2026](https://lawyersforcivilrights.org/our-impact/education/statement-on-states-motion-to-dismiss-education-lawsuit/), a secondary source). Brockton and Boston are among the communities named.
+- **A ballot question on state revenue.** Question 5 in November 2026 asked voters to change the limit on yearly growth in state tax collections, and to count the 4 percent income tax toward it from mid-2027 ([House No. 5006](https://malegislature.gov/Bills/194/H5006.pdf)). Voters rejected it, with 52 percent voting no ([WBUR, November 2026](https://www.wbur.org/news/2026/11/05/massachusetts-question-5-tax-rebates), a secondary source).

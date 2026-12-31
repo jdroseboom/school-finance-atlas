@@ -6385,3 +6385,42 @@ Within $1: direct state aid 380 of 387 districts, BASE budget 382, maximum budge
 **Fact:** A charter school district may not levy taxes.
 
 > (b) is not a taxing jurisdiction;
+
+## Part Z. Added 2026-12-30 (open questions)
+
+### Z1. Hertz v. State, No. DA 26-0856, motion to expedite
+
+- Type: court filing by the plaintiffs
+- Date: December 2026
+- URL: https://juddocumentservice.mt.gov/getDocByCTrackId?DocId=596054 (accessed 2026-12-30)
+- File: z-hertz-motion.txt
+
+**Fact:** The plaintiffs appealed on December 1, 2026.
+
+> On December 1, 2026, the District Court granted Appellees’ cross-motion for summary judgment. Appellants filed their notice of appeal the same day.
+
+### Z2. Montana Free Press, settlement approved
+
+- Type: news; secondary
+- Date: December 16, 2026
+- URL: https://montanafreepress.org/2026/12/16/indian-education-for-all-settlement-montana (accessed 2026-12-30)
+- File: z-mtfp-iefa.txt
+
+**Fact:** The court approved the settlement on Tuesday, December 15, 2026.
+
+> A district court judge on Tuesday approved a settlement agreement between a group of Montana students, families and tribes and the state Office of Public Instruction
+
+### Z3. School Funding Interim Commission, final report
+
+- Type: legislative commission
+- Date: September 1, 2026
+- URL: https://docs.legmt.gov/download-ticket?ticketId=ba29b713-d402-4b13-a25f-53a880da1e22 (accessed 2026-12-30)
+- File: z-sfic-final.txt
+
+**Fact:** The adequacy finding.
+
+> funds is not adequate to meet the requirements set forth in Article X, section 1, of the Montana Constitution. According to the adequacy study, the BASE funding gap stands at approximately $433 million (for FY 2026).
+
+**Fact:** The net shortfall.
+
+> leaving a net shortfall of $213 million.

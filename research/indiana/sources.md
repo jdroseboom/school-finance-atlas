@@ -3966,3 +3966,15 @@ Total credits are the tax caps plus the over-65, blind or disabled and supplemen
 - Median district lost 11.7% of its operations levy. 172 lost at least 10 percent, 50 at least 30 percent and 15 at least half. The least was 1.7%; Cannelton lost all of it.
 - Rebuild of FY 2026 basic grants: 372 of 375 within $2; Griffith off by $2.05, Tipton by $2.27, South Bend by $935.21; Indianapolis exact with its 22 innovation network charter schools.
 
+## Part Z. Added 2026-12-30 (open questions)
+
+### Z1. State v. Union School Corp., No. 26S-PL-430, order
+
+- Type: court order
+- Date: December 16, 2026
+- URL: https://www.in.gov/courts/files/order-other-2026-26S-PL-430.pdf (accessed 2026-12-30)
+- File: z-union-order.txt
+
+**Fact:** Argument is set for March 10, 2027.
+
+> Wednesday, March 10, 2027, at 9:00 a.m.

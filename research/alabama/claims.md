@@ -27,6 +27,7 @@ Page: `src/content/states/alabama.md` · Source packet: `research/alabama/source
 - 2026-12-27: draft J committed (2fcf025) and pushed; live copy matches the build, and its 26 pop-up buttons and 30 fold-outs work.
 - 2026-12-27: the shared-code change was made on the `alabama` branch without the separate branch and snapshots that `docs/state-workflow.md` asks for. Checked after the push: the 14 older state pages, France and the United Kingdom page have the same HTML as before, leaving out styles, scripts and the map; pop-ups fit on all 15 state pages at 1280 and 375 pixels.
 - Next: whether folding becomes the rule for other pages.
+- 2026-12-30: open questions rechecked (packet Part Z). S.B. 242 of 2020 confirmed from the enrolled act and added under "Buildings".
 
 ## Court cautions (verified in the opinions)
 

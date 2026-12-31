@@ -6027,3 +6027,31 @@ Timeline only:
 **Fact:** Limits as the court stated them
 
 > 1.25% (0.0125)
+
+## Part Z. Added 2026-12-30 (open questions)
+
+### Z1. Senate Bill 242 of 2020, enrolled
+
+- Type: act (line numbers removed from the saved text)
+- Date: May 2020
+- URL: https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2020RS/PrintFiles/SB242-Enr.pdf (accessed 2026-12-30)
+- File: z-sb242-2020-enr.txt
+
+**Fact:** The act authorized $1,250,000,000 in bonds.
+
+> The Authority is hereby authorized to sell and issue its Bonds in the aggregate principal amount of $1,250,000,000
+
+**Fact:** $912,125,000 was for K-12 schools.
+
+> Nine hundred twelve million one hundred twenty-five thousand dollars ($912,125,000) to be allocated and expended on behalf of the k-12 public schools in this state
+
+### Z2. AASB, laws enacted in the 2020 session
+
+- Type: secondary
+- Date: May 2020
+- URL: https://www.alabamaschoolboards.org/images/newsletters/pdf/advocate-for-schools-enactments-2020.pdf (accessed 2026-12-30)
+- File: z-aasb-enactments-2020.txt
+
+**Fact:** S.B. 242 took effect May 18, 2020. The list gives it as Act 2020-167.
+
+> S.242 (Orr) Effective May 18, 2020
