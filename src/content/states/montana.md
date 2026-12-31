@@ -1,9 +1,9 @@
 ---
 state: Montana
 abbreviation: MT
-status: in-review
+status: published
 as_of: 2026-12-27
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Minimum and maximum budgets built from fixed and per-student amounts, with state aid that equalizes a countywide property tax"
 enacting_statute:
   name: "House Bill 667 (1993), which created the current formula. Major changes: House Bills 156, 252 and 483 (2025)"

@@ -1,9 +1,9 @@
 ---
 state: Hawaii
 abbreviation: HI
-status: in-review
+status: published
 as_of: 2026-12-23
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Weighted student formula, paid to schools"
 enacting_statute:
   name: "Reinventing Education Act of 2004 (Act 51)"

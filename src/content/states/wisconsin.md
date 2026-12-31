@@ -1,9 +1,9 @@
 ---
 state: Wisconsin
 abbreviation: WI
-status: in-review
+status: published
 as_of: 2026-12-28
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Guaranteed tax base formula in three levels, with a limit on each district's combined state aid and property tax"
 enacting_statute:
   name: "Equalization aid: 1995 Wisconsin Act 27"

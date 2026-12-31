@@ -1,9 +1,9 @@
 ---
 country: Wales
 description: "How Wales funds its state-funded schools by law."
-status: in-review
+status: published
 as_of: 2026-12-23
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Council formulas within Welsh regulations"
 enacting_statute:
   name: "School Standards and Framework Act 1998"

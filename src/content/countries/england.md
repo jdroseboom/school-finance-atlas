@@ -1,9 +1,9 @@
 ---
 country: England
 description: "How England funds its state-funded schools by law."
-status: in-review
+status: published
 as_of: 2026-12-23
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "National formula for grants to local authorities; local formulas for schools"
 enacting_statute:
   name: "School Standards and Framework Act 1998"

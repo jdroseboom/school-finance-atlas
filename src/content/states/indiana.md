@@ -1,9 +1,9 @@
 ---
 state: Indiana
 abbreviation: IN
-status: in-review
+status: published
 as_of: 2026-12-29
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "An amount for each student, paid by the state. Property tax pays for buses, buildings and debt"
 enacting_statute:
   name: "House Enrolled Act 1001 of 2025 (state budget act)"

@@ -1,9 +1,9 @@
 ---
 state: North Carolina
 abbreviation: NC
-status: in-review
+status: published
 as_of: 2026-12-23
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Separate allotments (resource allocation), not a single formula"
 enacting_statute:
   name: "School Budget and Fiscal Control Act and annual appropriations acts"

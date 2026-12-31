@@ -1,9 +1,9 @@
 ---
 state: Kansas
 abbreviation: KS
-status: in-review
+status: published
 as_of: 2026-12-20
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Foundation formula with enrollment weightings"
 enacting_statute:
   name: "Kansas School Equity and Enhancement Act (2017 Senate Bill 19)"

@@ -3818,3 +3818,16 @@ Pinpoint: Overview
 **Fact:** Community and STEM set-aside changes; the bill would set 0.025 from fiscal year 2027.
 > (C) For fiscal year 2027 and each fiscal year thereafter, the department shall withhold from the aggregate amount paid for a fiscal year to each community school established under Chapter 3314. of the Revised Code and STEM school established under Chapter 3326. of the Revised Code an amount equal to the aggregate amount of special education funding paid to the school under division (A)(1)(b) of section 3317.026 of the Revised Code for fiscal year 2027, or division (D)(1)(b)(ii) of section 3317.022 of the Revised Code for fiscal year 2028 and each fiscal year thereafter, times 0.025, subject to any funding limitations enacted by the general assembly to the computation.
 Pinpoint: R.C. 3317.0215(C)
+
+## Added 2026-12-30 (recheck before publication)
+
+### Statehouse News Bureau, veto of S.B. 113 (secondary)
+
+- URL: https://www.statenews.org/government-politics/2026-12-29/dewine-vetoes-bill-banning-dei-in-k-12-public-schools-in-ohio
+- Accessed: 2026-12-30
+- The governor's news release and the Ohio Senate's copy of the veto message could not be opened (404 and 403). Check by hand.
+- File: z-statenews-sb113.txt
+
+**Fact:** The governor vetoed S.B. 113; the article is dated December 29, 2026.
+
+> Gov. Mike DeWine has vetoed a controversial education bill
