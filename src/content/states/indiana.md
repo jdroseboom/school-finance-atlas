@@ -213,12 +213,15 @@ sources:
   - title: "School Finance Indicators Database, Indiana profile, 2022-23 data (secondary)"
     url: "https://www.schoolfinancedata.org/sites/default/files/data/profiles26_in.pdf"
     accessed: 2026-12-29
+  - title: "State v. Union School Corp., No. 26S-PL-430, order setting oral argument, December 16, 2026 (court order; primary)"
+    url: "https://www.in.gov/courts/files/order-other-2026-26S-PL-430.pdf"
+    accessed: 2026-12-30
 open_questions:
   - "The state publishes no list of each district's complexity index. The Atlas solved it from the fiscal year 2026 grants."
   - "November 2026 referendum results were not on the state's lists when checked."
   - "The dollar limits that decide which building projects can go to a vote in 2026 and 2027 are in the Indiana Register, which was not opened."
   - "Hoagland rests on the court's published excerpt, not the full opinion."
-  - "The Union School Corporation ruling and appeal rest on news reports. The order was not opened."
+  - "The Union School Corporation trial court ruling rests on news reports. That order was not opened. The Supreme Court's December 16, 2026 order confirms the appeal."
   - "Lake Central (1987) rests on one secondary source. No ruling or settlement was found."
 ---
 
@@ -504,4 +507,4 @@ The Indiana Supreme Court has ruled on a direct challenge to the funding system 
 - **The next budget.** The formula expires on June 30, 2027. The governor's budget is due to be presented on January 11, 2027, and the legislature is to consider it from January to May ([State Budget Agency, May 2026](https://www.in.gov/sba/files/Operating-Budget-Instructions-FY28-29-1.pdf)).
 - **Vouchers without an income limit.** 2026-27 is the first school year open to every family. Vouchers and public schools are paid from the same amount in the state budget.
 - **A rule that ends on January 1, 2027.** The loss from tax caps normally falls on operations alone. Some districts with large losses have been allowed to put part of it on their debt fund. That permission is set to expire ([IC 6-1.1-20.6-9.9](https://iga.in.gov/laws/2026/ic/titles/6#6-1.1-20.6-9.9)).
-- **The Union School Corporation case.** The 2025 property tax act orders this small district to close in 2027. A judge struck down that part on October 23, 2026, and the state has appealed to the Indiana Supreme Court ([WFYI public radio, October 2026](https://www.wfyi.org/education/2026-10-23/judge-declares-part-of-indiana-law-closing-union-schools-unconstitutional) and [WFYI report on station WBAA, November 2026](https://www.wbaa.org/education/2026-11-24/union-schools-won-a-legal-fight-to-stay-open-indiana-is-appealing-the-decision), secondary sources). The case is about closing the district, not about the funding formula.
+- **The Union School Corporation case.** The 2025 property tax act orders this small district to close in 2027. A judge struck down that part on October 23, 2026, and the state has appealed to the Indiana Supreme Court ([WFYI public radio, October 2026](https://www.wfyi.org/education/2026-10-23/judge-declares-part-of-indiana-law-closing-union-schools-unconstitutional) and [WFYI report on station WBAA, November 2026](https://www.wbaa.org/education/2026-11-24/union-schools-won-a-legal-fight-to-stay-open-indiana-is-appealing-the-decision), secondary sources). The court will hear argument on March 10, 2027 ([order, No. 26S-PL-430, December 2026](https://www.in.gov/courts/files/order-other-2026-26S-PL-430.pdf)). The case is about closing the district, not about the funding formula.

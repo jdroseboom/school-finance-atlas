@@ -179,7 +179,7 @@ timeline:
     source_url: "https://leg.colorado.gov/bills/SB26-023"
   - year: 2026
     event: "Voters approved Proposition NN and Amendment 87, which raise state money for schools and other services."
-    detail: "Proposition NN lets the state keep and spend revenue above the limit in the Taxpayer's Bill of Rights. Part of it must go to schools each year. Amendment 87 replaces the flat state income tax with graduated rates from tax year 2027, for schools, health care and early childhood ([Legislative Council Staff, December 2026](https://content.leg.colorado.gov/sites/default/files/2026-12/dec2026-forecast-for-web-accessible.pdf))."
+    detail: "Proposition NN passed by 1,514,453 votes to 1,139,300, and Amendment 87 by 1,372,882 to 1,281,592 ([Secretary of State, November 2026](https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf)).\n\nProposition NN lets the state keep and spend revenue above the limit in the Taxpayer's Bill of Rights. Part of it must go to schools each year. Amendment 87 replaces the flat state income tax with graduated rates from tax year 2027, for schools, health care and early childhood ([Legislative Council Staff, December 2026](https://content.leg.colorado.gov/sites/default/files/2026-12/dec2026-forecast-for-web-accessible.pdf))."
     source_url: "https://content.leg.colorado.gov/sites/default/files/2026-12/dec2026-forecast-for-web-accessible.pdf"
 sources:
   - title: "Colorado Revised Statutes 2026 (statute; primary). Each section cited is linked to its title in the text"
@@ -350,15 +350,20 @@ sources:
   - title: "Chalkbeat, November 2026: lawsuit over Amendment 87 (secondary)"
     url: "https://www.chalkbeat.org/colorado/2026/11/20/advance-colorado-files-lawsuit-to-overturn-amendment-87-education-ballot-measure/"
     accessed: 2026-12-27
+  - title: "Colorado Secretary of State, November 2026: statewide abstract of votes cast, 2026 general election (state agency; primary)"
+    url: "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf"
+    accessed: 2026-12-30
+  - title: "Kirkmeyer v. Humphreys, November 2026: complaint against Amendment 87 (court filing by the plaintiffs; primary)"
+    url: "https://www.advancecolorado.org/wp-content/uploads/2026/11/complaint-11.18.2026_amended.pdf"
+    accessed: 2026-12-30
 open_questions:
   - "Cost of living factor in the 1994 formula: section 22-54-104 (5)(c)(II.7) gives the 2024 formula's method for 2025-26 and 2026-27. Budget staff and the bill summary say the 2025-26 factors are used again. Ask Legislative Council Staff which method the state applies."
   - "Pause in the phase-in: the statute refers to a December forecast. The December 2026 forecast projects a local share below the threshold for 2027-28 but defers to December 2027. Ask the Joint Budget Committee staff whether the committee must act on the 2026 forecast."
   - "District property tax rates: the simulator lists rates for Aspen and Platte Valley (Weld) that raise more than total program. Ask Legislative Council Staff whether they include the levy that replaces state categorical money."
   - "Center: the simulator's 1994 formula parts add to $122,084 more than its 1994 total. The page uses only the total. Ask Legislative Council Staff about the difference."
   - "Steamboat Springs: confirm that voters have not approved keeping revenue above the TABOR limit since the 2026 handbook."
-  - "Proposition NN and Amendment 87: confirm the vote counts from the official canvass."
   - "Douglas County voucher case: obtain the Colorado Supreme Court's January 2018 dismissal order, No. 13SC233. The page relies on Chalkbeat."
-  - "Amendment 87 lawsuit: obtain the Denver District Court case number and status. The page relies on Chalkbeat."
+  - "Amendment 87 lawsuit: the posted complaint has a blank case number. Obtain the Denver District Court case number and status."
   - "Pending lawsuits: court dockets were not searched."
 ---
 ## At a glance
@@ -979,5 +984,5 @@ The 2013 court did not find that schools had enough money. It held that the syst
 - **The FY 2027 adjustment.** Student counts and local tax revenue came in below estimates. Legislative Council Staff expects state aid to be about $14 million lower than first appropriated. The change needs a bill in the 2027 session ([Legislative Council Staff, December 2026](https://content.leg.colorado.gov/sites/default/files/2026-12/dec2026-forecast-for-web-accessible.pdf)).
 - **FY 2028 changes.** The phase-in moves to 45 percent and the guarantee changes. A district losing students will be counted at no less than 97 percent of the year before, in place of the two- and three-year averages. New cost of living factors also apply, from a 2025 study. Under the 2024 formula Pueblo City's and Platte Valley's factors fall and Center's rises ([Legislative Council Staff, February 2026](https://content.leg.colorado.gov/sites/default/files/2026-03/2026-cost-of-living-study-memo-with-appendix-accessible.pdf)).
 - **A possible stop in the phase-in.** The December 2027 forecast will show whether the local share fell far enough. Joint Budget Committee staff wrote in February 2026, before voters approved Proposition NN and Amendment 87, that the change to the new formula would not be sustainable "unless the outlook for the rest of the budget improves significantly" ([Joint Budget Committee staff, February 2026](https://content.leg.colorado.gov/sites/default/files/fy2026-27_Sustainability%20Plan_0.pdf)).
-- **Proposition NN and Amendment 87.** The legislature has yet to appropriate most of the new money. A lawsuit against Amendment 87 was filed in Denver District Court on behalf of two state senators ([Chalkbeat, November 2026](https://www.chalkbeat.org/colorado/2026/11/20/advance-colorado-files-lawsuit-to-overturn-amendment-87-education-ballot-measure/), a secondary source).
+- **Proposition NN and Amendment 87.** The legislature has yet to appropriate most of the new money. Two state senators have sued in Denver District Court to overturn Amendment 87. They argue that it joined a constitutional amendment and tax increases in one ballot question, and that the notice sent to voters was inaccurate ([complaint, November 2026](https://www.advancecolorado.org/wp-content/uploads/2026/11/complaint-11.18.2026_amended.pdf); [Chalkbeat, November 2026](https://www.chalkbeat.org/colorado/2026/11/20/advance-colorado-files-lawsuit-to-overturn-amendment-87-education-ballot-measure/), a secondary source).
 - **Property values.** Assessed value fell in 2026 and is forecast to fall again in 2027 and to stay below its 2025 peak through 2029 ([Legislative Council Staff, December 2026](https://content.leg.colorado.gov/sites/default/files/2026-12/dec2026-forecast-for-web-accessible.pdf)). The state share covers what local taxes do not.

@@ -129,15 +129,15 @@ timeline:
     source_url: "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=156"
   - year: "2026 (August)"
     event: "The School Funding Interim Commission voted that the minimum school budget is not adequate and sent bills to the 2027 Legislature."
-    detail: "The commission began work in June 2025. On August 13, 2026 it voted 12-8 for a finding that funding at the minimum budget level \"is not adequate to meet the requirements set forth in Article X, Section 1, of the Montana Constitution\" ([draft finding, August 2026](https://docs.legmt.gov/download-ticket?ticketId=f86a85bb-5f12-48c7-a7e6-74687b417e81); [minutes, August 13, 2026](https://docs.legmt.gov/download-ticket?ticketId=f6bc46ee-d725-4a28-b820-cff18dc40f3a)). It accepted its report as a whole by 13-7. Motions on increasing the American Indian achievement gap payment and on coordinating education agencies failed, 11-9.\n\nThis is a commission's finding and not a court ruling. The only copy of the report the Atlas found is the draft reviewed that day ([review copy](https://docs.legmt.gov/download-ticket?ticketId=9c637333-66d1-4801-8945-48a7a99675d7))."
+    detail: "The commission began work in June 2025. On August 13, 2026 it voted 12-8 for a finding that funding at the minimum budget level \"is not adequate to meet the requirements set forth in Article X, Section 1, of the Montana Constitution\" ([draft finding, August 2026](https://docs.legmt.gov/download-ticket?ticketId=f86a85bb-5f12-48c7-a7e6-74687b417e81); [minutes, August 13, 2026](https://docs.legmt.gov/download-ticket?ticketId=f6bc46ee-d725-4a28-b820-cff18dc40f3a)). It accepted its report as a whole by 13-7. Motions on increasing the American Indian achievement gap payment and on coordinating education agencies failed, 11-9.\n\nThis is a commission's finding and not a court ruling. The final report is dated September 1, 2026 ([final report](https://docs.legmt.gov/download-ticket?ticketId=ba29b713-d402-4b13-a25f-53a880da1e22))."
     source_url: "https://docs.legmt.gov/download-ticket?ticketId=f6bc46ee-d725-4a28-b820-cff18dc40f3a"
   - year: "2026 (August 24)"
-    event: "A court gave preliminary approval to a settlement over how the state oversees Indian education for all."
-    detail: "Parents, tribes and others sued the state in July 2021 over **Indian education for all**, the state's duty to teach the history and culture of American Indians. In 2023 the court allowed the case to go forward on behalf of all present and future Montana public school students. Under the proposed settlement the Office of Public Instruction (OPI) would follow up with low-scoring schools, review the Indian education spending of at least seven schools a year for 10 years, and could reduce funding ([joint motion](https://assets.aclu.org/live/uploads/2026/08/2026-08-24-Motion-for-Preliminary-Approval-of-Class-Action-Settlement.pdf)).\n\nA Cascade County district court gave preliminary approval on August 24, 2026 and set a final hearing for December 14, 2026 ([order, No. DDV-21-0398](https://assets.aclu.org/live/uploads/2026/08/Order-Order-1.pdf)). The Atlas found no record of the result."
+    event: "A court gave preliminary approval to a settlement over how the state oversees Indian education for all. Final approval followed in December."
+    detail: "Parents, tribes and others sued the state in July 2021 over **Indian education for all**, the state's duty to teach the history and culture of American Indians. In 2023 the court allowed the case to go forward on behalf of all present and future Montana public school students. Under the settlement the Office of Public Instruction (OPI) is to follow up with low-scoring schools and review the Indian education spending of at least seven schools a year for 10 years, and it may reduce funding ([joint motion](https://assets.aclu.org/live/uploads/2026/08/2026-08-24-Motion-for-Preliminary-Approval-of-Class-Action-Settlement.pdf)).\n\nA Cascade County district court gave preliminary approval on August 24, 2026 and set a final hearing for December 14, 2026 ([order, No. DDV-21-0398](https://assets.aclu.org/live/uploads/2026/08/Order-Order-1.pdf)). The court approved the settlement on December 15, 2026 ([Montana Free Press, December 2026](https://montanafreepress.org/2026/12/16/indian-education-for-all-settlement-montana), a secondary source)."
     source_url: "https://assets.aclu.org/live/uploads/2026/08/Order-Order-1.pdf"
   - year: "2026 (December)"
     event: "A Gallatin County judge upheld Senate Bill 542, one of the 2025 property tax acts."
-    detail: "Two state senators and a former senator argued that the legislature had passed Senate Bill 542 in a way the constitution does not allow ([Department of Revenue, February 2026](https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/February_23_24_2026/DOR-Litigation-Memo.pdf)). A judge upheld the act on December 1, 2026. The plaintiffs said they would appeal, and a second suit is pending that argues the act violates equal protection, the guarantee of equal treatment under the law ([Flathead Beacon, December 2, 2026](https://flatheadbeacon.com/2026/12/02/judge-upholds-2025-property-tax-law-lawmaker-plaintiffs-to-appeal/), a secondary source). The Atlas did not obtain the court's order."
+    detail: "Two state senators and a former senator argued that the legislature had passed Senate Bill 542 in a way the constitution does not allow ([Department of Revenue, February 2026](https://archive.legmt.gov/content/Committees/Interim/2025-2026/RIC/Meetings/February_23_24_2026/DOR-Litigation-Memo.pdf)). A judge upheld the act on December 1, 2026. The plaintiffs appealed to the Montana Supreme Court the same day ([motion, No. DA 26-0856, December 2026](https://juddocumentservice.mt.gov/getDocByCTrackId?DocId=596054)). A second suit is pending that argues the act violates equal protection, the guarantee of equal treatment under the law ([Flathead Beacon, December 2, 2026](https://flatheadbeacon.com/2026/12/02/judge-upholds-2025-property-tax-law-lawmaker-plaintiffs-to-appeal/), a secondary source). The Atlas did not obtain the court's order."
     source_url: "https://flatheadbeacon.com/2026/12/02/judge-upholds-2025-property-tax-law-lawmaker-plaintiffs-to-appeal/"
 sources:
   - title: "Montana Code Annotated 2025, Title 20, chapter 9, part 3, and other sections linked on this page (statute; primary)"
@@ -248,9 +248,9 @@ sources:
   - title: "School Funding Interim Commission, K-12 School Funding: A 10-Year Review, 2016 (legislative commission; primary)"
     url: "https://archive.legmt.gov/content/Committees/Interim/2015-2016/School-Funding/Meetings/Aug-2016/SFC-FINAL-REPORT.pdf"
     accessed: 2026-12-27
-  - title: "School Funding Interim Commission, final report, review draft of August 13, 2026 (legislative commission; primary)"
-    url: "https://docs.legmt.gov/download-ticket?ticketId=9c637333-66d1-4801-8945-48a7a99675d7"
-    accessed: 2026-12-27
+  - title: "School Funding Interim Commission, final report, September 1, 2026 (legislative commission; primary)"
+    url: "https://docs.legmt.gov/download-ticket?ticketId=ba29b713-d402-4b13-a25f-53a880da1e22"
+    accessed: 2026-12-30
   - title: "School Funding Interim Commission, draft finding on adequacy, August 2026 (legislative commission; primary)"
     url: "https://docs.legmt.gov/download-ticket?ticketId=f86a85bb-5f12-48c7-a7e6-74687b417e81"
     accessed: 2026-12-27
@@ -323,15 +323,19 @@ sources:
   - title: "School Finance Indicators Database, Montana profile, 2022-23 data (secondary)"
     url: "https://schoolfinancedata.org/sites/default/files/data/profiles26_mt.pdf"
     accessed: 2026-12-27
+  - title: "Hertz v. State, No. DA 26-0856, motion to expedite, December 2026 (court filing by the plaintiffs; primary)"
+    url: "https://juddocumentservice.mt.gov/getDocByCTrackId?DocId=596054"
+    accessed: 2026-12-30
+  - title: "Montana Free Press, December 2026: court approves the Indian education settlement (news; secondary)"
+    url: "https://montanafreepress.org/2026/12/16/indian-education-for-all-settlement-montana"
+    accessed: 2026-12-30
 open_questions:
-  - "Indian education settlement (Yellow Kidney, No. DDV-21-0398): no record found of the final hearing set for December 14, 2026. Check the Cascade County docket by hand."
   - "Education savings accounts appeal (No. DA 26-0179): briefed, no decision found as of December 27, 2026. Check the Montana Supreme Court docket."
   - "Community choice schools (Felchle): the plaintiffs' lawyers report no ruling on summary judgment. Check the Lewis and Clark County docket."
-  - "Senate Bill 542: the December 1, 2026 ruling is known only from a news report. Obtain the Gallatin County order and check for an appeal."
+  - "Senate Bill 542: the Gallatin County order of December 1, 2026 (DV-16-2026-134) was not opened. The appeal is No. DA 26-0856. Watch for a decision during the 2027 session."
   - "Guaranteed tax base multiplier of 2.99 for fiscal year 2027: no source found shows how much comes from House Bill 156, section 25, and how much from the yearly adjustment for reappraisal."
   - "MCA 20-9-336(3)(c)(ii)(A) caps two percentages at 45.3 and 90 percent and refers to 20-9-306(3)(a), which states 80 percent for both entitlements. The page describes the step without the caps. Ask the Office of Public Instruction how it reads the section."
   - "December 2026 forecast of revenue from the 95 mills under MCA 20-9-336(3): not found on the Office of Public Instruction's pages. It affects fiscal year 2028."
-  - "School Funding Interim Commission: only the review draft of August 13, 2026 is posted. Replace it with the adopted report when it appears."
   - "House Bill 667 (1993) is matched to chapter 633, Laws of 1993, from the history note of MCA 20-9-306 and the Office of Public Instruction's history. No source found states the two together."
   - "Eight operating districts show no Indian education for all payment in fiscal year 2027, including Grant Elementary. The state's file gives no reason."
   - "MCA 20-10-144 and 20-10-145 word the state's share of transportation reimbursement differently. The page uses the split in 20-10-144."
@@ -905,7 +909,7 @@ The Legislature meets in regular session from January 4, 2027. The bills below h
 
 - **Inflation adjustments for FY 2028 and FY 2029.** The formula's amounts stay at the FY 2027 level until a new act changes them. H.B. 15 would set the next amounts. The governor's budget includes increases of 2.93 percent and 2.99 percent ([Governor's budget, section E](https://gov.mt.gov/_docs/budget_budget2029/SectionE.pdf)). H.B. 79, from the School Funding Interim Commission, would change how inflation is calculated.
 - **The commission's other bills.** They would create a program for extraordinary special education costs (H.B. 31), raise the special education total (S.B. 27), revise the at-risk payment (S.B. 67), add funding for students learning English (H.B. 30), fund grade 6 at the high school rate (H.B. 161), raise the minimum Indian education for all payment (S.B. 48), support instructional materials (H.B. 78), revise facilities laws (H.B. 138), and change how often the commission meets (H.B. 29).
-- **The adequacy finding.** The commission found that BASE-level funding "is not adequate" under the constitution. It put the "BASE funding gap" at about $433 million for FY 2026 and, after counting other revenue, a "net shortfall of $213 million" ([draft finding, August 2026](https://docs.legmt.gov/download-ticket?ticketId=f86a85bb-5f12-48c7-a7e6-74687b417e81)). Those are the commission's words and estimates, from a finding that carried 12-8 ([minutes, August 13, 2026](https://docs.legmt.gov/download-ticket?ticketId=f6bc46ee-d725-4a28-b820-cff18dc40f3a)). They do not bind the legislature.
+- **The adequacy finding.** The commission found that BASE-level funding "is not adequate" under the constitution. It put the "BASE funding gap" at about $433 million for FY 2026 and, after counting other revenue, a "net shortfall of $213 million" ([final report, September 2026](https://docs.legmt.gov/download-ticket?ticketId=ba29b713-d402-4b13-a25f-53a880da1e22)). Those are the commission's words and estimates, from a finding that carried 12-8 ([minutes, August 13, 2026](https://docs.legmt.gov/download-ticket?ticketId=f6bc46ee-d725-4a28-b820-cff18dc40f3a)). They do not bind the legislature.
 
 <details class="more">
 <summary>Other bills, budget requests, the future ready payment and pending cases</summary>
@@ -914,6 +918,6 @@ The Legislature meets in regular session from January 4, 2027. The bills below h
 - **Growth from the 95 mills.** The governor's budget assumes that the new rules on growth will add $54.4 million in FY 2028 and $67.6 million in FY 2029 to state equalization aid ([Governor's budget, section E](https://gov.mt.gov/_docs/budget_budget2029/SectionE.pdf)).
 - **This year's budget.** The governor's budget office lists a request for $21.25 million more for BASE aid in FY 2027, citing changes in taxable values and other local revenue ([Office of Budget and Program Planning](https://gov.mt.gov/_docs/budget_budget2029/OBPPREF.pdf)).
 - **Future ready payment.** The first payments are due in FY 2028.
-- **Pending court cases.** The appeal on education savings accounts, the community choice schools case, the challenges to S.B. 542, and the final hearing on the Indian education settlement, which was set for December 14, 2026.
+- **Pending court cases.** The appeal on education savings accounts, the community choice schools case, and the challenges to S.B. 542, one of them now before the Montana Supreme Court.
 
 </details>

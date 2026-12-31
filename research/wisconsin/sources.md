@@ -4058,3 +4058,15 @@ Workbook rows are written out as sentences by `dl/make_d.py`; the numbers are DP
 
 > Total | 22260.100000000006 | 6237 | 28497.099999999991 | 542116.1 | 338256909.59999996 | 22260.100000000006 | 6406 | 28666.099999999991
 
+## Part Z. Added 2026-12-30 (open questions)
+
+### Z1. Wisconsin Elections Commission, canvass statements
+
+- Type: state agency; a scan, read by OCR; no vote totals in the file
+- Date: November 30, 2026
+- URL: https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf (accessed 2026-12-30)
+- File: z-wec-canvass.txt
+
+**Fact:** The amendment was approved.
+
+> "Partial veto" was approved by a majority of the electors voting thereon.

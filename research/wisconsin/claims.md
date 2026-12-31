@@ -25,6 +25,7 @@ Page: `src/content/states/wisconsin.md` (in-review) · Source packet: `research/
 
 - 2026-12-28: link-checker: 86 of 86 requested links answered 200; the five Harvard Caselaw Access Project links were not requested (standing rule). Its one flag, a wrong title in the metadata of LFB Paper 30's file, was checked against the saved text: it is Paper 30.
 - 2026-12-28: the owner approved in-review. Committed and merged into `main` with the owner's yes. Draft J built from `main` after the merge, with every state page saved again; Colorado's new paragraph is in it. The push needs its own yes.
+- 2026-12-30: open questions rechecked (packet Part Z). The elections commission's canvass confirms the partial veto amendment; it gives no vote totals. elections.wi.gov answered this time. **Access error:** the main session asked www.madison.k12.wi.us once, against the note above, and www.waterford.k12.wi.us once; both answered 403 and nothing was obtained.
 
 ## Current year
 

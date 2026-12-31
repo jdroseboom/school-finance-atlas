@@ -3945,3 +3945,26 @@ Workbook rows written out as sentences by `dl/make_d.py`. The numbers are the De
 - FY25 net school spending, 304 operating districts with a reported figure: median 130.0 percent of the requirement; below 100 percent in 17; 120 percent or more in 187.
 - Required net school spending statewide FY27: 16,395,101,774.
 
+## Part Z. Added 2026-12-30 (open questions)
+
+### Z1. WBUR, Question 5 loses
+
+- Type: news; secondary
+- Date: November 5, 2026
+- URL: https://www.wbur.org/news/2026/11/05/massachusetts-question-5-tax-rebates (accessed 2026-12-30)
+- File: z-wbur-q5.txt
+
+**Fact:** Voters rejected Question 5.
+
+> with 52% of voters rejecting the initiative
+
+### Z2. Lawyers for Civil Rights, statement on the state's motion
+
+- Type: party statement; secondary
+- Date: November 2026
+- URL: https://lawyersforcivilrights.org/our-impact/education/statement-on-states-motion-to-dismiss-education-lawsuit/ (accessed 2026-12-30)
+- File: z-lcr-motion.txt
+
+**Fact:** The state moved to dismiss part of the case.
+
+> the Commonwealth’s motion seeks dismissal of Plaintiffs’ claims under the Massachusetts Constitution’s equal protection clause

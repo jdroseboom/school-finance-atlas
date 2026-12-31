@@ -1,9 +1,9 @@
 ---
 state: Pennsylvania
 abbreviation: PA
-status: in-review
+status: published
 as_of: 2026-12-27
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Base amount plus a student-weighted formula, with adequacy and tax equity payments"
 enacting_statute:
   name: "Act 35 of 2016, which enacted the student-weighted formula, and Act 55 of 2024, which reset it and added the adequacy and tax equity payments"

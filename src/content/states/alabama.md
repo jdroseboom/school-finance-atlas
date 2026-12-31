@@ -299,6 +299,12 @@ sources:
   - title: "Alabama Political Reporter, November 2026: constitutional amendments approved (secondary)"
     url: "https://www.alreporter.com/2026/11/05/alabama-voters-approve-four-constitutional-amendments"
     accessed: 2026-12-27
+  - title: "Senate Bill 242 of 2020, education building bonds, enrolled (act; primary)"
+    url: "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2020RS/PrintFiles/SB242-Enr.pdf"
+    accessed: 2026-12-30
+  - title: "Alabama Association of School Boards, May 2020: laws enacted in the 2020 session (secondary)"
+    url: "https://www.alabamaschoolboards.org/images/newsletters/pdf/advocate-for-schools-enactments-2020.pdf"
+    accessed: 2026-12-30
 open_questions:
   - "Attorney General Opinion 2025-033 (May 13, 2025), on local tax money above a system's Foundation Program cost: the page relies on a summary by the Alabama Association of School Boards. Obtain the opinion from the Attorney General's opinions index."
   - "Charter school suit, Montgomery County Circuit Court No. 03-CV-2025-901464: obtain the February 2026 order and check the docket for an appeal. The page relies on the Alabama Association of School Boards."
@@ -306,7 +312,6 @@ open_questions:
   - "Principal, assistant principal and counselor factors: ask the Department of Education what authority it uses for factors below the minimums in Code section 16-13-232."
   - "Charter school weight in the RAISE Act: ask the Department of Education whether it applies the Code's condition (local revenue above 10 mills) or the appropriations act's condition (report card grade)."
   - "Acts 95-313 and 95-314 (1995): obtain the acts as passed. The page uses the current Code."
-  - "School building bonds: the Alabama Senate passed a $1.25 billion bond bill, S.B. 242, in May 2020. Confirm its final passage and amount from the act before adding it."
   - "School property tax collected by each system: no state source was found. The Department of Revenue publishes totals by county only."
   - "Pending lawsuits: court dockets were not searched."
 ---
@@ -1019,7 +1024,7 @@ School systems pay the employer's contribution to the Teachers' Retirement Syste
 
 ### Buildings
 
-Apart from the capital purchase money described above, the state pays for buildings from time to time and not by a yearly formula. For FY 2026 it appropriated $570,000,000 in one-time money to the department for local school boards and other entities from the Education Trust Fund Advancement and Technology Fund, which receives part of the revenue above the spending cap. The money may pay for repairs and construction, among other uses ([H.B. 236 of 2026](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB236-enr.pdf); [Code, § 29-9-4](https://alaleg.gov/code-of-alabama?section=29-9-4)). A 2026 law created a state authority to finance charter school buildings ([Alabama Association of School Boards, April 2026](https://www.alabamaschoolboards.org/_assets/documents/Advocate%20for%20Schools/Advocate%20for%20Schools%20Enactments%204.24.26.pdf), a secondary source).
+Apart from the capital purchase money described above, the state pays for buildings from time to time and not by a yearly formula. For FY 2026 it appropriated $570,000,000 in one-time money to the department for local school boards and other entities from the Education Trust Fund Advancement and Technology Fund, which receives part of the revenue above the spending cap. The money may pay for repairs and construction, among other uses ([H.B. 236 of 2026](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB236-enr.pdf); [Code, § 29-9-4](https://alaleg.gov/code-of-alabama?section=29-9-4)). A 2020 law authorized $1,250,000,000 in state bonds for education buildings, with $912,125,000 of it for K-12 schools ([S.B. 242 of 2020](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2020RS/PrintFiles/SB242-Enr.pdf); [Alabama Association of School Boards, May 2020](https://www.alabamaschoolboards.org/images/newsletters/pdf/advocate-for-schools-enactments-2020.pdf), a secondary source, which gives it as Act 2020-167). A 2026 law created a state authority to finance charter school buildings ([Alabama Association of School Boards, April 2026](https://www.alabamaschoolboards.org/_assets/documents/Advocate%20for%20Schools/Advocate%20for%20Schools%20Enactments%204.24.26.pdf), a secondary source).
 
 ## Reform history
 

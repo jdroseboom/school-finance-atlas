@@ -17,6 +17,7 @@ Page: `src/content/states/massachusetts.md` · Source packet: `research/massachu
 - 2026-12-28: page drafted (`src/content/states/massachusetts.md`). Every page figure is a packet quotation, a rounding of one, or a calculation listed in `check_figures.py` (0 not found). Pop-ups open and fit at 1280 and 375 pixels.
 - 2026-12-28: checks before in-review: quotes 606 matched, 0 missing; figures 0 not found; `npm run check` and the build pass; lay-reader notes applied; link check 73 of 73 open (H5006.pdf answers a normal request, not a header request); 19 pop-ups checked at 1280 and 375 pixels. The McDuffy web address was opened by the owner.
 - 2026-12-28: the owner approved the page as `in-review`, confirmed that the McDuffy web address opens, and had two questions closed: the growth factor (A44) and Brockton's aid. Brockton's shortfalls were below 5 percent, so DESE's worksheet has no penalty, and its FY 2026 and FY 2027 aid are the full formula amounts (A45, D3, D6).
+- 2026-12-30: open questions rechecked (packet Part Z). Question 5 result added from WBUR; the certified totals reported by secondary sites disagree, so none are given. The state's November 2026 partial motion to dismiss in Batchelor added.
 
 ## Current year
 

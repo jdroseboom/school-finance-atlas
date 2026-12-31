@@ -4631,3 +4631,30 @@ Built 2026-12-27 from texts already saved.
 > Total local share ; $42,612,855 ; $747,971,273 ; $1,449,355 ; $23,849,675 ; $14,399,881 ; $11,544,877
 > State share of total program ; $121,074,179 ; $305,987,676 ; $6,979,973 ; $1,469 ; $1,077 ; $20,183,092
 
+## Part Z. Added 2026-12-30 (open questions)
+
+### Z1. Secretary of State, abstract of votes cast, 2026 general election
+
+- Type: state agency; a scan, transcribed by eye from page 46
+- Date: November 2026
+- URL: https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf (accessed 2026-12-30)
+- File: z-sos-abstract-2026.txt
+
+**Fact:** Amendment 87 result.
+
+> Amendment 87 (PASSED) Yes 1,372,882 51.72 % No 1,281,592 48.28 %
+
+**Fact:** Proposition NN result.
+
+> Proposition NN (PASSED) Yes 1,514,453 57.07 % No 1,139,300 42.93 %
+
+### Z2. Kirkmeyer v. Humphreys, complaint
+
+- Type: court filing by the plaintiffs; case number blank
+- Date: November 2026
+- URL: https://www.advancecolorado.org/wp-content/uploads/2026/11/complaint-11.18.2026_amended.pdf (accessed 2026-12-30)
+- File: z-a87-complaint.txt
+
+**Fact:** The first claim.
+
+> First, Amendment 87 bundled a constitutional amendment, which struck multiple requirements in TABOR, together with sweeping statutory increases to individual and corporate income tax rates in a single ballot issue.

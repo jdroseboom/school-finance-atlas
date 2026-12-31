@@ -17,6 +17,7 @@ Page: `src/content/states/indiana.md` · Source packet: `research/indiana/source
 - 2026-12-29: lay-reader's retelling was right on all five points (formula, who pays, caps, courts, one more dollar). Notes applied: tax cap losses now shown apart from other credits, the debt rule explained, terms defined. `check_figures.py` recalculates the Atlas's own figures.
 - 2026-12-29: link-checker: 35 of 35 scripted links work; 39 of 39 code section links match the saved text. Not requested by script: iga.in.gov and static.case.law (read in the owner's Chrome). Two gaps in the source list fixed.
 - 2026-12-29: owner approved in-review. Next: commit, merge, push (each needs the owner's yes), then draft J.
+- 2026-12-30: open questions rechecked (packet Part Z). The Supreme Court's order in No. 26S-PL-430 added: argument March 10, 2027.
 
 ## Current year (from opened sources)
 
