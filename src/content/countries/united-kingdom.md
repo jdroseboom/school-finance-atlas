@@ -1,9 +1,9 @@
 ---
 country: United Kingdom
 description: "How the United Kingdom's four nations fund their state-funded schools: what they share, how they differ and a guide to each."
-status: in-review
+status: published
 as_of: 2026-12-23
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "No single system: each of the four nations has its own"
 enacting_statute:
   name: "No single UK statute"

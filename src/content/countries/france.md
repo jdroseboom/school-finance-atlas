@@ -1,8 +1,8 @@
 ---
 country: France
-status: in-review
+status: published
 as_of: 2026-12-19
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "No single formula: State staffing allocations and local authority budgets"
 enacting_statute:
   name: "Code de l'éducation (Education Code)"
@@ -302,6 +302,9 @@ sources:
   - title: "Senate, legislative file, finance bill for 2027 (legislature record; primary)"
     url: "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     accessed: 2026-12-19
+  - title: "Conseil constitutionnel, decision no. 2026-919 DC, December 30, 2026, finance act for 2027 (court decision; primary)"
+    url: "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
+    accessed: 2026-12-30
   - title: "DEPP, Repères et références statistiques 2026, chapter 10, sheets 10.02 and 10.04 (official statistics; primary)"
     url: "https://www.education.gouv.fr/sites/default/files/document/10-budget-couts-et-financementpdf-519303.pdf"
     accessed: 2026-12-19
@@ -382,7 +385,7 @@ sources:
     accessed: 2026-12-19
 open_questions:
   - "DEPP does not say whether the State share in sheet 10.04 includes pension contributions. The page does not address this for the shares."
-  - "2027 finance bill: not promulgated as of December 19, 2026. It was finally adopted December 18, and the press reports that the Prime Minister will refer it to the Conseil constitutionnel. Check the Journal officiel, then update 'What to watch' with the act and the final school figures."
+  - "2027 finance bill: promulgation not confirmed as of December 30, 2026, when the Conseil constitutionnel ruled on it (no. 2026-919 DC). Check the Journal officiel, then update 'What to watch' with the act and the final school figures."
   - "Allocation weights: no source opened prints the weights of the primary or secondary staffing models. The ministry's own circulars are on education.gouv.fr, which refuses automated requests."
   - "Priority education: the Cour des comptes says the map used a 'single social index'; the ministry cites the IPS among its indicators. The page reports both."
   - "School equipment grants: the Code gives 2008 totals of €328,666,225 (DDEC) and €661,841,207 (DRES) and freezes each authority's share at its 2008 amount, but the 2026 finance act lists €326,317,000 and €661,186,000. No source explains the differences. The page gives the 2026 amounts only."
@@ -550,6 +553,6 @@ These decisions come from two courts. The <i lang="fr">Conseil constitutionnel</
 
 ## What to watch
 
-- **The 2027 budget.** The Senate's file lists the 2027 finance bill as finally adopted by the <i lang="fr">Assemblée nationale</i> on December 18, 2026 ([Senate, finance bill for 2027](https://www.senat.fr/dossier-legislatif/pjlf2027.html)). As of December 19, 2026, neither chamber's file showed it as promulgated, so this page treats it as a bill. As first submitted to Parliament, it gave the school education mission €90.86 billion with pension contributions and €65.53 billion without. It also cut 1,588 teacher posts and created posts for trainee teachers ([Senate finance committee, report on the 2027 finance bill](https://www.senat.fr/rap/l26-156-314/l26-156-314.html)). The bill changed in Parliament, and the final school figures are not confirmed here.
+- **The 2027 budget.** The Senate's file lists the 2027 finance bill as finally adopted by the <i lang="fr">Assemblée nationale</i> on December 18, 2026 ([Senate, finance bill for 2027](https://www.senat.fr/dossier-legislatif/pjlf2027.html)). On December 30, 2026, the <i lang="fr">Conseil constitutionnel</i>, the court that reviews laws against the Constitution, struck down eight provisions of it and upheld others ([Conseil constitutionnel, decision no. 2026-919 DC](https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm)). The act had not been confirmed as promulgated when this was checked that day, so this page treats it as a bill. As first submitted to Parliament, it gave the school education mission €90.86 billion with pension contributions and €65.53 billion without. It also cut 1,588 teacher posts and created posts for trainee teachers ([Senate finance committee, report on the 2027 finance bill](https://www.senat.fr/rap/l26-156-314/l26-156-314.html)). The bill changed in Parliament, and the final school figures are not confirmed here.
 - **The priority education map.** The ministry said in December 2026 that the map had not been fully updated since the 2014 reform, and that a revision could not take effect before the 2027 school year ([Education ministry, answer, December 10, 2026](https://www.senat.fr/questions/base/2026/qSEQ260308171.html)).
 - **Falling pupil numbers.** The government expects 1.7 million fewer pupils by 2035 ([Finance bill for 2027, school education annex, p. 33](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1128234/file/PAP%202027%20-%20Enseignement%20scolaire.pdf)). An experiment launched in 18 <i lang="fr">départements</i> in April 2026 builds staffing plans from local population projections ([Education ministry, answer no. 14260](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14260)).

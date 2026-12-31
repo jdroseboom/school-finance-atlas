@@ -3883,3 +3883,18 @@ Atlas translation: in 2024, 55.7% of the funding of public écoles maternelles a
 > 28 137 147 28 284 20 608 9 1 906 50 807 Collèges et lycées 40 948 1 104 42 052 12 715 97 2 159 682 57 705
 
 Atlas translation: [public écoles maternelles and élémentaires] 28,137 147 28,284 20,608 9 1,906 50,807; collèges and lycées 40,948 1,104 42,052 12,715 97 2,159 682 57,705
+
+## Added 2026-12-30 (recheck before publication)
+
+### Conseil constitutionnel, decision no. 2026-919 DC (primary)
+
+- URL: https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm
+- Accessed: 2026-12-30
+
+**Fact:** Eight provisions were struck down (art. 80 III 1° b, 95, 100, 147 second paragraph, 166, 167, 169, 180). Published December 30, 2026.
+
+> Sont contraires à la Constitution les dispositions suivantes de la loi de finances pour 2027
+
+Atlas translation: The following provisions of the finance act for 2027 are contrary to the Constitution
+
+> Rendu public le 30 décembre 2026.

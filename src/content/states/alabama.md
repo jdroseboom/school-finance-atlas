@@ -1,9 +1,9 @@
 ---
 state: Alabama
 abbreviation: AL
-status: in-review
+status: published
 as_of: 2026-12-27
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Foundation program based on teacher units, with weighted student funding added in 2025"
 enacting_statute:
   name: "Foundation Program, Act 95-314 of 1995"

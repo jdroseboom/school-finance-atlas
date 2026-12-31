@@ -1,9 +1,9 @@
 ---
 state: Massachusetts
 abbreviation: MA
-status: in-review
+status: published
 as_of: 2026-12-28
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Foundation budget for each district, shared between a required local contribution from each city or town and state aid"
 enacting_statute:
   name: "Education Reform Act of 1993"

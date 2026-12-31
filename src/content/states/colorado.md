@@ -1,9 +1,9 @@
 ---
 state: Colorado
 abbreviation: CO
-status: in-review
+status: published
 as_of: 2026-12-28
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Student-weighted foundation formula, phased in from an older foundation formula"
 enacting_statute:
   name: "2024 formula: House Bill 24-1448"

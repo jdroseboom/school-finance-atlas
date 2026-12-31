@@ -1,9 +1,9 @@
 ---
 state: Ohio
 abbreviation: OH
-status: in-review
+status: published
 as_of: 2026-12-26
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Base cost formula, with a state share set by local property value and income"
 enacting_statute:
   name: "House Bill 110 (134th General Assembly), the 2021 budget act, which enacted the Fair School Funding Plan"
@@ -190,9 +190,12 @@ sources:
   - title: "Sub. H.B. 413, 136th General Assembly (bill sent to the governor; primary; no signature recorded as of December 26, 2026)"
     url: "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb413/08_EN/html/"
     accessed: 2026-12-26
-  - title: "Sub. S.B. 113, 136th General Assembly (bill sent to the governor; primary; no signature recorded as of December 26, 2026)"
+  - title: "Sub. S.B. 113, 136th General Assembly (bill, vetoed December 29, 2026; primary)"
     url: "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/05_EN/html/"
     accessed: 2026-12-26
+  - title: "Statehouse News Bureau, DeWine vetoes bill banning DEI in K-12 public schools in Ohio, December 29, 2026 (secondary)"
+    url: "https://www.statenews.org/government-politics/2026-12-29/dewine-vetoes-bill-banning-dei-in-k-12-public-schools-in-ohio"
+    accessed: 2026-12-30
   - title: "H.B. 125, 136th General Assembly, effective March 16, 2027 (act; primary)"
     url: "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/06_EN/html/"
     accessed: 2026-12-26
@@ -342,7 +345,7 @@ sources:
     accessed: 2026-12-26
 open_questions:
   - "EdChoice appeal, Ohio Supreme Court No. 2026-1631: the docket is drawn by a script and must be checked by hand. Check for a cross-appeal, the plaintiffs' response (due about December 30, 2026), any stay ruling, and whether the court accepts the case."
-  - "H.B. 413 and S.B. 113 were sent to the governor on December 21, 2026. Recheck both in January 2027, along with any other act passed at the end of the 136th General Assembly."
+  - "H.B. 413 was sent to the governor on December 21, 2026. Recheck it in January 2027, along with any other act passed at the end of the 136th General Assembly."
   - "The Revised Code website does not allow automated requests. Statute text was read in the enrolled acts. Spot-check the linked sections by hand."
   - "R.C. 3317.25: S.B. 19 added two mathematics uses for disadvantaged pupil aid, and H.B. 455, which took effect 16 days later, prints the section without them. The page describes both. Confirm how the code prints it."
   - "The petition to abolish property taxes: no official source found on signatures or ballot status."
@@ -1023,7 +1026,7 @@ The Ohio Constitution requires the General Assembly to "secure a thorough and ef
 <details class="more">
 <summary>Pending bills, later effective dates and a proposed amendment</summary>
 
-- **Bills sent to the governor.** The legislature's records showed no signature on two bills as of December 26, 2026. [H.B. 413](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb413/08_EN/html/) would replace the limit on inside millage with a credit shown on tax bills, change other property tax sections, and raise the fiscal year 2027 appropriation for quality community schools from $125,000,000 to $142,000,000. Senate Bill (S.B.) 113 ([bill](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/05_EN/html/)) would lower the special education set-aside for community schools from 5 percent to 2.5 percent and let unspent service center money cover the centers' expenses.
+- **A bill sent to the governor, and a veto.** The legislature's records showed no signature on one bill as of December 26, 2026. [H.B. 413](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb413/08_EN/html/) would replace the limit on inside millage with a credit shown on tax bills, change other property tax sections, and raise the fiscal year 2027 appropriation for quality community schools from $125,000,000 to $142,000,000. The governor vetoed a second bill, Senate Bill (S.B.) 113, on December 29, 2026 ([Statehouse News Bureau](https://www.statenews.org/government-politics/2026-12-29/dewine-vetoes-bill-banning-dei-in-k-12-public-schools-in-ohio), secondary source). It would have lowered the special education set-aside for community schools from 5 percent to 2.5 percent and let unspent service center money cover the centers' expenses ([bill](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/05_EN/html/)).
 - **Acts that take effect March 16, 2027.** [H.B. 125](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb125/06_EN/html/) amends the autism and Jon Peterson scholarship laws, and [S.B. 328](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb328/05_EN/html/) amends the law on career-technical funding.
 - **The property tax changes.** The inside millage limit and the new floor rule reach each county at its first reappraisal or update from tax year 2026, so their effect on district revenue will appear over several years.
 - **A proposed amendment to end property taxes.** In May 2025 the attorney general accepted the title and summary of a petition for a constitutional amendment to abolish taxes on real property ([attorney general, May 9, 2025](https://www.ohioattorneygeneral.gov/Media/News-Releases/May-2025/Petition-Title-and-Summary-of-Proposed-Constitutio)). That is an early step. The Atlas found no official source showing that the petition has qualified for the ballot.

@@ -2752,3 +2752,25 @@ On 2026-12-18 a script re-read this file, took every block quote (each run of co
 - Accessed: 2026-12-20
 
 **Fact:** Shares, 2023-24: state 38.6 percent, local 47.7 percent, federal 13.7 percent
+
+## Added 2026-12-30 (recheck before publication)
+
+### Supreme Court of Texas, Misc. Docket No. 26-9106 (primary)
+
+- URL: https://www.txcourts.gov/media/1463930/269106.pdf
+- Accessed: 2026-12-30
+
+**Fact:** Justice Kevin Jewell replaced Justice Emily Miskel on the Midland ISD panel. Dated December 23, 2026.
+
+> is appointed to replace the Hon. Emily Miskel, Fifth Court of Appeals
+
+### TEA, Special Education Funding Updates (primary)
+
+- URL: https://tea.texas.gov/taa-letters/special-education-funding-updates
+- Accessed: 2026-12-30
+
+**Fact:** 2026-27 weights and amounts are not final until September 2027; payments use planning estimates.
+
+> will not be finalized until near-final settle up in September 2027
+
+> TEA will flow funds to school systems using legislative planning estimates (LPE) during the school year

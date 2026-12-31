@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All twenty-five pages are in the review copy. Published 2026-12-30, reviewed by the owner: California, Florida, Illinois, New Jersey, New York, Pennsylvania and Washington. The other eighteen are `in-review`.
+All twenty-five pages are published, signed by the owner 2026-12-30. Where a note below still says a page is `in-review`, this line governs.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -34,7 +34,7 @@ All twenty-five pages are in the review copy. Published 2026-12-30, reviewed by 
 | Wales | 2026-12-23 | 2 | yes |
 | Northern Ireland | 2026-12-23 | 3 | yes |
 
-Open questions are in each page's `open_questions`. For Alabama, Colorado, Hawaii, Indiana, Massachusetts, Montana, Pennsylvania and Wisconsin they are follow-ups and do not block publication (owner, 2026-12-30). The owner reviews these pages one at a time; Pennsylvania is done. Owner rulings are in `research/<place>/claims.md`. "Saved source texts" means `research/<place>/source-text/` exists on this computer, so `check-quotes.mjs` can recheck the packet.
+Open questions are in each page's `open_questions`. They are follow-ups and did not block publication (owner, 2026-12-30). The owner relied on the first review and did not reread every page before signing. Owner rulings are in `research/<place>/claims.md`. "Saved source texts" means `research/<place>/source-text/` exists on this computer, so `check-quotes.mjs` can recheck the packet.
 
 The homepage's "School funding basics" sections (`src/content/concepts/`, one file each) are published, reviewed by the owner 2026-12-30. To add one, copy a file there and set `order`. The owner read the source for the 1825 Illinois preamble and confirmed the wording, "in a republic" (2026-12-30).
 
@@ -43,15 +43,15 @@ The homepage's "School funding basics" sections (`src/content/concepts/`, one fi
 1. Done 2026-12-30: draft J is now the site's own design, with its fonts stored with the site. The Percent of Adequacy graphic on the Illinois page is now the fraction alone; the two illustrative districts are gone (owner).
 2. Add the Illinois EBF District Explorer link when that tool exists.
 3. Kansas: use the task force's own report (due January 11, 2027); check for a special education suit before publication; recheck during the 2027 session.
-4. Texas: check the Midland ISD v. Morath docket; add the 2026-27 special education weights when TEA publishes them.
-5. France: update "What to watch" when the 2027 finance act is promulgated.
+4. Texas: check the Midland ISD v. Morath docket; add the 2026-27 special education weights when they are final (TEA expects September 2027).
+5. France: update "What to watch" when the 2027 finance act is promulgated. The Conseil constitutionnel ruled on it December 30, 2026 (no. 2026-919 DC).
 6. Illinois: add a short subsection on how Chicago raises local school revenue, matching the New York page's Big Five subsection (owner, 2026-12-20; later date).
 7. New York: check for a ruling on the Maisto remedy (argued September 15, 2026) and recheck the page after the 2027-28 budget, since the 2 percent minimum, high tax aid and academic enhancement aid are written only through 2026-27.
 8. North Carolina: after January 7, 2027, check that the Briner mandate issued, and look for a rehearing petition and a reporter citation; add statewide 2026-27 allotment totals if DPI publishes them on the same basis as 2025-26.
 9. Hawaii: ask the Department of Education's Office of Fiscal Services about the $22,283,773 between its formula budget line and the amount distributed, any Board vote on the 2026-27 weights, and the 70 percent requirement; check the January 2027 recount and the 2027-29 budget.
 10. United Kingdom pages: publish all five together, since they link to one another. After December 30, 2026, check the Department for Education's funding service (England). The owner is to save the judgments in KE v Bristol, Hollow v Surrey and Simone v Chancellor before they get pop-ups, and to open the Welsh and Scottish Government pages listed in `research/united-kingdom/claims.md`.
 11. Michigan: before publication, check the Court of Claims and Wayne County dockets for N.W. v. Whitmer; ask the Department of Education what local revenue the Detroit community district receives in 2026-27; update the School Aid Fund figures after the January 2027 revenue conference. The three-year membership rule and several large grants cover 2026-27 only, so recheck the page when the 2027-28 act is signed.
-12. Ohio: check by hand the docket for the EdChoice appeal (Ohio Supreme Court No. 2026-1631) and the 38 codes.ohio.gov links; in January 2027, recheck H.B. 413, S.B. 113 and any other act signed at the end of the 136th General Assembly; recheck the formula when the 2028-29 budget is enacted, since the current sections cover only fiscal years 2026 and 2027.
+12. Ohio: check by hand the docket for the EdChoice appeal (Ohio Supreme Court No. 2026-1631) and the 38 codes.ohio.gov links; in January 2027, recheck H.B. 413 and any other act signed at the end of the 136th General Assembly; recheck the formula when the 2028-29 budget is enacted, since the current sections cover only fiscal years 2026 and 2027.
 13. Montana, by hand (owner): the December 1, 2026 order upholding S.B. 542 (Gallatin County), now on appeal as DA 26-0856; any decision in the education savings accounts appeal (Montana Supreme Court, DA 26-0179); any ruling in Felchle (Lewis and Clark County, DDV-2023-425).
 14. Montana, after the 2027 regular session (convenes January 2027): recheck the entitlement amounts and other per-student rates, which the page gives only through FY 2027; H.B. 2 for the 2029 biennium; any change to the countywide BASE levies (H.B. 156), the 95 mills (H.B. 483), property tax rates (H.B. 231, S.B. 542) or the educator payment (H.B. 252); any bill from the School Funding Interim Commission; and the charter, choice school and education savings account laws. Move enacted bills out of "What to watch". Add the December 2026 forecast of revenue from the 95 mills when OPI posts it.
 15. Michigan and North Carolina each have two key cases in one year (1997 and 2026). Both pages work now; they could use the timeline's `case` field in place of their workarounds (see `docs/state-workflow.md`).

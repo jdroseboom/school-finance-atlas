@@ -1,9 +1,9 @@
 ---
 state: Michigan
 abbreviation: MI
-status: in-review
+status: published
 as_of: 2026-12-26
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Foundation allowance, with a weighted payment for pupil needs"
 enacting_statute:
   name: "State School Aid Act of 1979"

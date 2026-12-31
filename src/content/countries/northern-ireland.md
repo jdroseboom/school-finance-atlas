@@ -1,9 +1,9 @@
 ---
 country: Northern Ireland
 description: "How Northern Ireland funds its state-funded schools by law."
-status: in-review
+status: published
 as_of: 2026-12-23
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "One common formula"
 enacting_statute:
   name: "Education and Libraries (Northern Ireland) Order 2003"

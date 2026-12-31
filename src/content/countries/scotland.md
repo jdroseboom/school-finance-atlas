@@ -1,9 +1,9 @@
 ---
 country: Scotland
 description: "How Scotland funds its state-funded schools by law."
-status: in-review
+status: published
 as_of: 2026-12-23
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Council budgets: each council divides its own schools budget"
 enacting_statute:
   name: "Education (Scotland) Act 1980"

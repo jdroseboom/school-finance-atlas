@@ -1,9 +1,9 @@
 ---
 state: Texas
 abbreviation: TX
-status: in-review
+status: published
 as_of: 2026-12-18
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Two-tier foundation formula with recapture"
 enacting_statute:
   name: "House Bill 3 (86th Legislature, Regular Session)"
@@ -272,6 +272,12 @@ sources:
   - title: "Permian Press, Three judges assigned to hear MISD Robin Hood lawsuit, September 1, 2026 (secondary)"
     url: "https://www.permianpress.com/misds-recapture-lawsuit-three-judges/"
     accessed: 2026-12-18
+  - title: "Supreme Court of Texas, Misc. Docket No. 26-9106, supplement to order appointing a three-judge court, December 23, 2026 (court order; primary)"
+    url: "https://www.txcourts.gov/media/1463930/269106.pdf"
+    accessed: 2026-12-30
+  - title: "TEA, Special Education Funding Updates (state agency letter; primary)"
+    url: "https://tea.texas.gov/taa-letters/special-education-funding-updates"
+    accessed: 2026-12-30
   - title: "NCES, Revenues and Expenditures for Public Elementary and Secondary Education: School Year 2023-24 (Fiscal Year 2024), NCES 2026-008 (federal agency; primary)"
     url: "https://nces.ed.gov/sites/default/files/nces/document/2026/05/2026008_FY24NPEFS_FirstLook.pdf"
     accessed: 2026-12-20
@@ -279,8 +285,8 @@ sources:
     url: "https://usafacts.org/answers/how-are-public-schools-in-the-us-funded/state/texas/"
     accessed: 2026-12-20
 open_questions:
-  - "Midland ISD v. Morath. Latest status found is from September 1, 2026 (secondary). Check the Travis County docket, No. D-1-GN-26-006002, for the State's answer or a hearing date before publication. The petition cited is the copy the district posted, which leaves some plaintiff names blank; the filed version may differ."
-  - "Special education weights for 2026-27. TEA had not set them as of June 2026. The page gives the 2025-26 weights (owner, 2026-12-18). Add the new ones when TEA publishes them."
+  - "Midland ISD v. Morath. Latest status found on the State's answer and a hearing is from September 1, 2026 (secondary); a judge was replaced December 23, 2026. Check the Travis County docket, No. D-1-GN-26-006002, for the State's answer or a hearing date before publication. The petition cited is the copy the district posted, which leaves some plaintiff names blank; the filed version may differ."
+  - "Special education weights for 2026-27. TEA says they will not be final until September 2027. The page gives the 2025-26 weights (owner, 2026-12-18). Add the new ones when TEA publishes them."
 ---
 
 ## At a glance
@@ -323,7 +329,7 @@ The statute then adds allotments for student needs and district characteristics.
 | School safety ([§ 48.160](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.160)) | Average daily attendance and campuses | $20 per student, plus $33,540 per campus |
 | Basic costs ([§ 48.161](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.161)) | Enrollment | $106 per student |
 
-Special education is in transition. House Bill 2 (2025) replaced weights based on instructional setting with eight tiers of service intensity and added per-student amounts for service groups, effective September 1, 2026 ([H.B. 2, sec. 4.54](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00002F.htm); [§ 48.102](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.102); [§ 48.1021](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.1021)). TEA had not set the 2026-27 weights as of its June 2026 guidance. It states that for 2026-27 only, districts "will receive at least what they would receive" under the former system ([TEA, special education funding model](https://spedsupport.tea.texas.gov/resource-library/intensity-services-special-education-funding-model-resources)).
+Special education is in transition. House Bill 2 (2025) replaced weights based on instructional setting with eight tiers of service intensity and added per-student amounts for service groups, effective September 1, 2026 ([H.B. 2, sec. 4.54](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00002F.htm); [§ 48.102](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.102); [§ 48.1021](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.1021)). TEA has said the 2026-27 weights and amounts will not be final until September 2027, and that payments during the year use planning estimates ([TEA, special education funding updates](https://tea.texas.gov/taa-letters/special-education-funding-updates)). It states that for 2026-27 only, districts "will receive at least what they would receive" under the former system ([TEA, special education funding model](https://spedsupport.tea.texas.gov/resource-library/intensity-services-special-education-funding-model-resources)).
 
 The table lists the principal allotments. Chapter 48 also funds transportation ([§ 48.151](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.151)) and several smaller purposes. The sum of the allotments is the district's Tier One entitlement ([§ 48.266(a)(1)](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.266)).
 
@@ -508,7 +514,7 @@ The U.S. Supreme Court rejected a federal equal protection challenge to the Texa
 
 ## What to watch
 
-- **Midland ISD v. Morath.** Midland ISD's petition asks a Travis County court to declare that the maximum compressed rate and chapter 49 recapture together impose a state property tax, and that the Tier One tax was levied without the voter approval required by article VII, section 3 ([petition](https://midlandisd.community.diligentoneplatform.com/document/22bce204-4065-4c81-862d-e3146070ec7f/)). A three-judge court has been assigned, with appeal directly to the Supreme Court of Texas. As of September 1, 2026, the State had not responded and no hearing was set ([Permian Press](https://www.permianpress.com/misds-recapture-lawsuit-three-judges/), secondary).
+- **Midland ISD v. Morath.** Midland ISD's petition asks a Travis County court to declare that the maximum compressed rate and chapter 49 recapture together impose a state property tax, and that the Tier One tax was levied without the voter approval required by article VII, section 3 ([petition](https://midlandisd.community.diligentoneplatform.com/document/22bce204-4065-4c81-862d-e3146070ec7f/)). A three-judge court has been assigned, with appeal directly to the Supreme Court of Texas. The Chief Justice replaced one of its judges on December 23, 2026 ([Supreme Court of Texas, Misc. Docket No. 26-9106](https://www.txcourts.gov/media/1463930/269106.pdf)). As of September 1, 2026, the State had not responded and no hearing was set ([Permian Press](https://www.permianpress.com/misds-recapture-lawsuit-three-judges/), secondary).
 - **The 2028-29 state budget.** The Legislature convenes in January 2027. The $55 adjustment to the basic allotment is fixed in statute through August 31, 2027 ([§ 48.2561(b)](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.2561)). For later bienniums, TEA calculates the adjustment under a formula tied to the cost of the golden penny yield, which it expects to raise the basic allotment as property values grow ([§ 48.2561(a)](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.2561); [TEA, H.B. 2 implementation letter](https://tea.texas.gov/taa-letters/house-bill-2-hb-2-implementation-foundation-school-program-fsp-funding-formula-changes)).
 - **Special education funding.** For 2026-27, the Commissioner must set formulas that provide approximately $250 million more statewide than the prior law ([§ 48.1022(b)](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.1022)). After that, the Legislature sets the weights and amounts in the General Appropriations Act ([§ 48.102(a)](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.102); [§ 48.1021(a)](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.48.htm#48.1021)).
 - **Education savings accounts.** The program created in 2025 is funded outside the FSP, with spending capped at $1 billion for the 2026-27 biennium ([§ 29.3521](https://statutes.capitol.texas.gov/Docs/ED/htm/ED.29.htm#29.3521)). It had funded 101,600 students as of August 2026 ([Comptroller, August 13, 2026](https://comptroller.texas.gov/about/media-center/news/20260813-comptroller-don-huffines-announces-100000-students-receiving-texas-education-freedom-accounts-1786645098165)). Funding for 2027-28 will be decided by the next Legislature ([Comptroller, December 8, 2026](https://educationfreedom.texas.gov/newsupdates/2027-28-funding-will-be-decided-by-the-legislature/)).
