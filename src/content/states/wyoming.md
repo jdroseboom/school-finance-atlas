@@ -1,9 +1,9 @@
 ---
 state: Wyoming
 abbreviation: WY
-status: in-review
+status: published
 as_of: 2026-12-31
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Cost-based block grant with recapture"
 enacting_statute:
   name: "2026 Senate File 81 (recalibration of the funding model)"

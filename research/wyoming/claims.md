@@ -1,6 +1,6 @@
 # Wyoming claim table
 
-Page: `src/content/states/wyoming.md` (in-review) · Source packet: `research/wyoming/sources.md`
+Page: `src/content/states/wyoming.md` (published) · Source packet: `research/wyoming/sources.md`
 
 ## Progress
 
@@ -18,6 +18,7 @@ Page: `src/content/states/wyoming.md` (in-review) · Source packet: `research/wy
 - 2026-12-31: owner said the first draft read as choppy and unlike the other states. Body and pop-ups rewritten on the Illinois model: the basket now opens Step 2, and each step names its term. Facts are unchanged, so the claim table still applies; its row order follows the first draft.
 - 2026-12-31: owner read the redraft and asked for two sentences in bold, both done. Owner ruling: the open questions do not block publication; update the page when the model workbook or other answers arrive. The added clause on small levies says "its own regular instructional programming" because W.S. 21-20-109 allows a half-mill levy for cooperative programs, which can include instruction (W.S. 21-20-102).
 - 2026-12-31: owner read the Degenfelder opinion against the pop-up and approved it.
+- 2026-12-31: signed by the owner and published.
 
 ## Current year (from opened sources; quotes still to be checked in the packet)
 

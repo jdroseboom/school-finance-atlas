@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All twenty-five pages are published, signed by the owner 2026-12-30. Where a note below still says a page is `in-review`, this line governs. Wyoming, the twentieth state, is the exception: it is `in-review` on branch `wyoming` and not yet signed.
+All twenty-six pages are published, signed by the owner 2026-12-30; Wyoming, the twentieth state, 2026-12-31. Where a note below still says a page is `in-review`, this line governs.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -28,7 +28,7 @@ All twenty-five pages are published, signed by the owner 2026-12-30. Where a not
 | Wisconsin | 2026-12-28 | 6 | yes |
 | Massachusetts | 2026-12-28 | 6 | yes |
 | Indiana | 2026-12-29 | 6 | yes |
-| Wyoming (in-review) | 2026-12-31 | 10 | yes |
+| Wyoming | 2026-12-31 | 10 | yes |
 | United Kingdom | 2026-12-23 | 1 | yes |
 | England | 2026-12-23 | 3 | yes |
 | Scotland | 2026-12-23 | 3 | yes |
