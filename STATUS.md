@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All twenty-five pages are published, signed by the owner 2026-12-30. Where a note below still says a page is `in-review`, this line governs.
+All twenty-six pages are published, signed by the owner 2026-12-30; Wyoming, the twentieth state, 2026-12-31. Where a note below still says a page is `in-review`, this line governs.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -28,6 +28,7 @@ All twenty-five pages are published, signed by the owner 2026-12-30. Where a not
 | Wisconsin | 2026-12-28 | 6 | yes |
 | Massachusetts | 2026-12-28 | 6 | yes |
 | Indiana | 2026-12-29 | 6 | yes |
+| Wyoming | 2026-12-31 | 10 | yes |
 | United Kingdom | 2026-12-23 | 1 | yes |
 | England | 2026-12-23 | 3 | yes |
 | Scotland | 2026-12-23 | 3 | yes |
@@ -70,6 +71,7 @@ The homepage's "School funding basics" sections (`src/content/concepts/`, one fi
 28. Done 2026-12-28 (owner): on the state pages, the labels of eight small states (Vermont, New Hampshire, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland) sit outside the state and join it with a line. The label is part of the link. Positions are in `OUTSIDE` in `src/components/UsMap.astro`; they apply once a state has a page. The home map is unchanged; its larger version is separate work, in its own session.
 29. Indiana, by hand (owner): the Union School Corporation trial court ruling (October 23, 2026), since the page relies on news reports (the Indiana Supreme Court hears the appeal, No. 26S-PL-430, on March 10, 2027); the full Hoagland opinion (27 N.E.3d 737), since the page relies on the court's excerpt; the dollar limits for building projects in the Indiana Register; and the November 2026 referendum results. After January 1, 2027, check whether the permission in IC 6-1.1-20.6-9.9 was extended.
 30. Indiana, after the 2027 budget act (article 43, the formula, expires June 30, 2027): recheck the foundation amount, the complexity figure and its count date, the rates for all four grants, the appropriation, the expiry date, the voucher and scholarship account amounts, the $1,400 charter grant and pension funding. When the Department of Education's fiscal year 2027 report and the 2027 county circuit breaker reports are out, rerun `rebuild.py`, `cball.py` and `check_figures.py` in `research/indiana/`. Recheck the 2025 property tax act's schedule and the levy growth rate each year.
+31. Wyoming: add the 2026-27 model workbook when it arrives (the owner requested it by email December 31, 2026), with recapture by district under the new model. After the 2027 session, recheck the inflation adjustment, the answer to 2026 WY 99, the two sponsored bills, the appeal over the 4 percent limit and the scholarship lawsuit.
 
 ## Moving to schoolfinanceatlas.org
 
