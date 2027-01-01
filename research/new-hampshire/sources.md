@@ -2806,6 +2806,14 @@ Accessed January 1, 2027. Chrome was used with the owner's permission for pages 
 
 > For the final calculation in April 2027, the total grant will be no less than 95% of the November 15, 2025 estimate.
 
+**Fact:** The fall calculation is likely final
+
+> The second and likely final calculation is made on September 1st of the fiscal year using certified ADM data for the previous school year.
+
+**Fact:** Corrections
+
+> After October 1st, NHED or any District may petition the State Board of Education by January 15th to have their adequacy adjusted due to revised certified data. The State Board of Education will have until February 15th to approve or deny the petition.
+
 ### D2. FY 2027 adequacy aid, municipal summary (October 1, 2026)
 
 - Type: agency document

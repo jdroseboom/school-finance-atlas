@@ -1,6 +1,6 @@
 # New Hampshire claim table
 
-Page: `src/content/states/new-hampshire.md` (in review) · Source packet: `research/new-hampshire/sources.md`
+Page: `src/content/states/new-hampshire.md` (published) · Source packet: `research/new-hampshire/sources.md`
 
 ## Progress
 
@@ -13,6 +13,8 @@ Page: `src/content/states/new-hampshire.md` (in review) · Source packet: `resea
 - 2027-01-01: checked in the built-in browser at 1280 and 375 pixels: no sideways overflow, all 16 pop-ups open and fit, NH label and links work on both maps.
 - 2027-01-01: links checked: 58 addresses, none dead; 47 answered, and every statute page shows the section cited. Of the 11 that refuse scripts, 9 were opened in the owner's Chrome (ConVal, Rand and the Rand trial order at the court's own address, Londonderry, article 83, two Education and two Revenue pages). Two are left for the owner: the 2025 cooperative district sheet (revenue.nh.gov) and Sirrell (law.justia.com).
 - 2027-01-01: full build passes. Owner approved the commit and the merge to `main`, as `in-review`; no push.
+- 2027-01-01: rates and thresholds reread against a second posting of the department's explanation, found by the owner (`fy-2027-adequacy-grant-explained-november-2025.pdf`; the file's own title says September 2026). All match. It has no town figures, so those are still to be reread. The note under the six-town table now uses its words on corrections.
+- 2027-01-01: signed by the owner and published, with the town figures, the ConVal sheet, Sirrell and the Rand docket still to be checked by hand.
 
 ## Leads checked at scoping depth (not yet packet quotes)
 

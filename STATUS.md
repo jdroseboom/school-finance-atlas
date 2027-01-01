@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-Twenty-six pages are published, signed by the owner 2026-12-30; Wyoming, the twentieth state, 2026-12-31. New Hampshire, the twenty-first, is in review, merged to `main`. Where a note below still says one of those pages is `in-review`, this line governs.
+All twenty-seven pages are published, signed by the owner 2026-12-30; Wyoming, the twentieth state, 2026-12-31. New Hampshire, the twenty-first, 2027-01-01. Where a note below still says one of those pages is `in-review`, this line governs.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Twenty-six pages are published, signed by the owner 2026-12-30; Wyoming, the twe
 | Massachusetts | 2026-12-28 | 6 | yes |
 | Indiana | 2026-12-29 | 6 | yes |
 | Wyoming | 2026-12-31 | 10 | yes |
-| New Hampshire (in review) | 2027-01-01 | 11 | yes |
+| New Hampshire | 2027-01-01 | 11 | yes |
 | United Kingdom | 2026-12-23 | 1 | yes |
 | England | 2026-12-23 | 3 | yes |
 | Scotland | 2026-12-23 | 3 | yes |
@@ -73,7 +73,7 @@ The homepage's "School funding basics" sections (`src/content/concepts/`, one fi
 29. Indiana, by hand (owner): the Union School Corporation trial court ruling (October 23, 2026), since the page relies on news reports (the Indiana Supreme Court hears the appeal, No. 26S-PL-430, on March 10, 2027); the full Hoagland opinion (27 N.E.3d 737), since the page relies on the court's excerpt; the dollar limits for building projects in the Indiana Register; and the November 2026 referendum results. After January 1, 2027, check whether the permission in IC 6-1.1-20.6-9.9 was extended.
 30. Indiana, after the 2027 budget act (article 43, the formula, expires June 30, 2027): recheck the foundation amount, the complexity figure and its count date, the rates for all four grants, the appropriation, the expiry date, the voucher and scholarship account amounts, the $1,400 charter grant and pension funding. When the Department of Education's fiscal year 2027 report and the 2027 county circuit breaker reports are out, rerun `rebuild.py`, `cball.py` and `check_figures.py` in `research/indiana/`. Recheck the 2025 property tax act's schedule and the levy growth rate each year.
 31. Wyoming: add the 2026-27 model workbook when it arrives, with recapture by district under the new model. The Legislative Service Office does not hold the model. The owner has asked the Wyoming Department of Education (Leslie Zimmerschied, School Foundation Program Supervisor), who is out until January 4, 2027; follow up January 7 if there is no reply. After the 2027 session, recheck the inflation adjustment, the answer to 2026 WY 99, the two sponsored bills, the appeal over the 4 percent limit and the scholarship lawsuit.
-32. New Hampshire, before publication: check the docket in Rand v. State (New Hampshire Supreme Court, No. 2026-0150), which was last posted as of August 18, 2026; reread the Department of Education's 2026-27 explanation and town figures, and the 2025 cooperative district sheet, against the originals (all refuse scripts). After the 2027 session, recheck the base amount, the statewide property tax, the $3,750 limit for Manchester and Nashua (July 1, 2027), the school tax cap and the Education Freedom Account limit. Replace the October 2026 town estimates when the final 2026-27 amounts are out in spring 2027.
+32. New Hampshire, still to check by hand (the owner published with these open): the docket in Rand v. State (New Hampshire Supreme Court, No. 2026-0150), which was last posted as of August 18, 2026; the Department of Education's 2026-27 town figures and the 2025 cooperative district sheet, against the originals (both refuse scripts; the 2026-27 rates were rechecked January 1, 2027). After the 2027 session, recheck the base amount, the statewide property tax, the $3,750 limit for Manchester and Nashua (July 1, 2027), the school tax cap and the Education Freedom Account limit. Check the October 2026 town figures for corrections after February 15, 2027, the State Board of Education's deadline.
 
 ## Moving to schoolfinanceatlas.org
 
@@ -125,7 +125,7 @@ The review copy is public at https://schoolfinanceatlas.org/review/ and is out w
 - **United Kingdom** (second country) is five `in-review` pages, content as of 2026-12-23, rendered in draft J: `united-kingdom.html`, `england.html`, `scotland.html`, `wales.html` and `northern-ireland.html`. Decisions (2026-12-23): a UK page with a clickable map, and one page for each nation; 2026-27 figures, in pounds only; case pop-ups for BYL (UK page) and AD v Hackney (England), with three more approved once their judgments are read. Details are in `research/united-kingdom/claims.md`.
 - **United Kingdom sites that block automated requests:** gov.wales, senedd.wales, gov.scot, eani.org.uk, cosla.gov.uk, improvementservice.org.uk, ifs.org.uk and most parliament.uk hosts. The National Archives' case law service and BAILII do not allow them. Do not work around them. `research/united-kingdom/dl/` and `source-text/` are not in the repository.
 - **Dev server:** the site is at the root, `http://localhost:4321/`.
-- **New Hampshire** (twenty-first state) is `in-review`, content as of 2027-01-01, merged to `main`. Decisions (2027-01-01): 2026-27 figures; four steps (cost, statewide property tax, targeted aid, local school tax); five case pop-ups (Claremont I, Claremont II, Londonderry, ConVal, Rand), other rulings on the timeline only; six towns; no count of districts that adopted the 2026 school tax cap, because the sources differ. Rulings and the claim table are in `research/new-hampshire/claims.md`.
+- **New Hampshire** (twenty-first state) is `published`, signed by the owner 2027-01-01, content as of 2027-01-01. Decisions (2027-01-01): 2026-27 figures; four steps (cost, statewide property tax, targeted aid, local school tax); five case pop-ups (Claremont I, Claremont II, Londonderry, ConVal, Rand), other rulings on the timeline only; six towns; no count of districts that adopted the 2026 school tax cap, because the sources differ. Rulings and the claim table are in `research/new-hampshire/claims.md`.
 - **New Hampshire sites that block automated requests:** every nh.gov site tested except gc.nh.gov (the legislature, 11-second delay), plus law.justia.com and scholars.unh.edu. static.case.law disallows scripts and newhampshirebulletin.com disallows Claude. Do not work around them. The owner allowed a listed set of pages to be read in their Chrome; other pages need a new yes.
 
 ### States added outside the pilot

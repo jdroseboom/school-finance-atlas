@@ -1,9 +1,9 @@
 ---
 state: New Hampshire
 abbreviation: NH
-status: in-review
+status: published
 as_of: 2027-01-01
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Per-student cost of adequacy with a statewide property tax"
 enacting_statute:
   name: "2008 Senate Bill 539 (cost of an adequate education)"
@@ -287,8 +287,8 @@ sources:
     url: "https://www.nhpr.org/education/2026-12-22/tax-cap-school-budget-cuts-students-sports-teachers"
     accessed: 2027-01-01
 open_questions:
-  - "The Rand appeal (No. 2026-0150) is pending. The public docket card was a copy from August 18, 2026. Check the docket before publishing."
-  - "The Department of Education's explanation of 2026-27 aid and its town figures were copied from the screen, because the site refuses automated requests. Reread them against the files before publishing. The figures are October 2026 estimates; final amounts are due in spring 2027."
+  - "The Rand appeal (No. 2026-0150) is pending. The public docket card was a copy from August 18, 2026. Recheck the docket."
+  - "The Department of Education's 2026-27 town figures were copied from its spreadsheet on the screen, because the site refuses automated requests. Reread them against the file. The State Board of Education may approve corrections until February 15, 2027."
   - "The National Center for Education Statistics report does not say whether it counts the statewide property tax as state or local revenue. The page says so and gives the state's own practice."
   - "Counts of districts that adopted the 2026 school tax cap differ between sources, and the Secretary of State's count was not confirmed. The page gives no count."
   - "The ballot question for the school tax cap says \"two-year period,\" but the law does not clearly say when an adopted cap ends before 2032. The page gives the start and the 2032 expiration only."
@@ -417,7 +417,7 @@ The six towns below differ in size and property wealth. Manchester's property va
 
 </div>
 
-Source: [Department of Education, October 2026](https://www.education.nh.gov/who-we-are/division-of-educator-and-analytic-resources/bureau-of-education-statistics/state-adequate-education-aid), rounded. These are estimates, and the final amounts are set in spring 2027.
+Source: [Department of Education, October 2026](https://www.education.nh.gov/who-we-are/division-of-educator-and-analytic-resources/bureau-of-education-statistics/state-adequate-education-aid), rounded. The department calls its fall calculation "likely final." A district or the department may ask the State Board of Education by January 15 to correct a town's figures, and the board decides by February 15 ([Department of Education, 2026-27](https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/2026/adequacy-explained-fy-2027.pdf)).
 
 ### Step 4: The local school tax
 
