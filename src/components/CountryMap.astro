@@ -1,0 +1,25 @@
+---
+// A country's outline with its counties, drawn at build time. To add a country, save its boundaries in src/data/
+// (GeoJSON in a projected grid, in meters) and add a line to MAPS. Check the license and print the credit it requires.
+import { geoIdentity, geoPath } from 'd3-geo';
+import sweden from '../data/sweden-counties.json' with { type: 'json' };
+interface Props { id: string }
+const MAPS: Record<string, { data: any; label: string; text: string; source: string; url: string }> = {
+  sweden: {
+    data: sweden,
+    label: 'Map of Sweden and its 21 counties.',
+    text: 'Sweden’s 21 counties. Its 290 municipalities, which pay for schools, are smaller and are not shown.',
+    source: 'Statistics Sweden',
+    url: 'https://www.scb.se/hitta-statistik/regional-statistik-och-kartor/regionala-indelningar/digitala-granser/',
+  },
+};
+const W = 560, H = 760;
+const map = MAPS[Astro.props.id];
+const path = geoPath(geoIdentity().reflectY(true).fitExtent([[4, 4], [W - 4, H - 4]], map.data)).digits(1);
+---
+<figure class="frmap frmap--uk">
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={map.label}>
+    {map.data.features.map((f: any) => <path class="rg" d={path(f)} />)}
+  </svg>
+  <figcaption>{map.text} Source: <a href={map.url}>{map.source}</a>.</figcaption>
+</figure>
