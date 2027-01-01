@@ -29,7 +29,7 @@ All twenty-seven pages are published, signed by the owner 2026-12-30; Wyoming, t
 | Massachusetts | 2026-12-28 | 6 | yes |
 | Indiana | 2026-12-29 | 6 | yes |
 | Wyoming | 2026-12-31 | 10 | yes |
-| New Hampshire | 2027-01-01 | 11 | yes |
+| New Hampshire | 2027-01-01 | 9 | yes |
 | United Kingdom | 2026-12-23 | 1 | yes |
 | England | 2026-12-23 | 3 | yes |
 | Scotland | 2026-12-23 | 3 | yes |
@@ -73,7 +73,7 @@ The homepage's "School funding basics" sections (`src/content/concepts/`, one fi
 29. Indiana, by hand (owner): the Union School Corporation trial court ruling (October 23, 2026), since the page relies on news reports (the Indiana Supreme Court hears the appeal, No. 26S-PL-430, on March 10, 2027); the full Hoagland opinion (27 N.E.3d 737), since the page relies on the court's excerpt; the dollar limits for building projects in the Indiana Register; and the November 2026 referendum results. After January 1, 2027, check whether the permission in IC 6-1.1-20.6-9.9 was extended.
 30. Indiana, after the 2027 budget act (article 43, the formula, expires June 30, 2027): recheck the foundation amount, the complexity figure and its count date, the rates for all four grants, the appropriation, the expiry date, the voucher and scholarship account amounts, the $1,400 charter grant and pension funding. When the Department of Education's fiscal year 2027 report and the 2027 county circuit breaker reports are out, rerun `rebuild.py`, `cball.py` and `check_figures.py` in `research/indiana/`. Recheck the 2025 property tax act's schedule and the levy growth rate each year.
 31. Wyoming: add the 2026-27 model workbook when it arrives, with recapture by district under the new model. The Legislative Service Office does not hold the model. The owner has asked the Wyoming Department of Education (Leslie Zimmerschied, School Foundation Program Supervisor), who is out until January 4, 2027; follow up January 7 if there is no reply. After the 2027 session, recheck the inflation adjustment, the answer to 2026 WY 99, the two sponsored bills, the appeal over the 4 percent limit and the scholarship lawsuit.
-32. New Hampshire, still to check by hand (the owner published with these open): the docket in Rand v. State (New Hampshire Supreme Court, No. 2026-0150), which was last posted as of August 18, 2026; the Department of Education's 2026-27 town figures and the 2025 cooperative district sheet, against the originals (both refuse scripts; the 2026-27 rates were rechecked January 1, 2027). After the 2027 session, recheck the base amount, the statewide property tax, the $3,750 limit for Manchester and Nashua (July 1, 2027), the school tax cap and the Education Freedom Account limit. Check the October 2026 town figures for corrections after February 15, 2027, the State Board of Education's deadline.
+32. New Hampshire, still to check by hand (the owner published with these open): the docket in Rand v. State (New Hampshire Supreme Court, No. 2026-0150), which was last posted as of August 18, 2026; and Sirrell v. State (146 N.H. 364), read only in excerpts. The 2026-27 rates, the town figures and the 2025 ConVal cost sheet were confirmed January 1, 2027. After the 2027 session, recheck the base amount, the statewide property tax, the $3,750 limit for Manchester and Nashua (July 1, 2027), the school tax cap and the Education Freedom Account limit. Check the October 2026 town figures for corrections after February 15, 2027, the State Board of Education's deadline.
 
 ## Moving to schoolfinanceatlas.org
 

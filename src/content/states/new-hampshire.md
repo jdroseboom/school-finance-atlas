@@ -244,7 +244,7 @@ sources:
   - title: "New Hampshire Department of Education, FY 2027 Adequate Education Aid explanation (agency; primary)"
     url: "https://www.education.nh.gov/sites/g/files/ehbemt326/files/inline-documents/2026/adequacy-explained-fy-2027.pdf"
     accessed: 2027-01-01
-  - title: "New Hampshire Department of Education, FY 2027 adequacy aid by municipality, October 1, 2026 (agency; primary)"
+  - title: "New Hampshire Department of Education, FY 2027 adequacy aid by municipality, October 1, 2026, and FY 2028 estimate, November 15, 2026 (agency; primary)"
     url: "https://www.education.nh.gov/who-we-are/division-of-educator-and-analytic-resources/bureau-of-education-statistics/state-adequate-education-aid"
     accessed: 2027-01-01
   - title: "New Hampshire Department of Education, cooperative district apportionments, October 2025 (agency; primary)"
@@ -288,13 +288,11 @@ sources:
     accessed: 2027-01-01
 open_questions:
   - "The Rand appeal (No. 2026-0150) is pending. The public docket card was a copy from August 18, 2026. Recheck the docket."
-  - "The Department of Education's 2026-27 town figures were copied from its spreadsheet on the screen, because the site refuses automated requests. Reread them against the file. The State Board of Education may approve corrections until February 15, 2027."
   - "The National Center for Education Statistics report does not say whether it counts the statewide property tax as state or local revenue. The page says so and gives the state's own practice."
   - "Counts of districts that adopted the 2026 school tax cap differ between sources, and the Secretary of State's count was not confirmed. The page gives no count."
   - "The ballot question for the school tax cap says \"two-year period,\" but the law does not clearly say when an adopted cap ends before 2032. The page gives the start and the 2032 expiration only."
   - "The opinions from 1998, 1999, 2000, 2002 and 2008 were not read. The page relies on a 2017 summary by the Attorney General's office, and labels it."
   - "Sirrell (2001) was read in excerpts only."
-  - "The 2025-26 cost-sharing sheet for the ConVal district was read as search-result text, not in the original file. Its figures agree with the Department of Revenue Administration's tax rate for Peterborough."
   - "RSA 198:41 does not say that the grant cannot fall below zero where the statewide tax exceeds the cost. The Department of Education applies that rule, and the page attributes it."
   - "The official text of 2025 Senate Bill 295, on the limit to Education Freedom Accounts, was not available online. The page uses the codified law."
   - "No source was found that compares New Hampshire with New Jersey. The page compares one rule with Wyoming's statute."
@@ -527,5 +525,5 @@ The New Hampshire Supreme Court held in 1993 that the state must provide and fun
 - **The Rand appeal.** The state has asked the Supreme Court to overrule the Claremont decisions of 1993 and 1997, or to hold that courts may not decide how the state sets and funds the cost of an adequate education ([notice of appeal, February 2026](https://fairfundingnh.org/wp-content/uploads/2026/02/States-Notice-of-Appeal-in-Rand-case-Feb-24-2026.pdf)). The Atlas found no decision as of January 1, 2027.
 - **The response to ConVal.** The court left the base amount to the legislature. Requests for 2027 bills include several on the cost of an adequate education ([state legislature, January 2027](https://gc.nh.gov/lsr_search/LSR_Results.aspx)).
 - **The statewide property tax.** House Bill 205 of 2027 would send all of the tax to the state's education trust fund, according to its title ([state legislature, January 2027](https://gc.nh.gov/lsr_search/LSR_Results.aspx)). Towns could then no longer keep the excess.
-- **Aid to Manchester and Nashua.** The limit of $3,750 per student begins July 1, 2027. House Bill 137 of 2027 would repeal it, according to its title ([state legislature, January 2027](https://gc.nh.gov/lsr_search/LSR_Results.aspx)).
+- **Aid to Manchester and Nashua.** The limit of $3,750 per student begins July 1, 2027. In the state's first estimate for 2027-28, it lowers Manchester's aid by $7,263,376 and does not affect Nashua, which is below the limit ([Department of Education, November 2026](https://www.education.nh.gov/who-we-are/division-of-educator-and-analytic-resources/bureau-of-education-statistics/state-adequate-education-aid)). House Bill 137 of 2027 would repeal it, according to its title ([state legislature, January 2027](https://gc.nh.gov/lsr_search/LSR_Results.aspx)).
 - **The new tax limits.** School budgets for 2027-28 are the first to which they apply.

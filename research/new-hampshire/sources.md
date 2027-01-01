@@ -3276,7 +3276,7 @@ Accessed January 1, 2027. Chrome was used with the owner's permission for pages 
 - Accessed: 2027-01-01
 - Pinpoint: first sheet
 - File: d-conval-apportion.txt
-- Note: PDF not opened; text from a search result. It checks out three ways: 17,545,758 - 3,610,519 = 13,935,239; SWEPT 1,419,713 + grant 2,190,806 = 3,610,519; 13,935,239 / the 2025 valuation with utilities in D4 (1,294,205,687) = $10.77 per $1,000, the DRA local education rate.
+- Note: text from a search result. The owner supplied an image of the sheet on January 1, 2027: all nine towns' rows add up, and Peterborough's row matches. It also checks out three ways: 17,545,758 - 3,610,519 = 13,935,239; SWEPT 1,419,713 + grant 2,190,806 = 3,610,519; 13,935,239 / the 2025 valuation with utilities in D4 (1,294,205,687) = $10.77 per $1,000, the DRA local education rate.
 
 **Fact:** Peterborough share and state aid
 
@@ -3332,4 +3332,27 @@ Accessed January 1, 2027. Chrome was used with the owner's permission for pages 
 **Fact:** New Castle
 
 > Maude H. Trefethen School in New Castle houses about 30 students in grades K-5. Students in grades 6-8 attend either Portsmouth Middle School or Rye Junior High School.
+
+### D20. FY 2028 adequacy aid estimate, municipal summary (November 15, 2026)
+
+- Type: agency document
+- Issuing body: New Hampshire Department of Education
+- Date: November 15, 2026
+- URL: https://www.education.nh.gov/who-we-are/division-of-educator-and-analytic-resources/bureau-of-education-statistics/state-adequate-education-aid
+- Accessed: 2027-01-01
+- Pinpoint: Manchester and Nashua rows
+- File: d-doe-muni-fy28.txt
+- Note: CSV supplied by the owner; the department lists the same file name on the page above. In Manchester's row the cap is the figure in parentheses. Nashua's row has a dash there; its targeted aid is $16,282,841.60 for 9,043.12 students, about $1,801 each.
+
+**Fact:** The cap
+
+> Targeted Aid Cap Municipalities Over 5,000 Students Cannot Have More Than $3,750 Per Pupil in Targeted Aid
+
+**Fact:** Manchester
+
+> Manchester | 11,018.68 | 48,911,920.52 | 6,003.24 | 14,948,069.78 | 2,799.55 | 6,366,187.62 | 2,092.05 | 1,811,712.10 | 0.15 | 665.85 | 72,038,555.87 | 19,718,383 | 20,910,872,243.00 | 3,483,263.90 | 48,583,426.36 | 1,897,765.63 | - | 100,903,599.23 | - | - | (7,263,376.36) | 93,640,222.87 | 113,358,605.87
+
+**Fact:** Nashua
+
+> Nashua | 9,043.12 | 40,142,409.68 | 3,698.23 | 9,208,587.35 | 2,006.49 | 4,562,756.90 | 1,617.59 | 1,400,831.12 | 0.67 | 2,983.01 | 55,317,568.06 | 17,975,030 | 19,054,828,005.00 | 5,152,421.32 | 16,282,841.60 | 2,107,107.72 | - | 53,625,379.66 | - | - | - | 53,625,379.66 | 71,600,409.66
 

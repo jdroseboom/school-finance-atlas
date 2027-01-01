@@ -15,6 +15,8 @@ Page: `src/content/states/new-hampshire.md` (published) · Source packet: `resea
 - 2027-01-01: full build passes. Owner approved the commit and the merge to `main`, as `in-review`; no push.
 - 2027-01-01: rates and thresholds reread against a second posting of the department's explanation, found by the owner (`fy-2027-adequacy-grant-explained-november-2025.pdf`; the file's own title says September 2026). All match. It has no town figures, so those are still to be reread. The note under the six-town table now uses its words on corrections.
 - 2027-01-01: signed by the owner and published, with the town figures, the ConVal sheet, Sirrell and the Rand docket still to be checked by hand.
+- 2027-01-01, from the owner: an image of the 2025 ConVal sheet confirms Peterborough's share, aid and local tax (cleared). An image of the Rand docket ends at August 14, 2026, so it adds nothing newer. The town file supplied is the fiscal year 2028 estimate (November 15, 2026), so it does not confirm the 2026-27 figures. It shows the $3,750 limit taking $7,263,376 from Manchester and nothing from Nashua in 2027-28.
+- 2027-01-01: 45 figures (six towns and the statewide totals) compared by script with the department's 2026-27 CSV in the owner's Chrome. All present (cleared). Added Manchester's 2027-28 reduction to "What to watch". Still open: Sirrell in full, and the Rand docket after August 2026.
 
 ## Leads checked at scoping depth (not yet packet quotes)
 
@@ -101,7 +103,7 @@ Written January 1, 2027 against the draft. "Quoted" means a quoted passage in th
 | Rate at market value | D4 | Atlas: rate times ratio; labeled approximate |
 | Each town a district unless joined; cooperative rules | A26, A29, A30, A32, A33 | Quoted |
 | New Castle's older students | D19 | Quoted |
-| ConVal's nine towns; half and half; Peterborough's share | D16, D18 | Quoted from search-result text; arithmetic matches DRA's $10.77 rate |
+| ConVal's nine towns; half and half; Peterborough's share | D16, D18 | Quoted; confirmed by the owner's image of the sheet; arithmetic matches DRA's $10.77 rate |
 | **Other programs** | | |
 | Charter schools, accounts, special education, building aid | A36, A37, A40, A41, A45, A55, B26 | Quoted |
 | **Revenue** | | |
@@ -120,6 +122,7 @@ Written January 1, 2027 against the draft. "Quoted" means a quoted passage in th
 | Sirrell | D17 | Quoted from excerpts, labeled on the page |
 | ConVal 2021 | C5 | Quoted |
 | **What to watch** | | |
+| Limit lowers Manchester's 2027-28 aid by $7,263,376; Nashua not affected | D20 | Quoted; Atlas check: $48,583,426.36 less $3,750 times 11,018.68 students |
 | House Bills 137 and 205; cost of adequacy requests | B29 | Quoted titles; no bill text read |
 
 Left out because it was not verified: a count of districts with the new tax cap; Education Freedom Account enrollment above the limit; any comparison with New Jersey.
