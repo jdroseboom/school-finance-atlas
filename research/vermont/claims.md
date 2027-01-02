@@ -1,6 +1,6 @@
 # Vermont claim table
 
-Page: `src/content/states/vermont.md` · Source packet: `research/vermont/sources.md`
+Page: `src/content/states/vermont.md` (published) · Source packet: `research/vermont/sources.md`
 
 ## Progress
 
@@ -14,6 +14,7 @@ Page: `src/content/states/vermont.md` · Source packet: `research/vermont/source
 - 2027-01-01: viewed in the built-in browser at 1280 and 375 pixels: no sideways overflow, all 19 pop-up buttons open and fit, VT label and link work on both maps. The five-step diagram wraps Step 5 to a second row, as Ohio's does.
 - 2027-01-01: links checked: 32 answered, none dead. The tax letter now links to the Joint Fiscal Office's copy. The Athens opinion was downloaded the same day. Seven Department of Taxes and Agency of Education pages refuse scripts.
 - 2027-01-01: owner approved the commit, merge and push. The page stays `in-review` until the owner signs it.
+- 2027-01-01: signed by the owner and published, with the Chittenden opinion, the texts of Acts 60 and 68 and the two appeal dockets still to be checked by hand.
 
 ## Owner decisions
 

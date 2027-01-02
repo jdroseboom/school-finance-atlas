@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All twenty-seven pages are published, signed by the owner 2026-12-30; Wyoming, the twentieth state, 2026-12-31. New Hampshire, the twenty-first, 2027-01-01. Sweden and Vermont (both merged and pushed to `main` 2027-01-01) are `in-review`, not published. Where a note below still says one of those pages is `in-review`, this line governs.
+All twenty-seven pages are published, signed by the owner 2026-12-30; Wyoming, the twentieth state, 2026-12-31. New Hampshire, the twenty-first, and Vermont, the twenty-second, 2027-01-01. Sweden (merged and pushed to `main` 2027-01-01) is `in-review`, not published. Where a note below still says one of those pages is `in-review`, this line governs.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -35,7 +35,7 @@ All twenty-seven pages are published, signed by the owner 2026-12-30; Wyoming, t
 | Scotland | 2026-12-23 | 3 | yes |
 | Wales | 2026-12-23 | 2 | yes |
 | Northern Ireland | 2026-12-23 | 3 | yes |
-| Vermont (in review) | 2027-01-01 | 7 | yes |
+| Vermont | 2027-01-01 | 7 | yes |
 | Sweden (in review) | 2027-01-01 | 7 | yes |
 
 Open questions are in each page's `open_questions`. They are follow-ups and did not block publication (owner, 2026-12-30). The owner relied on the first review and did not reread every page before signing. Owner rulings are in `research/<place>/claims.md`. "Saved source texts" means `research/<place>/source-text/` exists on this computer, so `check-quotes.mjs` can recheck the packet.
@@ -78,7 +78,7 @@ The homepage's "School funding basics" sections (`src/content/concepts/`, one fi
 32. New Hampshire, still to check by hand (the owner published with these open): the docket in Rand v. State (New Hampshire Supreme Court, No. 2026-0150), which was last posted as of August 18, 2026; and Sirrell v. State (146 N.H. 364), read only in excerpts. The 2026-27 rates, the town figures and the 2025 ConVal cost sheet were confirmed January 1, 2027. After the 2027 session, recheck the base amount, the statewide property tax, the $3,750 limit for Manchester and Nashua (July 1, 2027), the school tax cap and the Education Freedom Account limit. Check the October 2026 town figures for corrections after February 15, 2027, the State Board of Education's deadline.
 33. Nordic guides: Denmark next, then Norway, then Finland and Iceland (owner, 2027-01-01). Each is its own page; an overview waits until Sweden, Denmark and Norway are done. Scoping notes are in `research/denmark/claims.md` and `research/norway/claims.md`, with the starting prompts in `research/denmark/prompt.md` and `research/norway/prompt.md`. Norway is paused on branch `norway`.
 34. Sweden, after April 15, 2027: compare the equalization figures with the Tax Agency's final decision; look for the 2027 upper secondary price list, Skolverket's updated shares of the knowledge grant, and Stockholm's autumn amounts. After July 1, 2027, move the limits on independent schools out of "What to watch". By hand (owner): whether the June 2024 Gothenburg judgment (case 4137-24) was appealed.
-35. Vermont, by hand (owner): the Chittenden opinion (169 Vt. 310), since the page relies on later federal opinions; the dockets for the Mid Vermont and Caspers appeals; and the texts of Act 60 of 1997 and Act 68 of 2003.
+35. Vermont, still to check by hand (the owner published with these open): the Chittenden opinion (169 Vt. 310), since the page relies on later federal opinions; the dockets for the Mid Vermont and Caspers appeals; and the texts of Act 60 of 1997 and Act 68 of 2003.
 36. Vermont, after the 2027 session: recheck the fiscal year 2028 yields, nonhomestead rate, excess spending threshold and credit limits; any law on the conditions for the new formula; prekindergarten funding; and pupil weights. Rerun `research/vermont/rebuild.py` on the new figures.
 
 ## Moving to schoolfinanceatlas.org
@@ -135,7 +135,7 @@ The review copy is public at https://schoolfinanceatlas.org/review/ and is out w
 - **Dev server:** the site is at the root, `http://localhost:4321/`.
 - **New Hampshire** (twenty-first state) is `published`, signed by the owner 2027-01-01, content as of 2027-01-01. Decisions (2027-01-01): 2026-27 figures; four steps (cost, statewide property tax, targeted aid, local school tax); five case pop-ups (Claremont I, Claremont II, Londonderry, ConVal, Rand), other rulings on the timeline only; six towns; no count of districts that adopted the 2026 school tax cap, because the sources differ. Rulings and the claim table are in `research/new-hampshire/claims.md`.
 - **New Hampshire sites that block automated requests:** every nh.gov site tested except gc.nh.gov (the legislature, 11-second delay), plus law.justia.com and scholars.unh.edu. static.case.law disallows scripts and newhampshirebulletin.com disallows Claude. Do not work around them. The owner allowed a listed set of pages to be read in their Chrome; other pages need a new yes.
-- **Vermont** (twenty-second state) is `in-review`, merged and pushed to `main` 2027-01-01, content as of 2027-01-01. Decisions (2027-01-01): fiscal year 2027 figures, later changes labeled; five steps (budget vote, weighted pupils, homestead rate, town adjustment, credit) and tuition in full; short passages on separate programs; Burlington (worked in full), Winooski, Mountain Views, Georgia and Stratton as example districts; four case pop-ups (Brigham, Chittenden, Boyd, Vitale); the Act 73 foundation formula only under "What to watch", because it is not in effect. Rulings and the claim table are in `research/vermont/claims.md`.
+- **Vermont** (twenty-second state) is `published`, signed by the owner 2027-01-01, content as of 2027-01-01. Decisions (2027-01-01): fiscal year 2027 figures, later changes labeled; five steps (budget vote, weighted pupils, homestead rate, town adjustment, credit) and tuition in full; short passages on separate programs; Burlington (worked in full), Winooski, Mountain Views, Georgia and Stratton as example districts; four case pop-ups (Brigham, Chittenden, Boyd, Vitale); the Act 73 foundation formula only under "What to watch", because it is not in effect. Rulings and the claim table are in `research/vermont/claims.md`.
 - **Vermont sites:** education.vermont.gov and tax.vermont.gov refuse scripts; the owner allowed a listed set of pages to be read in their Chrome, and other pages need a new yes. legislature.vermont.gov asks for 30 seconds between requests. static.case.law disallows scripts. Do not work around them. `research/vermont/dl/` and `source-text/` are not in the repository.
 
 ### States added outside the pilot

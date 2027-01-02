@@ -1,9 +1,9 @@
 ---
 state: Vermont
 abbreviation: VT
-status: in-review
+status: published
 as_of: 2027-01-01
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Statewide property tax with rates set by local spending per weighted pupil"
 enacting_statute:
   name: "Act 60 of 1997 (Equal Educational Opportunity Act), as revised by Act 68 of 2003"
