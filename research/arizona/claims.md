@@ -1,6 +1,6 @@
 # Arizona claim table
 
-Page: `src/content/states/arizona.md` · Source packet: `research/arizona/sources.md`
+Page: `src/content/states/arizona.md` (published) · Source packet: `research/arizona/sources.md`
 
 ## Progress
 
@@ -20,6 +20,7 @@ Page: `src/content/states/arizona.md` · Source packet: `research/arizona/source
 - 2027-01-02: Court of Appeals, Division One, active civil list and the Supreme Court's index by lower court read in Chrome. The Glendale appeal was not found by name; its status is an open question.
 - 2027-01-02: correction from A.R.S. 41-5711 and 41-5741. A district qualifies for new space below 80 square feet per student through sixth grade; 90 is the amount the state pays for. The page had used 90 for both.
 - 2027-01-02: the owner chose to publish without the remaining statute checks; the downloads were stopped. Not read: A.R.S. 42-5010, 42-5010.01 and 42-5029 (school sales tax), 15-482 (special program overrides), Ariz. Const. art. 9 section 18 (1 percent cap), S.C.R. 1042 (2025) and Laws 2026, ch. 135. The page relies on the court opinions, JLBC reports and other statutes it cites for those points. The part files stay on this computer; `sources.md` is the committed packet.
+- 2027-01-02: signed by the owner and published.
 
 ## Owner decisions
 

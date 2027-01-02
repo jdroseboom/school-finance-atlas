@@ -1,9 +1,9 @@
 ---
 state: Arizona
 abbreviation: AZ
-status: in-review
+status: published
 as_of: 2027-01-02
-reviewed_by: ""
+reviewed_by: "John Roseboom"
 formula_type: "Foundation formula with a limit on each district's spending"
 enacting_statute:
   name: "Arizona's school finance formula, enacted in 1980 and substantially revised in 1985"

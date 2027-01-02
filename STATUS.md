@@ -4,7 +4,7 @@ Update this file when a page's status, a decision or an open question changes. R
 
 ## Pages
 
-All twenty-seven pages are published, signed by the owner 2026-12-30; Wyoming, the twentieth state, 2026-12-31. New Hampshire, the twenty-first, and Vermont, the twenty-second, 2027-01-01. Sweden (merged and pushed to `main` 2027-01-01) and Arizona, the twenty-third state (merged and pushed to `main` 2027-01-02), are `in-review`, not published. Where a note below still says one of those pages is `in-review`, this line governs.
+All twenty-seven pages are published, signed by the owner 2026-12-30; Wyoming, the twentieth state, 2026-12-31. New Hampshire, the twenty-first, and Vermont, the twenty-second, 2027-01-01. Arizona, the twenty-third, 2027-01-02. Sweden (merged and pushed to `main` 2027-01-01) is `in-review`, not published. Where a note below still says one of those pages is `in-review`, this line governs.
 
 | Page | Content as of | Open questions | Saved source texts |
 |---|---|---|---|
@@ -37,7 +37,7 @@ All twenty-seven pages are published, signed by the owner 2026-12-30; Wyoming, t
 | Northern Ireland | 2026-12-23 | 3 | yes |
 | Vermont | 2027-01-01 | 7 | yes |
 | Sweden (in review) | 2027-01-01 | 7 | yes |
-| Arizona (in review) | 2027-01-02 | 7 | yes |
+| Arizona | 2027-01-02 | 7 | yes |
 
 Open questions are in each page's `open_questions`. They are follow-ups and did not block publication (owner, 2026-12-30). The owner relied on the first review and did not reread every page before signing. Owner rulings are in `research/<place>/claims.md`. "Saved source texts" means `research/<place>/source-text/` exists on this computer, so `check-quotes.mjs` can recheck the packet.
 
@@ -81,7 +81,7 @@ The homepage's "School funding basics" sections (`src/content/concepts/`, one fi
 34. Sweden, after April 15, 2027: compare the equalization figures with the Tax Agency's final decision; look for the 2027 upper secondary price list, Skolverket's updated shares of the knowledge grant, and Stockholm's autumn amounts. After July 1, 2027, move the limits on independent schools out of "What to watch". By hand (owner): whether the June 2024 Gothenburg judgment (case 4137-24) was appealed.
 35. Vermont, still to check by hand (the owner published with these open): the Chittenden opinion (169 Vt. 310), since the page relies on later federal opinions; the dockets for the Mid Vermont and Caspers appeals; and the texts of Act 60 of 1997 and Act 68 of 2003.
 36. Vermont, after the 2027 session: recheck the fiscal year 2028 yields, nonhomestead rate, excess spending threshold and credit limits; any law on the conditions for the new formula; prekindergarten funding; and pupil weights. Rerun `research/vermont/rebuild.py` on the new figures.
-37. Arizona, to check by hand (owner): the Court of Appeals docket in Glendale v. State, for the appeal number, any longer hold on the order, and any ruling. The case was not found by name on Division One's list of active civil cases on 2027-01-02. The separate concurrence and dissent in Roosevelt (1994) are also unread.
+37. Arizona, still to check (the owner published with these open): the statutes listed as not read in `research/arizona/claims.md`; by hand, the Court of Appeals docket in Glendale v. State, for the appeal number, any longer hold on the order, and any ruling. The case was not found by name on Division One's list of active civil cases on 2027-01-02. The separate concurrence and dissent in Roosevelt (1994) are also unread.
 38. Arizona, after the 2027 session: the base level and qualifying tax rates for fiscal year 2028; approval to exceed the aggregate expenditure limit for that year; Proposition 123; Empowerment Scholarship Account limits; any new school facilities law. Rerun `research/arizona/rebuild.py` on the new figures.
 
 ## Moving to schoolfinanceatlas.org
@@ -140,7 +140,7 @@ The review copy is public at https://schoolfinanceatlas.org/review/ and is out w
 - **New Hampshire sites that block automated requests:** every nh.gov site tested except gc.nh.gov (the legislature, 11-second delay), plus law.justia.com and scholars.unh.edu. static.case.law disallows scripts and newhampshirebulletin.com disallows Claude. Do not work around them. The owner allowed a listed set of pages to be read in their Chrome; other pages need a new yes.
 - **Vermont** (twenty-second state) is `published`, signed by the owner 2027-01-01, content as of 2027-01-01. Decisions (2027-01-01): fiscal year 2027 figures, later changes labeled; five steps (budget vote, weighted pupils, homestead rate, town adjustment, credit) and tuition in full; short passages on separate programs; Burlington (worked in full), Winooski, Mountain Views, Georgia and Stratton as example districts; four case pop-ups (Brigham, Chittenden, Boyd, Vitale); the Act 73 foundation formula only under "What to watch", because it is not in effect. Rulings and the claim table are in `research/vermont/claims.md`.
 - **Vermont sites:** education.vermont.gov and tax.vermont.gov refuse scripts; the owner allowed a listed set of pages to be read in their Chrome, and other pages need a new yes. legislature.vermont.gov asks for 30 seconds between requests. static.case.law disallows scripts. Do not work around them. `research/vermont/dl/` and `source-text/` are not in the repository.
-- **Arizona** (twenty-third state) is `in-review`, content as of 2027-01-02. Decisions (2027-01-02): fiscal year 2027 figures; four formula steps, then budget limits, the aggregate expenditure limit, charter schools, Empowerment Scholarship Accounts and school buildings; Glendale Elementary (worked in full), Mesa, Tucson, Scottsdale and Young as example districts; five case pop-ups (Shofstall, Roosevelt, Cave Creek, Fann, Glendale), with Hull v. Albrecht on the timeline only. Rulings and the claim table are in `research/arizona/claims.md`.
+- **Arizona** (twenty-third state) is `published`, signed by the owner 2027-01-02, content as of 2027-01-02. Decisions (2027-01-02): fiscal year 2027 figures; four formula steps, then budget limits, the aggregate expenditure limit, charter schools, Empowerment Scholarship Accounts and school buildings; Glendale Elementary (worked in full), Mesa, Tucson, Scottsdale and Young as example districts; five case pop-ups (Shofstall, Roosevelt, Cave Creek, Fann, Glendale), with Hull v. Albrecht on the timeline only. Rulings and the claim table are in `research/arizona/claims.md`.
 - **Arizona sites:** www.azleg.gov asks for 120 seconds between requests (`research/arizona/dl/leg.sh` keeps to it). www.azed.gov, schoolfinancereports.azed.gov and azsos.gov refuse scripts; the owner allowed a listed set of pages to be read in their Chrome, and other pages need a new yes. apps.azleg.gov, azdor.gov and documentcloud.org disallow scripts. `research/arizona/dl/` and `source-text/` stay on this computer.
 
 ### States added outside the pilot
